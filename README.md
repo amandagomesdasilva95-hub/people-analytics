@@ -1,3 +1,5 @@
+<img src="identidade-visual/faixa-repositorio.png" width="100%" alt="People Analytics. Projetos de dados de Gente e Gestão, por Amanda Gomes.">
+
 # People Analytics
 
 Projetos de análise de dados aplicados a Gente e Gestão: da regra de negócio à recomendação para a liderança.
@@ -18,3 +20,5 @@ Projetos de análise de dados aplicados a Gente e Gestão: da regra de negócio 
 ![Taxa real de desligamento por faixa de risco, dados simulados](02-risco-de-desligamento/imagens/faixas_de_risco.png)
 
 Cada pasta traz o contexto, o método, as limitações e o passo a passo para executar.
+
+Os projetos seguem a mesma [identidade visual](identidade-visual/).

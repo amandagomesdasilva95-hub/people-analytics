@@ -8,7 +8,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 RAIZ = Path(__file__).resolve().parents[1]
-AZUL, TINTA, SUAVE, FUNDO = "#2a78d6", "#0b0b0b", "#52514e", "#fcfcfb"
+ROXO, TINTA, SUAVE, FUNDO = "#5b2fd0", "#1c1830", "#5e5a70", "#ffffff"
 con = duckdb.connect()
 
 
@@ -23,7 +23,7 @@ def novo_grafico(titulo, subtitulo):
     fig.text(0.03, 0.87, subtitulo, fontsize=10, color=SUAVE)
     ax.set_facecolor(FUNDO)
     ax.spines[["top", "right", "left"]].set_visible(False)
-    ax.spines["bottom"].set_color("#c3c2b7")
+    ax.spines["bottom"].set_color("#c9c6d6")
     ax.tick_params(colors=SUAVE, length=0)
     return fig, ax
 
@@ -47,7 +47,8 @@ def main():
     area = sql("04_turnover_por_area.sql").fetchall()[::-1]
     fig, ax = novo_grafico("Turnover por área em 2025",
                            "Desligamentos do ano ÷ headcount médio, em %. Dados simulados.")
-    barras = ax.barh([l[0] for l in area], [float(l[3]) for l in area], color=AZUL, height=0.55)
+    barras = ax.barh([l[0] for l in area], [float(l[3]) for l in area], color=ROXO, height=0.55)
+    barras[-1].set_color("#e0457b")  # maior turnover em destaque
     ax.bar_label(barras, labels=[f"{l[3]:.1f}%".replace(".", ",") for l in area], padding=5, color=TINTA)
     ax.set_xticks([])
     fig.savefig(RAIZ / "imagens" / "turnover_por_area.png", dpi=160)
@@ -56,13 +57,13 @@ def main():
     fig, ax = novo_grafico("Turnover acumulado em 12 meses",
                            "Todas as áreas, em %. Dados simulados.")
     x, y = [l[0] for l in serie], [float(l[1]) for l in serie]
-    ax.plot(x, y, color=AZUL, linewidth=2)
+    ax.plot(x, y, color=ROXO, linewidth=2)
     for i in (0, -1):
-        ax.plot(x[i], y[i], "o", color=AZUL, markersize=8)
+        ax.plot(x[i], y[i], "o", color=ROXO, markersize=8)
         ax.annotate(f"{y[i]:.1f}%".replace(".", ","), (x[i], y[i]), xytext=(0, 11),
                     textcoords="offset points", ha="center", color=TINTA)
     ax.set_ylim(0, max(y) * 1.25)
-    ax.grid(axis="y", color="#e1e0d9", linewidth=0.8)
+    ax.grid(axis="y", color="#e4e1ef", linewidth=0.8)
     ax.set_axisbelow(True)
     fig.savefig(RAIZ / "imagens" / "turnover_12_meses.png", dpi=160)
 

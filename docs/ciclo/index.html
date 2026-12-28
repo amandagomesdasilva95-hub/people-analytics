@@ -5,54 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ciclo do servidor federal</title>
 <meta name="description" content="Do headcount ao turnover e ao clima: painel interativo com dados abertos do governo federal.">
-<style>
-:root{--azul:#257de0;--laranja:#f47230;--cinza:#c4c7cc;--tinta:#191919;--suave:#5f6368;--marca:#005967;--linha:#e1e4e8}
-*{box-sizing:border-box}
-body{margin:0;background:#f5f6f7;color:var(--tinta);font:15px/1.45 "Segoe UI",system-ui,-apple-system,sans-serif}
-.pag{max-width:1240px;margin:0 auto;padding:24px 20px 32px}
-header{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:flex-end}
-h1{font-size:26px;margin:0;color:var(--marca)}
-header p{margin:2px 0 0;color:var(--suave)}
-.filtros{display:flex;gap:12px}
-.filtros.off{visibility:hidden}
-label{font-size:12px;color:var(--suave);display:block}
-select{display:block;margin-top:3px;font:inherit;padding:7px 10px;border:1px solid #b8bec5;border-radius:6px;background:#fff;color:var(--tinta);min-width:120px}
-nav{display:flex;gap:4px;margin:20px 0 14px;border-bottom:1px solid var(--linha);overflow-x:auto}
-nav button{font:inherit;background:none;border:0;border-bottom:3px solid transparent;padding:9px 14px;color:var(--suave);cursor:pointer;white-space:nowrap}
-nav button[aria-selected=true]{color:var(--marca);border-color:var(--marca);font-weight:600}
-:focus-visible{outline:2px solid var(--azul);outline-offset:2px}
-#frase{font-size:18px;margin:0 0 14px;font-weight:600}
-.cartoes{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
-.cartao,.graf{background:#fff;border:1px solid var(--linha);border-radius:8px;padding:14px 16px}
-.cartao p{margin:0;font-size:13px;color:var(--suave)}
-.cartao b{display:block;font-size:27px;margin:1px 0}
-.cartao small{font-size:13px;color:var(--suave)}
-.grafs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,350px),1fr));gap:14px;margin-top:14px}
-.graf h2{font-size:15px;margin:0}
-.leg{min-height:22px;font-size:13px;color:var(--suave)}
-.leg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin:0 5px 0 0}
-.leg span{margin-right:14px}
-svg{display:block;width:100%;height:300px;overflow:visible}
-.graf.largo{grid-column:1/-1}
-svg text{font-size:12px;fill:var(--suave)}
-svg text.v{fill:var(--tinta);font-weight:600}
-.barra{cursor:pointer}
-details{margin-top:8px;font-size:13px}
-summary{cursor:pointer;color:var(--suave)}
-.rol{max-height:220px;overflow:auto}
-table{border-collapse:collapse;width:100%;margin-top:6px}
-td,th{text-align:right;padding:3px 8px;border-bottom:1px solid var(--linha);font-variant-numeric:tabular-nums}
-td:first-child,th:first-child{text-align:left}
-#dica{position:fixed;pointer-events:none;background:#191919;color:#fff;font-size:13px;padding:7px 10px;border-radius:6px;opacity:0;z-index:9;white-space:pre-line}
-footer{margin-top:18px;font-size:13px;color:var(--suave)}
-footer a{color:var(--marca)}
-@media (max-width:600px){.cartao b{font-size:19px}.filtros.off{display:none}}
-</style>
+<link rel="icon" href="../marca/icone.svg">
+<link rel="stylesheet" href="../marca/painel.css">
 </head>
 <body>
 <div class="pag">
 <header>
-  <div><h1>Ciclo do servidor federal</h1><p>Dados abertos do governo federal, dez/2024 a nov/2026</p></div>
+  <div class="marca"><img src="../marca/simbolo-fundo-escuro.svg" alt="Amanda Gomes"><div><h1>Ciclo do servidor federal</h1><p>Dados abertos do governo federal, dez/2024 a nov/2026</p></div></div>
   <div class="filtros">
     <label>Período<select id="per"><option value="12">Últimos 12 meses</option><option value="2025">Ano de 2025</option></select></label>
     <label>Órgão<select id="area"><option value="">Todos</option></select></label>
@@ -68,15 +27,11 @@ footer a{color:var(--marca)}
   <a href="https://github.com/amandagomesdasilva95-hub/people-analytics/tree/main/04-ciclo-do-servidor-federal">Ver código e regras de cálculo</a> · Amanda Gomes</footer>
 </div>
 <div id="dica"></div>
+<script src="../marca/painel.js"></script>
 <script>
 "use strict";
-const $ = s => document.querySelector(s);
-const AZUL = "var(--azul)", LARANJA = "var(--laranja)";
-const MES = ["jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov","dez"];
-const num = (v, c = 0) => v.toLocaleString("pt-BR", {minimumFractionDigits: c, maximumFractionDigits: c});
-const pct = v => num(100 * v, 1) + "%";
 const rotulo = d => MES[+d.slice(5, 7) - 1] + "/" + d.slice(2, 4);
-let D, MESES, ORGAOS, aba = 0, fila = []; // os gráficos só são desenhados quando todos já têm lugar na página
+let D, MESES, ORGAOS;
 
 /* ---------- regras de cálculo ---------- */
 const soma = (ls, c) => ls.reduce((s, l) => s + l[c], 0);
@@ -97,108 +52,6 @@ const porOrgao = (ms, k) => ORGAOS.map(o => ({id: o, nome: o, v: calc(ms, o)[k]}
 const janela12 = (org, k) => MESES.slice(12).map((m, i) => [rotulo(m), calc(MESES.slice(i + 1, i + 13), org)[k]]);
 const media = (ls, c) => soma(ls, c) / ls.length;
 
-/* ---------- gráficos ---------- */
-const esc = s => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
-function moldura(titulo, series, fmt, desenha, alt = 300) {
-  const s = document.createElement("section");
-  s.className = "graf";
-  const cab = series[0].dados.map(d => d[0]);
-  s.innerHTML = `<h2>${titulo}</h2><div class="leg">${series.length > 1 ? series.map(x => `<span><i style="background:${x.cor}"></i>${x.nome}</span>`).join("") : ""}</div>` +
-    `<svg role="img" aria-label="${esc(titulo)}. Valores na tabela abaixo."></svg><details><summary>Ver dados</summary><div class="rol"><table><tr><th></th>${series.map(x => `<th>${x.nome}</th>`).join("")}</tr>` +
-    cab.map((c, i) => `<tr><td>${c}</td>${series.map(x => `<td>${fmt(x.dados[i][1])}</td>`).join("")}</tr>`).join("") + "</table></div></details>";
-  $(".grafs").append(s);
-  const svg = s.querySelector("svg");
-  svg.style.height = alt + "px";
-  fila.push(() => desenha(svg, svg.clientWidth, alt));
-  return s;
-}
-function linhas(titulo, series, fmt, min = 0) {
-  moldura(titulo, series, fmt, (svg, w, h) => {
-    const n = series[0].dados.length, todos = series.flatMap(s => s.dados.map(d => d[1]));
-    const topo = Math.max(...todos), mx = min ? topo + (topo - min) * .15 : topo * 1.12;
-    const X = i => 26 + i * (w - 60) / Math.max(1, n - 1), Y = v => h - 28 - (v - min) / (mx - min) * (h - 48);
-    const salto = Math.ceil(n / Math.max(2, Math.floor(w / 72)));
-    let s = `<line x1="0" x2="${w}" y1="${h - 28}" y2="${h - 28}" stroke="var(--cinza)"/>`;
-    for (let i = 0; i < n; i += salto) s += `<text x="${X(i)}" y="${h - 9}" text-anchor="middle">${series[0].dados[i][0]}</text>`;
-    s += `<line class="guia" y1="8" y2="${h - 28}" stroke="var(--cinza)" opacity="0"/>`;
-    for (const r of series) {
-      s += `<polyline fill="none" stroke="${r.cor}" stroke-width="2" stroke-linejoin="round" points="${r.dados.map((d, i) => X(i) + "," + Y(d[1])).join(" ")}"/>`;
-      for (const i of n > 1 ? [0, n - 1] : [0]) {
-        const acima = r.dados[i][1] >= Math.max(...series.map(q => q.dados[i][1]));
-        s += `<circle cx="${X(i)}" cy="${Y(r.dados[i][1])}" r="4" fill="${r.cor}" stroke="#fff" stroke-width="2"/>` +
-          `<text class="v" x="${X(i)}" y="${Y(r.dados[i][1]) + (acima ? -11 : 20)}" text-anchor="middle">${fmt(r.dados[i][1])}</text>`;
-      }
-    }
-    svg.innerHTML = s;
-    const guia = svg.querySelector(".guia");
-    svg.onpointermove = e => {
-      const i = Math.max(0, Math.min(n - 1, Math.round((e.clientX - svg.getBoundingClientRect().left - 26) / ((w - 60) / Math.max(1, n - 1)))));
-      guia.setAttribute("x1", X(i)); guia.setAttribute("x2", X(i)); guia.setAttribute("opacity", 1);
-      dica(e, series[0].dados[i][0] + "\n" + series.map(r => (series.length > 1 ? r.nome + ": " : "") + fmt(r.dados[i][1])).join("\n"));
-    };
-    svg.onpointerleave = () => { guia.setAttribute("opacity", 0); dica(); };
-  });
-}
-function barras(titulo, itens, fmt, filtra = true) {
-  const sel = filtra ? $("#area").value : "";
-  moldura(titulo, [{nome: "Valor", dados: itens.map(i => [i.nome, i.v])}], fmt, (svg, w, h) => {
-    const mx = Math.max(...itens.map(i => i.v), 1e-9), passo = Math.min(h / itens.length, 62), col = Math.max(...itens.map(i => i.nome.length)) * 6.8 + 10;
-    svg.innerHTML = itens.map((d, i) => {
-      const foco = sel ? d.id === sel : i === 0, larg = Math.max(2, (w - col - 68) * d.v / mx), y = i * passo + passo / 2;
-      const acao = filtra ? ` class="barra" data-id="${d.id}" tabindex="0" role="button" aria-label="Filtrar ${d.nome}: ${fmt(d.v)}"` : "";
-      return `<g${acao}><rect x="0" y="${y - passo / 2}" width="${w}" height="${passo}" fill="transparent"/>` +
-        `<text x="${col - 8}" y="${y + 4}" text-anchor="end">${d.nome}</text><rect x="${col}" y="${y - 10}" width="${larg}" height="20" rx="4" fill="${foco ? LARANJA : AZUL}"/>` +
-        `<text class="v" x="${col + larg + 7}" y="${y + 4}">${fmt(d.v)}</text></g>`;
-    }).join("");
-    svg.querySelectorAll(".barra").forEach(g => {
-      const troca = () => { $("#area").value = sel === g.dataset.id ? "" : g.dataset.id; desenhar(); };
-      g.onclick = troca;
-      g.onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); troca(); } };
-    });
-  });
-}
-/* negativo, neutro e positivo em uma barra de 100% */
-const inteiro = v => num(v) + "%";
-function sentimento(titulo, itens) {
-  const partes = [["Negativo", LARANJA, "neg"], ["Neutro", "var(--cinza)", "neu"], ["Positivo", AZUL, "pos"]];
-  const s = moldura(titulo, partes.map(([nome, cor, k]) => ({nome, cor, dados: itens.map(i => [i.nome, i[k]])})), inteiro, (svg, w) => {
-    svg.innerHTML = itens.map((d, i) => {
-      const y = i * 50, tot = d.neg + d.neu + d.pos; let x = 0;
-      return `<text class="v" x="0" y="${y + 14}">${d.nome}</text>` + partes.map(([nome, cor, k]) => {
-        const larg = w * d[k] / tot, g = `<rect x="${x}" y="${y + 21}" width="${Math.max(0, larg - 2)}" height="18" fill="${cor}"/>` +
-          (larg > 34 ? `<text class="v" x="${x + larg / 2}" y="${y + 34}" text-anchor="middle">${inteiro(d[k])}</text>` : "");
-        x += larg; return g; }).join("") + `<rect class="alvo" data-i="${i}" x="0" y="${y}" width="${w}" height="46" fill="transparent"/>`;
-    }).join("");
-    svg.onpointermove = e => { const d = itens[e.target.dataset?.i]; d ? dica(e, d.nome + "\n" + partes.map(([nome, , k]) => nome + ": " + inteiro(d[k])).join("\n")) : dica(); };
-    svg.onpointerleave = () => dica();
-  }, itens.length * 50);
-  return s;
-}
-function colunas(titulo, series, fmt) {
-  moldura(titulo, series, fmt, (svg, w, h) => {
-    const n = series[0].dados.length, passo = w / n, larg = Math.min(16, passo / 2 - 3);
-    const mx = Math.max(1, ...series.flatMap(s => s.dados.map(d => d[1])));
-    let s = `<line x1="0" x2="${w}" y1="${h - 28}" y2="${h - 28}" stroke="var(--cinza)"/>`;
-    for (let i = 0; i < n; i++) {
-      const c = i * passo + passo / 2;
-      series.forEach((r, j) => { const a = (h - 56) * r.dados[i][1] / mx, x = c + (j ? 1 : -larg - 1);
-        s += `<rect x="${x}" y="${h - 28 - a}" width="${larg}" height="${a}" rx="2" fill="${r.cor}"/>`; });
-      if (w > 620 || i % 3 === 0) s += `<text x="${c}" y="${h - 9}" text-anchor="middle">${series[0].dados[i][0]}</text>`;
-    }
-    svg.innerHTML = s;
-    svg.onpointermove = e => { const i = Math.max(0, Math.min(n - 1, Math.floor((e.clientX - svg.getBoundingClientRect().left) / passo)));
-      dica(e, series[0].dados[i][0] + "\n" + series.map(r => r.nome + ": " + fmt(r.dados[i][1])).join("\n")); };
-    svg.onpointerleave = () => dica();
-  });
-}
-function dica(e, t) {
-  const d = $("#dica");
-  if (!e) { d.style.opacity = 0; return; }
-  d.textContent = t; d.style.opacity = 1;
-  d.style.left = Math.min(e.clientX + 14, innerWidth - d.offsetWidth - 8) + "px";
-  d.style.top = Math.max(8, e.clientY - d.offsetHeight - 10) + "px";
-}
-
 /* ---------- páginas ---------- */
 const CADASTRO = "Fonte: cadastro de servidores do Portal da Transparência. Servidores civis permanentes; carreiras sigilosas, como a Polícia Federal, não entram. Ex-territórios são um quadro em extinção, sem reposição prevista. Clique em uma barra para filtrar o órgão.";
 const VOZES = "Fonte: Pesquisa Vozes do Serviço Público, MGI e Enap, 49.774 respostas entre nov/2024 e jan/2025, governo federal inteiro. Taxa de resposta de 9,2%.";
@@ -215,13 +68,13 @@ const ABAS = [
     cartoes: [["Headcount", num(c.a.hc), "em " + c.fim], ["Variação no período", (c.a.hc >= c.a.ini ? "+" : "-") + pct(Math.abs(c.a.hc / c.a.ini - 1)), saldo(c.a.hc - c.a.ini) + " pessoas"],
       ["Admissões", num(c.a.adm), c.per], ["Desligamentos", num(c.a.des), c.per]],
     graf() { const d = MESES.map(m => [rotulo(m), soma(doMes(m, c.org), "qt_headcount")]), v = d.map(x => x[1]), mn = Math.min(...v), mx = Math.max(...v);
-      linhas("Headcount no fim do mês (eixo cortado)", [{nome: "Headcount", cor: AZUL, dados: d}], num, mn - (mx - mn) * .5);
+      linhas("Headcount no fim do mês (eixo cortado)", [{nome: "Headcount", cor: ROXO, dados: d}], num, mn - (mx - mn) * .5);
       barras(`Headcount por órgão em ${c.fim}`, porOrgao(c.ms, "hc"), num); }})],
   ["Workforce", c => { const u = c.ms[c.ms.length - 1], v = D.vinculos.filter(x => x.dt_mes === u).map(x => ({nome: x.tp_vinculo, v: x.qt_pessoa})).sort((a, b) => b.v - a.v), t = soma(v, "v"); return {fonte: CADASTRO,
     frase: `${c.nome}: ${pct(c.a.t30)} dos servidores têm 30 anos ou mais de serviço, perto da aposentadoria.`,
     cartoes: [["30 anos ou mais de serviço", pct(c.a.t30), "dos servidores permanentes"], ["Menos de 5 anos", pct(c.a.t5), "dos servidores permanentes"],
       ["Força de trabalho total", num(t), "governo federal, todos os vínculos"], ["Servidores permanentes", pct(v[0].v / t), "do total de vínculos"]],
-    graf() { barras("Servidores com 30 anos ou mais de serviço", porOrgao(c.ms, "t30"), pct); barras(`Pessoas por vínculo em ${c.fim}, governo federal`, v, num, false); }}; }],
+    graf() { barras("Servidores com 30 anos ou mais de serviço", porOrgao(c.ms, "t30"), pct, true, porOrgao(c.ms, "t30")[0].nome); barras(`Pessoas por vínculo em ${c.fim}, governo federal`, v, num, false); }}; }],
   ["T&D", () => { const q = ["Tenho as habilidades necessárias", "O feedback me ajuda a melhorar", "Incentiva a equipe a se capacitar", "Recebo treinamento suficiente", "Recebo feedback da chefia"].map(perg);
     q[2].nome = "A liderança incentiva a equipe a se capacitar"; return {fonte: VOZES, fixo: 1,
     frase: `Só ${q[3].pos}% dos servidores dizem receber treinamento suficiente, embora ${q[0].pos}% se sintam habilitados para o trabalho.`,
@@ -236,19 +89,19 @@ const ABAS = [
   ["Admissões", c => { const o = porOrgao(c.ms, "repos"), t = o.filter(x => x.id !== "Ex-territórios").pop(); /* quadro em extinção, sem reposição prevista */ return {fonte: CADASTRO,
     frase: c.org ? `${c.nome}: ${num(c.a.repos)} admissões para cada 100 desligamentos.` : `${t.nome} tem a menor reposição: ${num(t.v)} admissões para cada 100 desligamentos.`,
     cartoes: [["Admissões", num(c.a.adm), c.per], ["Média por mês", num(c.a.adm / 12), "admissões"], ["Reposição", num(c.a.repos), "admissões por 100 desligamentos"]],
-    graf() { colunas("Admissões e desligamentos por mês", [{nome: "Admissões", cor: AZUL, dados: porMes(c.ms, c.org, "adm")}, {nome: "Desligamentos", cor: LARANJA, dados: porMes(c.ms, c.org, "des")}], num);
-      barras("Admissões para cada 100 desligamentos", o.slice().reverse(), num); }}; }],
+    graf() { colunas("Admissões e desligamentos por mês", [{nome: "Admissões", cor: ROXO, dados: porMes(c.ms, c.org, "adm")}, {nome: "Desligamentos", cor: AZUL, dados: porMes(c.ms, c.org, "des")}], num);
+      barras("Admissões para cada 100 desligamentos", o.slice().reverse(), num, true, t.nome); }}; }],
   ["Desligamentos", c => ({fonte: CADASTRO,
     frase: `${c.nome}: ${pct(c.a.apo / c.a.des)} dos desligamentos foram por aposentadoria.`,
     cartoes: [["Desligamentos", num(c.a.des), c.per], ["Aposentadorias", num(c.a.apo), pct(c.a.apo / c.a.des) + " do total"], ["Outros motivos", num(c.a.out), "exoneração, falecimento e outros"]],
-    graf() { colunas("Desligamentos por mês", [{nome: "Aposentadoria", cor: AZUL, dados: porMes(c.ms, c.org, "apo")}, {nome: "Outros motivos", cor: LARANJA, dados: porMes(c.ms, c.org, "out")}], num);
-      barras("Turnover por tempo de serviço em 2025, governo federal", D.tempo.filter(t => t.no_ano === 2025).map(t => ({nome: t.tp_faixa_tempo, v: (t.qt_aposentadoria + t.qt_outro_desligamento) / t.qt_headcount})).sort((a, b) => b.v - a.v), pct, false); }})],
+    graf() { colunas("Desligamentos por mês", [{nome: "Aposentadoria", cor: ROXO, dados: porMes(c.ms, c.org, "apo")}, {nome: "Outros motivos", cor: AZUL, dados: porMes(c.ms, c.org, "out")}], num);
+      barras("Turnover por tempo de serviço em 2025, governo federal", D.tempo.filter(t => t.no_ano === 2025).map(t => ({nome: t.tp_faixa_tempo, v: (t.qt_aposentadoria + t.qt_outro_desligamento) / t.qt_headcount})).sort((a, b) => b.v - a.v), pct, false, "30 anos ou mais"); }})],
   ["Turnover", c => { const m = D.mercado.slice(-12), tm = soma(m, "qt_desligamento") / media(m, "qt_estoque"), t = porOrgao(c.ms, "turnover")[0]; return {
     fonte: CADASTRO + " Mercado formal: Novo CAGED (Ipeadata) e estoque de empregos (Banco Central), que contam todos os desligamentos com carteira assinada.",
     frase: c.org ? `${c.nome}: turnover de ${pct(c.a.turnover)}, ${pct(c.a.turnOut)} sem contar aposentadorias.` : `Turnover de ${pct(c.a.turnover)} no governo federal. Maior taxa: ${t.nome}, com ${pct(t.v)}.`,
     cartoes: [["Turnover", pct(c.a.turnover), c.per], ["Por aposentadoria", pct(c.a.turnApo), "do headcount médio"], ["Por outros motivos", pct(c.a.turnOut), "do headcount médio"], ["Mercado formal", pct(tm), "12 meses até " + rotulo(m[11].dt_mes)]],
-    graf() { linhas("Turnover acumulado em 12 meses", [{nome: "Total", cor: AZUL, dados: janela12(c.org, "turnover")}, {nome: "Sem aposentadorias", cor: LARANJA, dados: janela12(c.org, "turnOut")}], pct);
-      barras("Turnover por órgão", porOrgao(c.ms, "turnover"), pct); }}; }],
+    graf() { linhas("Turnover acumulado em 12 meses", [{nome: "Total", cor: ROXO, dados: janela12(c.org, "turnover")}, {nome: "Sem aposentadorias", cor: AZUL, dados: janela12(c.org, "turnOut")}], pct);
+      barras("Turnover por órgão", porOrgao(c.ms, "turnover"), pct, true, t.nome); }}; }],
   ["Clima e engajamento", () => { const e = doTema("Engajamento"), g = D.geracoes, org = perg("Tenho orgulho do trabalho que realizo"), rec = perg("Recomendaria a organização para trabalhar"), sat = perg("Estou satisfeito com meu trabalho"), sai = perg("Quero deixar o setor público"); return {fonte: VOZES, fixo: 1,
     frase: `${org.pos}% têm orgulho do que fazem, mas o engajamento cai entre os mais jovens.`,
     cartoes: [["Orgulho do trabalho", org.pos + "%", "concordam"], ["Satisfeitos com o trabalho", sat.pos + "%", "concordam"], ["Recomendam a organização", rec.pos + "%", "concordam"], ["Querem deixar o setor público", sai.neg + "%", "concordam"]],
@@ -264,30 +117,16 @@ function desenhar() {
   const per = $("#per").value, org = $("#area").value, ms = periodo(per);
   const c = {org, ms, a: calc(ms, org), nome: org || "Governo federal", fim: rotulo(ms[ms.length - 1]), per: per === "12" ? `${rotulo(ms[0])} a ${rotulo(ms[11])}` : "em " + per};
   const p = ABAS[aba][1](c);
-  document.querySelectorAll("nav button").forEach((b, i) => { b.setAttribute("aria-selected", i === aba); b.tabIndex = i === aba ? 0 : -1; });
-  $(".filtros").classList.toggle("off", !!p.fixo);
-  $("#frase").textContent = p.frase; $("#fonte").textContent = p.fonte;
-  $(".cartoes").innerHTML = p.cartoes.map(([n, v, d]) => `<div class="cartao"><p>${n}</p><b>${v}</b><small>${d}</small></div>`).join("");
-  const y = scrollY;
-  $(".grafs").innerHTML = ""; dica(); fila = []; p.graf(); fila.forEach(f => f()); scrollTo(0, y);
+  $(".filtros").classList.toggle("off", !!p.fixo); $("#fonte").textContent = p.fonte;
+  mostrar(p);
 }
 fetch("dados.json").then(r => { if (!r.ok) throw r.status; return r.json(); }).then(d => {
   D = d;
   MESES = [...new Set(d.ciclos.map(l => l.dt_mes))].sort();
   ORGAOS = [...new Set(d.ciclos.map(l => l.tp_orgao))];
   ORGAOS.forEach(o => $("#area").add(new Option(o, o)));
-  ABAS.forEach(([nome], i) => {
-    const b = document.createElement("button");
-    b.textContent = nome; b.setAttribute("role", "tab");
-    b.onclick = () => { aba = i; desenhar(); };
-    b.onkeydown = e => { const p = {ArrowRight: 1, ArrowLeft: -1}[e.key]; if (p) { aba = (aba + p + ABAS.length) % ABAS.length; desenhar(); document.querySelectorAll("nav button")[aba].focus(); } };
-    $("nav").append(b);
-  });
-  $("#per").onchange = $("#area").onchange = desenhar;
-  let w = innerWidth, espera;
-  addEventListener("resize", () => { if (innerWidth !== w) { w = innerWidth; clearTimeout(espera); espera = setTimeout(desenhar, 120); } });
-  desenhar();
-}).catch(() => { $("#frase").textContent = "Não foi possível carregar os dados. Recarregue a página."; });
+  iniciar(ABAS);
+}).catch(semDados);
 </script>
 </body>
 </html>
