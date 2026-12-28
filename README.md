@@ -9,7 +9,10 @@ Projetos de análise de dados aplicados a Gente e Gestão: da regra de negócio 
 | Projeto | Pergunta de negócio | Ferramentas |
 |---|---|---|
 | [01. Headcount e turnover](01-headcount-turnover/) | Onde a empresa perde gente e em que momento? | SQL, Python, DuckDB |
+| [02. Risco de desligamento](02-risco-de-desligamento/) | Quem pode sair nos próximos 12 meses e onde agir primeiro? | Python, SQL, scikit-learn, Jupyter |
 
 ![Turnover por área em 2025, dados simulados](01-headcount-turnover/imagens/turnover_por_area.png)
 
-Cada pasta traz as regras de cálculo, os testes de qualidade, as limitações e o passo a passo para executar.
+![Taxa real de desligamento por faixa de risco, dados simulados](02-risco-de-desligamento/imagens/faixas_de_risco.png)
+
+Cada pasta traz o contexto, o método, as limitações e o passo a passo para executar.
