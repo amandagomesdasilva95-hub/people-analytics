@@ -1,19 +1,22 @@
-"""Reúne as tabelas gold em um arquivo para o painel web (docs/ciclo/dados.json)."""
+"""Grava as tabelas gold que cada painel web usa (docs/<painel>/dados.json)."""
 import json
 from pathlib import Path
 
 import pandas as pd
 
 RAIZ = Path(__file__).resolve().parents[1]
-TABELAS = {
-    "ciclos": "tb_gold_ciclos_mensais", "vinculos": "tb_gold_vinculos_mensais", "tempo": "tb_gold_desligamentos_tempo",
-    "pesquisa": "tb_gold_pesquisas_clima", "geracoes": "tb_gold_engajamento_geracoes",
-    "concursos": "tb_gold_concursos", "mercado": "tb_gold_mercado_trabalho_mensal",
+PAINEIS = {
+    "movimentacao": {"ciclos": "tb_gold_ciclos_mensais", "vinculos": "tb_gold_vinculos_mensais", "tempo": "tb_gold_tempos_servico_mensais"},
+    "clima": {"pesquisa": "tb_gold_pesquisas_organizacoes"},
+    "atracao": {"concursos": "tb_gold_concursos"},
 }
 
 if __name__ == "__main__":
-    saida = {k: json.loads(pd.read_csv(RAIZ / f"dados/{t}.csv").to_json(orient="records", force_ascii=False))
-             for k, t in TABELAS.items()}
-    destino = RAIZ.parent / "docs/ciclo/dados.json"
-    destino.write_text(json.dumps(saida, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    print(destino.name, destino.stat().st_size, "bytes")
+    for painel, tabelas in PAINEIS.items():
+        saida = {}
+        for chave, tabela in tabelas.items():
+            t = json.loads(pd.read_csv(RAIZ / f"dados/{tabela}.csv").to_json(orient="split", index=False, force_ascii=False))
+            saida[chave] = {"colunas": t["columns"], "linhas": t["data"]}
+        destino = RAIZ.parent / f"docs/{painel}/dados.json"
+        destino.write_text(json.dumps(saida, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        print(painel, destino.stat().st_size, "bytes")

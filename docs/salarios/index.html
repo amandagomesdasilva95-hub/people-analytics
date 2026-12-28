@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Transparência salarial | People Analytics</title>
+<meta name="description" content="Diferença salarial entre mulheres e homens por estado, cargo e raça, com dados oficiais.">
+<link rel="icon" href="../marca/icone.svg">
+<link rel="stylesheet" href="../marca/painel.css">
+</head>
+<body>
+<div class="pag">
+<header>
+  <a class="marca" href="../" title="Voltar à capa"><img src="../marca/simbolo-fundo-escuro.svg" alt="Capa"><div><h1>Transparência salarial</h1><p id="contexto">People Analytics</p></div></a>
+  <div class="filtros">
+    <label>Edição<select id="edicao"></select></label>
+    <label>Estado<select id="area"><option value="">Brasil</option></select></label>
+    <a class="capa" href="../">Capa</a>
+  </div>
+</header>
+<nav role="tablist" aria-label="Páginas do painel"></nav>
+<main id="conteudo" role="tabpanel">
+  <p id="frase" aria-live="polite">Carregando os dados…</p>
+  <div class="cartoes"></div>
+  <div class="grafs"></div>
+</main>
+<footer><span id="fonte">Fonte: Relatório de Transparência Salarial, Ministério do Trabalho. Empresas privadas com 100 ou mais empregados. A comparação usa médias gerais: não mede salário igual para a mesma função. Clique em um estado para filtrar.</span>
+  <a href="https://github.com/amandagomesdasilva95-hub/people-analytics/tree/main/05-transparencia-salarial">Ver código e regras de cálculo</a> · Amanda Gomes</footer>
+</div>
+<div id="dica"></div>
+<script src="../marca/painel.js"></script>
+<script>
+"use strict";
+const reais = v => "R$ " + num(v), MULHER = "Mulheres", HOMEM = "Homens";
+const ORDEM = ["Homens Não Negros", "Mulheres Não Negras", "Homens Negros", "Mulheres Negras"], minus = g => g.replace("Não N", "não n").replace(" N", " n");
+const CRITERIOS = {"Critérios Remuneratórios para Proatividade": "Proatividade", "Critérios Remuneratórios para Capacidade de Trabalhar em Equipe": "Trabalho em equipe", "Critérios Remuneratórios de Tempo de Experiência": "Tempo de experiência",
+  "Critérios Remuneratórios para Cumprimento de Metas de Produção": "Metas de produção", "Planos de Cargos e Salários ou Plano de Carreira": "Plano de cargos e salários", "Critérios Remuneratórios para Disponibilidade de Pessoas em Ocupações Específicas": "Ocupações específicas", "Critérios Remuneratórios de Horas Extras": "Horas extras"};
+const ACOES = {"Política de Flexibilização do Regime de Trabalho para Apoio à Parentalidade": "Regime flexível para pais e mães", "Política para Promoção de Mulheres a Cargos de Direção e Gerência": "Promoção de mulheres à liderança", "Política de Incentivo à Contratação de Mulheres": "Contratação de mulheres",
+  "Política de Incentivo à Contratação de Mulheres Negras": "Contratação de mulheres negras", "Política de Auxílio Creche": "Auxílio-creche", "Política de Licença Paternidade/Maternidade Estendida": "Licença estendida", "Política de Incentivo à Contratação de Mulheres Vítimas de Violência": "Contratação de vítimas de violência"};
+let D, EDICOES;
+
+/* ---------- regras de cálculo: tudo parte da mesma edição e do mesmo estado ---------- */
+const grupo = (e, uf, g) => D.grupos.find(l => l.nm_edicao === e && l.nm_uf === uf && l.tp_grupo === g);
+const cargos = (e, uf) => D.cargos.filter(l => l.nm_edicao === e && l.nm_uf === uf);
+const geral = (e, uf) => cargos(e, uf).find(l => l.tp_cargo === "Total");
+const razao = (e, uf, a, b) => grupo(e, uf, a).vl_remuneracao_med_brl / grupo(e, uf, b).vl_remuneracao_med_brl;
+const serie = f => EDICOES.map(([e]) => [e, f(e)]);
+const politicas = (c, nomes) => D.politicas.filter(l => l.nm_edicao === c.e && l.nm_uf === c.uf && nomes[l.ds_politica]).map(l => ({nome: nomes[l.ds_politica], v: l.pc_estabelecimento})).sort((a, b) => b.v - a.v);
+const porUf = (e, k) => D.cargos.filter(l => l.nm_edicao === e && l.tp_cargo === "Total" && l.nm_uf !== "Brasil").map(l => ({id: l.nm_uf, nome: l.nm_uf, v: l[k]})).sort((a, b) => a.v - b.v);
+const eixo = series => { const v = series.flatMap(s => s.dados.map(d => d[1])), mn = Math.min(...v), mx = Math.max(...v); return mn - (mx - mn || .01) * .5; };
+const dif = r => (r <= 1 ? "-" : "+") + pct(Math.abs(1 - r)); // quanto a mulher recebe a menos ou a mais
+const lado = r => r <= 1 ? pct(1 - r) + " a menos" : pct(r - 1) + " a mais";
+
+/* ---------- páginas ---------- */
+const ABAS = [
+  ["Visão geral", c => { const m = grupo(c.e, c.uf, MULHER), h = grupo(c.e, c.uf, HOMEM), g = geral(c.e, c.uf), falta = h.vl_remuneracao_med_brl - m.vl_remuneracao_med_brl; return {
+    frase: `${c.nome}: em média, as mulheres recebem ${lado(g.pc_razao_remuneracao)} que os homens.`,
+    cartoes: [["Mulheres recebem", pct(g.pc_razao_remuneracao), "da remuneração média dos homens"], ["Diferença por mês", reais(Math.abs(falta)), falta >= 0 ? "a menos para as mulheres" : "a mais para as mulheres"],
+      ["Mulheres no quadro", pct(m.qt_vinculo / (m.qt_vinculo + h.qt_vinculo)), num(m.qt_vinculo) + " empregadas"], ["Estabelecimentos", num(m.qt_estabelecimento), "com 100 ou mais empregados"]],
+    graf() { const s = [{nome: "Remuneração média", cor: ROXO, dados: serie(e => geral(e, c.uf).pc_razao_remuneracao)}, {nome: "Salário mediano", cor: AZUL, dados: serie(e => geral(e, c.uf).pc_razao_salario)}];
+      linhas("Quanto a mulher recebe em relação ao homem (eixo cortado)", s, pct, eixo(s), c.e);
+      barras("Remuneração média por mês", [{nome: "Homens", v: h.vl_remuneracao_med_brl}, {nome: "Mulheres", v: m.vl_remuneracao_med_brl}], reais, false, "Mulheres"); }}; }],
+  ["Cargos", c => { const l = cargos(c.e, c.uf).filter(x => x.tp_cargo !== "Total"), r = l.map(x => ({nome: x.tp_cargo, v: x.pc_razao_remuneracao})).sort((a, b) => a.v - b.v), d = l.find(x => x.tp_cargo === "Dirigentes e gerentes"), u = r[r.length - 1]; return {
+    frase: `${c.nome}: a maior diferença está em ${r[0].nome.toLowerCase()}, onde as mulheres recebem ${pct(r[0].v)} do que recebem os homens.`,
+    cartoes: [["Maior diferença", dif(r[0].v), r[0].nome], ["Menor diferença", dif(u.v), u.nome], ["Dirigentes e gerentes", dif(d.pc_razao_remuneracao), "mulheres em relação aos homens"], ["Remuneração de dirigentes", reais(d.vl_remuneracao_med_brl), "média por mês, todos"]],
+    graf() { barras("Quanto a mulher recebe em relação ao homem", r, pct, false, r[0].nome);
+      barras("Remuneração média por mês, mulheres e homens", l.map(x => ({nome: x.tp_cargo, v: x.vl_remuneracao_med_brl})).sort((a, b) => b.v - a.v), reais, false); }}; }],
+  ["Raça e sexo", c => { const v = ORDEM.map(g => ({nome: minus(g), v: grupo(c.e, c.uf, g).vl_remuneracao_med_brl})).sort((a, b) => b.v - a.v), r = razao(c.e, c.uf, "Mulheres Negras", "Homens Não Negros"), mn = grupo(c.e, c.uf, "Mulheres Negras"), t = grupo(c.e, c.uf, "Total"); return {
+    frase: `${c.nome}: mulheres negras recebem ${pct(r)} da remuneração média dos homens não negros.`,
+    cartoes: [["Mulheres negras", reais(mn.vl_remuneracao_med_brl), "remuneração média por mês"], ["Homens não negros", reais(grupo(c.e, c.uf, "Homens Não Negros").vl_remuneracao_med_brl), "remuneração média por mês"],
+      ["Mulheres negras recebem", pct(r), "do que recebem homens não negros"], ["Mulheres negras no quadro", pct(mn.qt_vinculo / t.qt_vinculo), num(mn.qt_vinculo) + " empregadas"]],
+    graf() { barras("Remuneração média por mês", v, reais, false, "Mulheres negras");
+      const s = [{nome: "Mulheres não negras", cor: AZUL, dados: serie(e => razao(e, c.uf, "Mulheres Não Negras", "Homens Não Negros"))}, {nome: "Mulheres negras", cor: ROXO, dados: serie(e => razao(e, c.uf, "Mulheres Negras", "Homens Não Negros"))}];
+      linhas("Em relação aos homens não negros (eixo cortado)", s, pct, eixo(s), c.e); }}; }],
+  ["Estados", c => { const u = porUf(c.e, "pc_razao_remuneracao"), b = geral(c.e, "Brasil").pc_razao_remuneracao, g = geral(c.e, c.uf).pc_razao_remuneracao, pos = u.findIndex(x => x.id === c.uf) + 1; return {
+    frase: pos ? `${c.nome} tem a ${pos}ª maior diferença entre os 27 estados: mulheres recebem ${pct(g)} do que recebem os homens.` : `${u[0].nome} tem a maior diferença: mulheres recebem ${pct(u[0].v)} do que recebem os homens.`,
+    cartoes: [[c.nome, dif(g), "mulheres em relação aos homens"], ["Maior diferença", dif(u[0].v), u[0].nome], ["Menor diferença", dif(u[26].v), u[26].nome], ["Estados piores que a média", num(u.filter(x => x.v < b).length), `diferença maior que a do Brasil, ${dif(b)}`]],
+    graf() { mapa("Quanto a mulher recebe (mais escuro = maior diferença)", u, pct); barras("As 10 maiores diferenças", u.slice(0, 10), pct, true, u[0].nome); }}; }],
+  ["Políticas das empresas", c => { const k = politicas(c, CRITERIOS), a = politicas(c, ACOES), v = (l, n) => (l.find(x => x.nome === n) || {v: 0}).v, pl = v(k, "Plano de cargos e salários"), pr = v(a, "Promoção de mulheres à liderança"); return {
+    frase: `${c.nome}: ${pct(pl)} dos estabelecimentos têm plano de cargos e salários, e ${pct(pr)} têm política para promover mulheres à liderança.`,
+    cartoes: [["Plano de cargos e salários", pct(pl), "dos estabelecimentos"], ["Promoção de mulheres", pct(pr), "a cargos de liderança"], ["Contratação de mulheres", pct(v(a, "Contratação de mulheres")), "dos estabelecimentos"], ["Regime flexível", pct(v(a, "Regime flexível para pais e mães")), "para pais e mães"]],
+    graf() { barras("Critérios usados para definir a remuneração", k, pct, false); barras("Ações para mulheres e famílias", a, pct, false, "Promoção de mulheres à liderança"); }}; }]];
+
+const FONTE = $("#fonte").textContent, RACA = " Mais pessoas passaram a declarar a raça ao longo das edições, e isso afeta a evolução.";
+function desenhar() {
+  const e = $("#edicao").value, uf = $("#area").value || "Brasil", ref = EDICOES.find(x => x[0] === e)[1];
+  mostrar({...ABAS[aba][1]({e, uf, nome: uf}), fonte: FONTE + (aba === 2 ? RACA : ""), contexto: `${uf}, ${e}, salários de ${MES[+ref.slice(5, 7) - 1]}/${ref.slice(2, 4)}`});
+}
+fetch("dados.json").then(r => { if (!r.ok) throw r.status; return r.json(); }).then(d => {
+  D = {grupos: abrir(d.grupos), cargos: abrir(d.cargos), politicas: abrir(d.politicas)}; EDICOES = d.edicoes;
+  EDICOES.slice().reverse().forEach(([e]) => $("#edicao").add(new Option(e, e)));
+  [...new Set(D.grupos.map(l => l.nm_uf))].filter(u => u !== "Brasil").sort((a, b) => a.localeCompare(b)).forEach(u => $("#area").add(new Option(u, u)));
+  iniciar(ABAS);
+}).catch(semDados);
+</script>
+</body>
+</html>

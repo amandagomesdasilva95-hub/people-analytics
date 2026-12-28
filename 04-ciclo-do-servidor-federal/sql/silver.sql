@@ -1,6 +1,18 @@
+-- Agrupa os órgãos em oito categorias.
+create or replace macro fn_classificar_orgao(nome) as case
+    when strip_accents(upper(nome)) similar to '.*(UNIVERSIDADE|UNIV\.|UNIV ).*'          then 'Universidades'
+    when strip_accents(upper(nome)) similar to '.*(INSTITUTO FEDERAL|INST\. ?FED|INST FED|CENTRO FED|COLEGIO PEDRO II).*' then 'Institutos federais'
+    when strip_accents(upper(nome)) like 'INSTITUTO NACIONAL DO SEGURO SOCIAL%'          then 'INSS'
+    when strip_accents(upper(nome)) like 'MINISTERIO DA SAUDE%'                          then 'Saúde'
+    when strip_accents(upper(nome)) like 'MINISTERIO DA FAZENDA%'                        then 'Fazenda'
+    when strip_accents(upper(nome)) like 'MIN GESTAO E INOV%'                            then 'Gestão e Inovação'
+    when strip_accents(upper(nome)) like '%EX-TERRITORIO%'                               then 'Ex-territórios'
+    else 'Demais órgãos' end;
+
 -- Camada silver: uma linha por servidor e mês. Entrada: view vw_bronze_servidores.
 -- População: servidores ativos permanentes, com cargo efetivo.
 create or replace table tb_silver_servidores_mensais as
+select *, fn_classificar_orgao(nm_orgao) as tp_orgao from (
 select
     Id_SERVIDOR_PORTAL                                         as id_servidor_fk,
     cast(strptime(ANO_MES, '%Y%m') as date)                    as dt_mes,
@@ -9,18 +21,7 @@ select
     min(cast(try_strptime(DATA_DIPLOMA_INGRESSO_SERVICOPUBLICO, '%d/%m/%Y') as date)) as dt_ingresso_servico_publico
 from vw_bronze_servidores
 where TIPO_VINCULO = 'Cargo' and SITUACAO_VINCULO = 'ATIVO PERMANENTE'
-group by 1, 2;
-
-alter table tb_silver_servidores_mensais add column tp_orgao varchar;
-update tb_silver_servidores_mensais set tp_orgao = case
-    when strip_accents(upper(nm_orgao)) similar to '.*(UNIVERSIDADE|UNIV\.|UNIV ).*'          then 'Universidades'
-    when strip_accents(upper(nm_orgao)) similar to '.*(INSTITUTO FEDERAL|INST\. ?FED|INST FED|CENTRO FED|COLEGIO PEDRO II).*' then 'Institutos federais'
-    when strip_accents(upper(nm_orgao)) like 'INSTITUTO NACIONAL DO SEGURO SOCIAL%'          then 'INSS'
-    when strip_accents(upper(nm_orgao)) like 'MINISTERIO DA SAUDE%'                          then 'Saúde'
-    when strip_accents(upper(nm_orgao)) like 'MINISTERIO DA FAZENDA%'                        then 'Fazenda'
-    when strip_accents(upper(nm_orgao)) like 'MIN GESTAO E INOV%'                            then 'Gestão e Inovação'
-    when strip_accents(upper(nm_orgao)) like '%EX-TERRITORIO%'                               then 'Ex-territórios'
-    else 'Demais órgãos' end;
+group by 1, 2);
 
 -- Entradas e saídas: compara cada servidor com o mês anterior e o seguinte.
 create or replace table tb_silver_movimentacoes as

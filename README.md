@@ -4,7 +4,9 @@
 
 Projetos de análise de dados aplicados a Gente e Gestão: da regra de negócio à recomendação para a liderança.
 
-> **Origem dos dados:** o projeto 04 usa dados abertos do governo federal. Os demais usam dados simulados. Nenhum contém informações pessoais.
+> **Origem dos dados:** os projetos 04 e 05 usam dados oficiais do governo federal. Os demais usam dados simulados. Nenhum contém informações pessoais.
+
+### [Abrir os painéis](https://amandagomesdasilva95-hub.github.io/people-analytics/)
 
 ## Projetos
 
@@ -12,8 +14,9 @@ Projetos de análise de dados aplicados a Gente e Gestão: da regra de negócio 
 |---|---|---|
 | [01. Headcount e turnover](01-headcount-turnover/) | Onde a empresa perde gente e em que momento? | SQL, Python, DuckDB |
 | [02. Risco de desligamento](02-risco-de-desligamento/) | Quem pode sair nos próximos 12 meses e onde agir primeiro? | Python, SQL, scikit-learn, Jupyter |
-| [03. Painel de Gente e Gestão](03-painel-gente-e-gestao/) | Quantas pessoas temos, quem sai, quanto custa e como está o engajamento? ([abrir painel](https://amandagomesdasilva95-hub.github.io/people-analytics/)) | Python, JavaScript |
-| [04. Ciclo do servidor federal](04-ciclo-do-servidor-federal/) | Como estão headcount, seleção, turnover e clima no governo federal? Dados reais ([abrir painel](https://amandagomesdasilva95-hub.github.io/people-analytics/ciclo/)) | SQL, Python, DuckDB, JavaScript |
+| [03. Painel de Gente e Gestão](03-painel-gente-e-gestao/) | Quantas pessoas temos, quem sai, quanto custa e como está o engajamento? ([abrir painel](https://amandagomesdasilva95-hub.github.io/people-analytics/gestao/)) | Python, JavaScript |
+| [04. Ciclo do servidor federal](04-ciclo-do-servidor-federal/) | Quantos servidores entram, saem e como se sentem? Dados reais ([movimentação](https://amandagomesdasilva95-hub.github.io/people-analytics/movimentacao/), [clima](https://amandagomesdasilva95-hub.github.io/people-analytics/clima/), [atração](https://amandagomesdasilva95-hub.github.io/people-analytics/atracao/)) | SQL, Python, DuckDB, JavaScript |
+| [05. Transparência salarial](05-transparencia-salarial/) | Mulheres e homens recebem o mesmo? Dados reais ([abrir painel](https://amandagomesdasilva95-hub.github.io/people-analytics/salarios/)) | SQL, Python, DuckDB, JavaScript |
 
 ![Turnover por área em 2025, dados simulados](01-headcount-turnover/imagens/turnover_por_area.png)
 

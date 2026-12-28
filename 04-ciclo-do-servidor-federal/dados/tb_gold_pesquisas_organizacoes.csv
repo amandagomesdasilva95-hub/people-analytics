@@ -1,0 +1,109 @@
+tp_organizacao,nm_tema,ds_pergunta,st_invertida,qt_resposta_negativo,qt_resposta_neutro,qt_resposta_positivo
+Agências reguladoras,Autonomia,Políticos influenciam minhas decisões,True,121,115,957
+Agências reguladoras,Autonomia,Regras excessivas impedem meu trabalho,True,309,296,588
+Agências reguladoras,Autonomia,Sou encorajado a encontrar novos métodos,False,190,240,763
+Agências reguladoras,Autonomia,Tenho autonomia sobre como faço o trabalho,False,116,265,812
+Agências reguladoras,Desenvolvimento,A liderança incentiva a capacitação,False,162,208,823
+Agências reguladoras,Desenvolvimento,O feedback me ajuda a melhorar,False,72,245,876
+Agências reguladoras,Desenvolvimento,Recebo treinamento suficiente,False,234,277,682
+Agências reguladoras,Desenvolvimento,Tenho as habilidades necessárias,False,29,125,1039
+Agências reguladoras,Engajamento,Estou satisfeito com meu trabalho,False,151,207,835
+Agências reguladoras,Engajamento,Identifico-me com a missão da organização,False,119,191,883
+Agências reguladoras,Engajamento,Recomendaria a organização para trabalhar,False,154,204,835
+Agências reguladoras,Engajamento,Recomendaria a unidade para trabalhar,False,130,160,903
+Agências reguladoras,Engajamento,Sinto apego à organização,False,268,266,659
+Agências reguladoras,Engajamento,É importante contribuir para o interesse público,False,8,63,1122
+Agências reguladoras,Liderança,Age como mentor,False,195,228,770
+Agências reguladoras,Liderança,Ajuda a resolver conflitos,False,184,262,747
+Agências reguladoras,Liderança,Ajuda equipes a se comunicarem,False,177,258,758
+Agências reguladoras,Liderança,Busca o próprio desenvolvimento,False,208,284,701
+Agências reguladoras,Liderança,Comunica o que espera da equipe,False,158,210,825
+Agências reguladoras,Liderança,Deixa claro o propósito da equipe,False,134,200,859
+Agências reguladoras,Liderança,Equilibra unidade e usuários,False,138,231,824
+Agências reguladoras,Liderança,Sugere novas formas de trabalhar,False,165,221,807
+Agências reguladoras,Liderança,Valoriza a comunicação transparente,False,154,185,854
+Agências reguladoras,Propósito e equipe,Bom desempenho gera reconhecimento,False,230,235,728
+Agências reguladoras,Propósito e equipe,Os colegas colaboram,False,79,180,934
+Agências reguladoras,Propósito e equipe,Sei como contribuo para a missão,False,76,126,991
+Agências reguladoras,Propósito e equipe,Sei como contribuo para as metas da equipe,False,51,109,1033
+Autarquias e fundações,Autonomia,Políticos influenciam minhas decisões,True,605,617,4659
+Autarquias e fundações,Autonomia,Regras excessivas impedem meu trabalho,True,1878,1518,2485
+Autarquias e fundações,Autonomia,Sou encorajado a encontrar novos métodos,False,1429,1235,3217
+Autarquias e fundações,Autonomia,Tenho autonomia sobre como faço o trabalho,False,914,1445,3522
+Autarquias e fundações,Desenvolvimento,A liderança incentiva a capacitação,False,1109,1200,3572
+Autarquias e fundações,Desenvolvimento,O feedback me ajuda a melhorar,False,374,1575,3932
+Autarquias e fundações,Desenvolvimento,Recebo treinamento suficiente,False,1916,1471,2494
+Autarquias e fundações,Desenvolvimento,Tenho as habilidades necessárias,False,277,803,4801
+Autarquias e fundações,Engajamento,Estou satisfeito com meu trabalho,False,1056,1141,3684
+Autarquias e fundações,Engajamento,Identifico-me com a missão da organização,False,533,797,4551
+Autarquias e fundações,Engajamento,Recomendaria a organização para trabalhar,False,1242,1122,3517
+Autarquias e fundações,Engajamento,Recomendaria a unidade para trabalhar,False,975,971,3935
+Autarquias e fundações,Engajamento,Sinto apego à organização,False,1308,1199,3374
+Autarquias e fundações,Engajamento,É importante contribuir para o interesse público,False,103,400,5378
+Autarquias e fundações,Liderança,Age como mentor,False,1238,1187,3456
+Autarquias e fundações,Liderança,Ajuda a resolver conflitos,False,1198,1302,3381
+Autarquias e fundações,Liderança,Ajuda equipes a se comunicarem,False,1207,1322,3352
+Autarquias e fundações,Liderança,Busca o próprio desenvolvimento,False,1306,1373,3202
+Autarquias e fundações,Liderança,Comunica o que espera da equipe,False,1032,1139,3710
+Autarquias e fundações,Liderança,Deixa claro o propósito da equipe,False,893,1143,3845
+Autarquias e fundações,Liderança,Equilibra unidade e usuários,False,962,1270,3649
+Autarquias e fundações,Liderança,Sugere novas formas de trabalhar,False,1159,1290,3432
+Autarquias e fundações,Liderança,Valoriza a comunicação transparente,False,1045,1082,3754
+Autarquias e fundações,Propósito e equipe,Bom desempenho gera reconhecimento,False,1577,1328,2976
+Autarquias e fundações,Propósito e equipe,Os colegas colaboram,False,700,1091,4090
+Autarquias e fundações,Propósito e equipe,Sei como contribuo para a missão,False,285,627,4969
+Autarquias e fundações,Propósito e equipe,Sei como contribuo para as metas da equipe,False,241,624,5016
+Instituições de ensino,Autonomia,Políticos influenciam minhas decisões,True,2349,2924,22826
+Instituições de ensino,Autonomia,Regras excessivas impedem meu trabalho,True,9312,7117,11670
+Instituições de ensino,Autonomia,Sou encorajado a encontrar novos métodos,False,4785,5667,17647
+Instituições de ensino,Autonomia,Tenho autonomia sobre como faço o trabalho,False,2653,5021,20425
+Instituições de ensino,Desenvolvimento,A liderança incentiva a capacitação,False,5570,5930,16599
+Instituições de ensino,Desenvolvimento,O feedback me ajuda a melhorar,False,1730,9104,17265
+Instituições de ensino,Desenvolvimento,Recebo treinamento suficiente,False,9156,7739,11204
+Instituições de ensino,Desenvolvimento,Tenho as habilidades necessárias,False,660,2496,24943
+Instituições de ensino,Engajamento,Estou satisfeito com meu trabalho,False,3634,4668,19797
+Instituições de ensino,Engajamento,Identifico-me com a missão da organização,False,2068,3640,22391
+Instituições de ensino,Engajamento,Recomendaria a organização para trabalhar,False,3829,4704,19566
+Instituições de ensino,Engajamento,Recomendaria a unidade para trabalhar,False,4207,4497,19395
+Instituições de ensino,Engajamento,Sinto apego à organização,False,4940,5626,17533
+Instituições de ensino,Engajamento,É importante contribuir para o interesse público,False,364,1498,26237
+Instituições de ensino,Liderança,Age como mentor,False,6186,6462,15451
+Instituições de ensino,Liderança,Ajuda a resolver conflitos,False,5829,6368,15902
+Instituições de ensino,Liderança,Ajuda equipes a se comunicarem,False,5619,6698,15782
+Instituições de ensino,Liderança,Busca o próprio desenvolvimento,False,6055,7039,15005
+Instituições de ensino,Liderança,Comunica o que espera da equipe,False,5117,5874,17108
+Instituições de ensino,Liderança,Deixa claro o propósito da equipe,False,4125,5497,18477
+Instituições de ensino,Liderança,Equilibra unidade e usuários,False,4419,6174,17506
+Instituições de ensino,Liderança,Sugere novas formas de trabalhar,False,5358,6421,16320
+Instituições de ensino,Liderança,Valoriza a comunicação transparente,False,4966,5316,17817
+Instituições de ensino,Propósito e equipe,Bom desempenho gera reconhecimento,False,7153,6659,14287
+Instituições de ensino,Propósito e equipe,Os colegas colaboram,False,3907,6117,18075
+Instituições de ensino,Propósito e equipe,Sei como contribuo para a missão,False,1108,2896,24095
+Instituições de ensino,Propósito e equipe,Sei como contribuo para as metas da equipe,False,1172,3401,23526
+Ministérios e Presidência,Autonomia,Políticos influenciam minhas decisões,True,1952,2032,10617
+Ministérios e Presidência,Autonomia,Regras excessivas impedem meu trabalho,True,4533,3742,6326
+Ministérios e Presidência,Autonomia,Sou encorajado a encontrar novos métodos,False,3051,2973,8577
+Ministérios e Presidência,Autonomia,Tenho autonomia sobre como faço o trabalho,False,2261,3466,8874
+Ministérios e Presidência,Desenvolvimento,A liderança incentiva a capacitação,False,2563,2814,9224
+Ministérios e Presidência,Desenvolvimento,O feedback me ajuda a melhorar,False,873,3878,9850
+Ministérios e Presidência,Desenvolvimento,Recebo treinamento suficiente,False,4272,3643,6686
+Ministérios e Presidência,Desenvolvimento,Tenho as habilidades necessárias,False,503,1694,12404
+Ministérios e Presidência,Engajamento,Estou satisfeito com meu trabalho,False,2072,2448,10081
+Ministérios e Presidência,Engajamento,Identifico-me com a missão da organização,False,1472,2115,11014
+Ministérios e Presidência,Engajamento,Recomendaria a organização para trabalhar,False,2301,2558,9742
+Ministérios e Presidência,Engajamento,Recomendaria a unidade para trabalhar,False,2020,2253,10328
+Ministérios e Presidência,Engajamento,Sinto apego à organização,False,2779,3048,8774
+Ministérios e Presidência,Engajamento,É importante contribuir para o interesse público,False,264,1015,13322
+Ministérios e Presidência,Liderança,Age como mentor,False,2673,2894,9034
+Ministérios e Presidência,Liderança,Ajuda a resolver conflitos,False,2571,2968,9062
+Ministérios e Presidência,Liderança,Ajuda equipes a se comunicarem,False,2492,3004,9105
+Ministérios e Presidência,Liderança,Busca o próprio desenvolvimento,False,2709,3245,8647
+Ministérios e Presidência,Liderança,Comunica o que espera da equipe,False,2231,2736,9634
+Ministérios e Presidência,Liderança,Deixa claro o propósito da equipe,False,1894,2624,10083
+Ministérios e Presidência,Liderança,Equilibra unidade e usuários,False,1971,2956,9674
+Ministérios e Presidência,Liderança,Sugere novas formas de trabalhar,False,2401,3033,9167
+Ministérios e Presidência,Liderança,Valoriza a comunicação transparente,False,2247,2522,9832
+Ministérios e Presidência,Propósito e equipe,Bom desempenho gera reconhecimento,False,3412,3005,8184
+Ministérios e Presidência,Propósito e equipe,Os colegas colaboram,False,1397,2561,10643
+Ministérios e Presidência,Propósito e equipe,Sei como contribuo para a missão,False,758,1886,11957
+Ministérios e Presidência,Propósito e equipe,Sei como contribuo para as metas da equipe,False,643,1769,12189

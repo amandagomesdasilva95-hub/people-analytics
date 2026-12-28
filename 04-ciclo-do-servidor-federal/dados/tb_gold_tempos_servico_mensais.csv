@@ -1,0 +1,944 @@
+dt_mes,tp_orgao,tp_faixa_tempo,qt_headcount,qt_desligamento
+2024-12-01,Demais órgãos,0 a 4 anos,2983,0
+2024-12-01,Demais órgãos,5 a 9 anos,4590,0
+2024-12-01,Demais órgãos,10 a 19 anos,36616,0
+2024-12-01,Demais órgãos,20 a 29 anos,11620,0
+2024-12-01,Demais órgãos,30 anos ou mais,18922,0
+2024-12-01,Ex-territórios,0 a 4 anos,17,0
+2024-12-01,Ex-territórios,5 a 9 anos,4,0
+2024-12-01,Ex-territórios,10 a 19 anos,3,0
+2024-12-01,Ex-territórios,30 anos ou mais,12021,0
+2024-12-01,Fazenda,0 a 4 anos,700,0
+2024-12-01,Fazenda,5 a 9 anos,907,0
+2024-12-01,Fazenda,10 a 19 anos,6671,0
+2024-12-01,Fazenda,20 a 29 anos,6344,0
+2024-12-01,Fazenda,30 anos ou mais,4508,0
+2024-12-01,Gestão e Inovação,0 a 4 anos,3,0
+2024-12-01,Gestão e Inovação,5 a 9 anos,295,0
+2024-12-01,Gestão e Inovação,10 a 19 anos,2021,0
+2024-12-01,Gestão e Inovação,20 a 29 anos,437,0
+2024-12-01,Gestão e Inovação,30 anos ou mais,732,0
+2024-12-01,INSS,0 a 4 anos,1226,0
+2024-12-01,INSS,5 a 9 anos,949,0
+2024-12-01,INSS,10 a 19 anos,9017,0
+2024-12-01,INSS,20 a 29 anos,3388,0
+2024-12-01,INSS,30 anos ou mais,3646,0
+2024-12-01,Institutos federais,0 a 4 anos,7895,0
+2024-12-01,Institutos federais,5 a 9 anos,20706,0
+2024-12-01,Institutos federais,10 a 19 anos,39403,0
+2024-12-01,Institutos federais,20 a 29 anos,4214,0
+2024-12-01,Institutos federais,30 anos ou mais,3611,0
+2024-12-01,Saúde,0 a 4 anos,54,0
+2024-12-01,Saúde,5 a 9 anos,706,0
+2024-12-01,Saúde,10 a 19 anos,11141,0
+2024-12-01,Saúde,20 a 29 anos,1037,0
+2024-12-01,Saúde,30 anos ou mais,3005,0
+2024-12-01,Universidades,0 a 4 anos,19234,0
+2024-12-01,Universidades,5 a 9 anos,35827,0
+2024-12-01,Universidades,10 a 19 anos,80052,0
+2024-12-01,Universidades,20 a 29 anos,22465,0
+2024-12-01,Universidades,30 anos ou mais,25579,0
+2025-01-01,Demais órgãos,0 a 4 anos,2957,5
+2025-01-01,Demais órgãos,5 a 9 anos,3411,4
+2025-01-01,Demais órgãos,10 a 19 anos,33760,44
+2025-01-01,Demais órgãos,20 a 29 anos,13561,23
+2025-01-01,Demais órgãos,30 anos ou mais,21111,110
+2025-01-01,Ex-territórios,0 a 4 anos,19,0
+2025-01-01,Ex-territórios,5 a 9 anos,3,1
+2025-01-01,Ex-territórios,10 a 19 anos,3,0
+2025-01-01,Ex-territórios,30 anos ou mais,12001,48
+2025-01-01,Fazenda,0 a 4 anos,689,1
+2025-01-01,Fazenda,5 a 9 anos,206,0
+2025-01-01,Fazenda,10 a 19 anos,7116,5
+2025-01-01,Fazenda,20 a 29 anos,5472,14
+2025-01-01,Fazenda,30 anos ou mais,5583,50
+2025-01-01,Gestão e Inovação,0 a 4 anos,2,0
+2025-01-01,Gestão e Inovação,5 a 9 anos,272,0
+2025-01-01,Gestão e Inovação,10 a 19 anos,1998,3
+2025-01-01,Gestão e Inovação,20 a 29 anos,385,1
+2025-01-01,Gestão e Inovação,30 anos ou mais,833,1
+2025-01-01,INSS,0 a 4 anos,1215,6
+2025-01-01,INSS,5 a 9 anos,863,0
+2025-01-01,INSS,10 a 19 anos,8554,8
+2025-01-01,INSS,20 a 29 anos,3588,4
+2025-01-01,INSS,30 anos ou mais,3955,29
+2025-01-01,Institutos federais,0 a 4 anos,6877,16
+2025-01-01,Institutos federais,5 a 9 anos,16377,15
+2025-01-01,Institutos federais,10 a 19 anos,44261,27
+2025-01-01,Institutos federais,20 a 29 anos,3474,5
+2025-01-01,Institutos federais,30 anos ou mais,4929,18
+2025-01-01,Saúde,0 a 4 anos,53,0
+2025-01-01,Saúde,5 a 9 anos,201,1
+2025-01-01,Saúde,10 a 19 anos,11606,19
+2025-01-01,Saúde,20 a 29 anos,617,7
+2025-01-01,Saúde,30 anos ou mais,3431,20
+2025-01-01,Universidades,0 a 4 anos,16976,41
+2025-01-01,Universidades,5 a 9 anos,30538,34
+2025-01-01,Universidades,10 a 19 anos,85567,65
+2025-01-01,Universidades,20 a 29 anos,20931,39
+2025-01-01,Universidades,30 anos ou mais,29180,141
+2025-02-01,Demais órgãos,0 a 4 anos,3087,10
+2025-02-01,Demais órgãos,5 a 9 anos,3409,8
+2025-02-01,Demais órgãos,10 a 19 anos,33721,45
+2025-02-01,Demais órgãos,20 a 29 anos,13543,19
+2025-02-01,Demais órgãos,30 anos ou mais,20967,160
+2025-02-01,Ex-territórios,0 a 4 anos,20,0
+2025-02-01,Ex-territórios,5 a 9 anos,2,1
+2025-02-01,Ex-territórios,10 a 19 anos,3,0
+2025-02-01,Ex-territórios,30 anos ou mais,11944,61
+2025-02-01,Fazenda,0 a 4 anos,716,2
+2025-02-01,Fazenda,5 a 9 anos,206,1
+2025-02-01,Fazenda,10 a 19 anos,7104,6
+2025-02-01,Fazenda,20 a 29 anos,5464,8
+2025-02-01,Fazenda,30 anos ou mais,5543,42
+2025-02-01,Gestão e Inovação,0 a 4 anos,2,0
+2025-02-01,Gestão e Inovação,5 a 9 anos,273,0
+2025-02-01,Gestão e Inovação,10 a 19 anos,2000,3
+2025-02-01,Gestão e Inovação,20 a 29 anos,381,1
+2025-02-01,Gestão e Inovação,30 anos ou mais,817,9
+2025-02-01,INSS,0 a 4 anos,1214,0
+2025-02-01,INSS,5 a 9 anos,859,3
+2025-02-01,INSS,10 a 19 anos,8542,6
+2025-02-01,INSS,20 a 29 anos,3585,3
+2025-02-01,INSS,30 anos ou mais,3927,28
+2025-02-01,Institutos federais,0 a 4 anos,7190,10
+2025-02-01,Institutos federais,5 a 9 anos,16354,13
+2025-02-01,Institutos federais,10 a 19 anos,44215,29
+2025-02-01,Institutos federais,20 a 29 anos,3475,11
+2025-02-01,Institutos federais,30 anos ou mais,4913,18
+2025-02-01,Saúde,0 a 4 anos,53,0
+2025-02-01,Saúde,5 a 9 anos,201,0
+2025-02-01,Saúde,10 a 19 anos,11594,4
+2025-02-01,Saúde,20 a 29 anos,616,5
+2025-02-01,Saúde,30 anos ou mais,3419,18
+2025-02-01,Universidades,0 a 4 anos,17366,23
+2025-02-01,Universidades,5 a 9 anos,30488,38
+2025-02-01,Universidades,10 a 19 anos,85481,61
+2025-02-01,Universidades,20 a 29 anos,20903,35
+2025-02-01,Universidades,30 anos ou mais,29008,176
+2025-03-01,Demais órgãos,0 a 4 anos,3211,5
+2025-03-01,Demais órgãos,5 a 9 anos,3409,4
+2025-03-01,Demais órgãos,10 a 19 anos,33678,30
+2025-03-01,Demais órgãos,20 a 29 anos,13528,21
+2025-03-01,Demais órgãos,30 anos ou mais,20824,151
+2025-03-01,Ex-territórios,0 a 4 anos,20,0
+2025-03-01,Ex-territórios,5 a 9 anos,2,0
+2025-03-01,Ex-territórios,10 a 19 anos,3,0
+2025-03-01,Ex-territórios,30 anos ou mais,11889,49
+2025-03-01,Fazenda,0 a 4 anos,715,2
+2025-03-01,Fazenda,5 a 9 anos,207,0
+2025-03-01,Fazenda,10 a 19 anos,7099,5
+2025-03-01,Fazenda,20 a 29 anos,5453,11
+2025-03-01,Fazenda,30 anos ou mais,5510,37
+2025-03-01,Gestão e Inovação,0 a 4 anos,2,0
+2025-03-01,Gestão e Inovação,5 a 9 anos,272,1
+2025-03-01,Gestão e Inovação,10 a 19 anos,2004,1
+2025-03-01,Gestão e Inovação,20 a 29 anos,381,0
+2025-03-01,Gestão e Inovação,30 anos ou mais,818,2
+2025-03-01,INSS,0 a 4 anos,1211,2
+2025-03-01,INSS,5 a 9 anos,859,0
+2025-03-01,INSS,10 a 19 anos,8537,5
+2025-03-01,INSS,20 a 29 anos,3573,10
+2025-03-01,INSS,30 anos ou mais,3885,41
+2025-03-01,Institutos federais,0 a 4 anos,7260,16
+2025-03-01,Institutos federais,5 a 9 anos,16337,13
+2025-03-01,Institutos federais,10 a 19 anos,44180,25
+2025-03-01,Institutos federais,20 a 29 anos,3472,8
+2025-03-01,Institutos federais,30 anos ou mais,4874,38
+2025-03-01,Saúde,0 a 4 anos,53,0
+2025-03-01,Saúde,5 a 9 anos,200,1
+2025-03-01,Saúde,10 a 19 anos,11567,16
+2025-03-01,Saúde,20 a 29 anos,611,9
+2025-03-01,Saúde,30 anos ou mais,3385,41
+2025-03-01,Universidades,0 a 4 anos,17751,10
+2025-03-01,Universidades,5 a 9 anos,30418,23
+2025-03-01,Universidades,10 a 19 anos,85382,63
+2025-03-01,Universidades,20 a 29 anos,20854,51
+2025-03-01,Universidades,30 anos ou mais,28821,194
+2025-04-01,Demais órgãos,0 a 4 anos,3216,6
+2025-04-01,Demais órgãos,5 a 9 anos,3409,5
+2025-04-01,Demais órgãos,10 a 19 anos,33667,21
+2025-04-01,Demais órgãos,20 a 29 anos,13513,23
+2025-04-01,Demais órgãos,30 anos ou mais,20767,113
+2025-04-01,Ex-territórios,0 a 4 anos,21,0
+2025-04-01,Ex-territórios,5 a 9 anos,1,1
+2025-04-01,Ex-territórios,10 a 19 anos,3,0
+2025-04-01,Ex-territórios,30 anos ou mais,11856,31
+2025-04-01,Fazenda,0 a 4 anos,712,4
+2025-04-01,Fazenda,5 a 9 anos,207,0
+2025-04-01,Fazenda,10 a 19 anos,7097,3
+2025-04-01,Fazenda,20 a 29 anos,5430,21
+2025-04-01,Fazenda,30 anos ou mais,5484,23
+2025-04-01,Gestão e Inovação,0 a 4 anos,2,0
+2025-04-01,Gestão e Inovação,5 a 9 anos,272,0
+2025-04-01,Gestão e Inovação,10 a 19 anos,2007,1
+2025-04-01,Gestão e Inovação,20 a 29 anos,386,0
+2025-04-01,Gestão e Inovação,30 anos ou mais,812,5
+2025-04-01,INSS,0 a 4 anos,1217,1
+2025-04-01,INSS,5 a 9 anos,858,0
+2025-04-01,INSS,10 a 19 anos,8530,7
+2025-04-01,INSS,20 a 29 anos,3566,4
+2025-04-01,INSS,30 anos ou mais,3845,42
+2025-04-01,Institutos federais,0 a 4 anos,7422,5
+2025-04-01,Institutos federais,5 a 9 anos,16320,12
+2025-04-01,Institutos federais,10 a 19 anos,44141,30
+2025-04-01,Institutos federais,20 a 29 anos,3467,12
+2025-04-01,Institutos federais,30 anos ou mais,4847,29
+2025-04-01,Saúde,0 a 4 anos,54,0
+2025-04-01,Saúde,5 a 9 anos,200,0
+2025-04-01,Saúde,10 a 19 anos,11553,8
+2025-04-01,Saúde,20 a 29 anos,611,2
+2025-04-01,Saúde,30 anos ou mais,3308,25
+2025-04-01,Universidades,0 a 4 anos,17988,20
+2025-04-01,Universidades,5 a 9 anos,30378,19
+2025-04-01,Universidades,10 a 19 anos,85301,60
+2025-04-01,Universidades,20 a 29 anos,20805,53
+2025-04-01,Universidades,30 anos ou mais,28641,178
+2025-05-01,Demais órgãos,0 a 4 anos,3297,6
+2025-05-01,Demais órgãos,5 a 9 anos,3415,5
+2025-05-01,Demais órgãos,10 a 19 anos,33879,40
+2025-05-01,Demais órgãos,20 a 29 anos,13489,22
+2025-05-01,Demais órgãos,30 anos ou mais,20669,190
+2025-05-01,Ex-territórios,0 a 4 anos,19,2
+2025-05-01,Ex-territórios,5 a 9 anos,2,0
+2025-05-01,Ex-territórios,10 a 19 anos,3,0
+2025-05-01,Ex-territórios,30 anos ou mais,11811,54
+2025-05-01,Fazenda,0 a 4 anos,713,2
+2025-05-01,Fazenda,5 a 9 anos,204,1
+2025-05-01,Fazenda,10 a 19 anos,6859,5
+2025-05-01,Fazenda,20 a 29 anos,5418,13
+2025-05-01,Fazenda,30 anos ou mais,5397,20
+2025-05-01,Gestão e Inovação,0 a 4 anos,10,0
+2025-05-01,Gestão e Inovação,5 a 9 anos,266,2
+2025-05-01,Gestão e Inovação,10 a 19 anos,2002,3
+2025-05-01,Gestão e Inovação,20 a 29 anos,388,0
+2025-05-01,Gestão e Inovação,30 anos ou mais,811,1
+2025-05-01,INSS,0 a 4 anos,1223,2
+2025-05-01,INSS,5 a 9 anos,858,1
+2025-05-01,INSS,10 a 19 anos,8519,8
+2025-05-01,INSS,20 a 29 anos,3559,6
+2025-05-01,INSS,30 anos ou mais,3819,30
+2025-05-01,Institutos federais,0 a 4 anos,7598,5
+2025-05-01,Institutos federais,5 a 9 anos,16296,12
+2025-05-01,Institutos federais,10 a 19 anos,44068,28
+2025-05-01,Institutos federais,20 a 29 anos,3462,10
+2025-05-01,Institutos federais,30 anos ou mais,4822,37
+2025-05-01,Saúde,0 a 4 anos,54,0
+2025-05-01,Saúde,5 a 9 anos,201,0
+2025-05-01,Saúde,10 a 19 anos,11532,12
+2025-05-01,Saúde,20 a 29 anos,604,8
+2025-05-01,Saúde,30 anos ou mais,3289,31
+2025-05-01,Universidades,0 a 4 anos,18415,23
+2025-05-01,Universidades,5 a 9 anos,30351,26
+2025-05-01,Universidades,10 a 19 anos,85224,78
+2025-05-01,Universidades,20 a 29 anos,20756,52
+2025-05-01,Universidades,30 anos ou mais,28429,235
+2025-06-01,Demais órgãos,0 a 4 anos,3680,26
+2025-06-01,Demais órgãos,5 a 9 anos,3412,9
+2025-06-01,Demais órgãos,10 a 19 anos,33911,41
+2025-06-01,Demais órgãos,20 a 29 anos,13474,27
+2025-06-01,Demais órgãos,30 anos ou mais,20517,179
+2025-06-01,Ex-territórios,0 a 4 anos,19,0
+2025-06-01,Ex-territórios,5 a 9 anos,1,1
+2025-06-01,Ex-territórios,10 a 19 anos,3,0
+2025-06-01,Ex-territórios,30 anos ou mais,11751,70
+2025-06-01,Fazenda,0 a 4 anos,716,3
+2025-06-01,Fazenda,5 a 9 anos,204,1
+2025-06-01,Fazenda,10 a 19 anos,6781,4
+2025-06-01,Fazenda,20 a 29 anos,5410,8
+2025-06-01,Fazenda,30 anos ou mais,5340,34
+2025-06-01,Gestão e Inovação,0 a 4 anos,163,0
+2025-06-01,Gestão e Inovação,5 a 9 anos,265,0
+2025-06-01,Gestão e Inovação,10 a 19 anos,2013,1
+2025-06-01,Gestão e Inovação,20 a 29 anos,390,0
+2025-06-01,Gestão e Inovação,30 anos ou mais,808,7
+2025-06-01,INSS,0 a 4 anos,1518,4
+2025-06-01,INSS,5 a 9 anos,853,2
+2025-06-01,INSS,10 a 19 anos,8515,5
+2025-06-01,INSS,20 a 29 anos,3551,4
+2025-06-01,INSS,30 anos ou mais,3788,32
+2025-06-01,Institutos federais,0 a 4 anos,7772,16
+2025-06-01,Institutos federais,5 a 9 anos,16275,12
+2025-06-01,Institutos federais,10 a 19 anos,44040,24
+2025-06-01,Institutos federais,20 a 29 anos,3469,4
+2025-06-01,Institutos federais,30 anos ou mais,4798,31
+2025-06-01,Saúde,0 a 4 anos,169,0
+2025-06-01,Saúde,5 a 9 anos,201,0
+2025-06-01,Saúde,10 a 19 anos,11525,10
+2025-06-01,Saúde,20 a 29 anos,598,7
+2025-06-01,Saúde,30 anos ou mais,3246,42
+2025-06-01,Universidades,0 a 4 anos,18724,62
+2025-06-01,Universidades,5 a 9 anos,30291,49
+2025-06-01,Universidades,10 a 19 anos,85137,77
+2025-06-01,Universidades,20 a 29 anos,20707,48
+2025-06-01,Universidades,30 anos ou mais,28203,224
+2025-07-01,Demais órgãos,0 a 4 anos,4925,16
+2025-07-01,Demais órgãos,5 a 9 anos,3433,9
+2025-07-01,Demais órgãos,10 a 19 anos,33900,42
+2025-07-01,Demais órgãos,20 a 29 anos,13442,36
+2025-07-01,Demais órgãos,30 anos ou mais,20355,173
+2025-07-01,Ex-territórios,0 a 4 anos,20,0
+2025-07-01,Ex-territórios,5 a 9 anos,1,0
+2025-07-01,Ex-territórios,10 a 19 anos,3,0
+2025-07-01,Ex-territórios,30 anos ou mais,11688,62
+2025-07-01,Fazenda,0 a 4 anos,712,5
+2025-07-01,Fazenda,5 a 9 anos,205,0
+2025-07-01,Fazenda,10 a 19 anos,6775,3
+2025-07-01,Fazenda,20 a 29 anos,5387,19
+2025-07-01,Fazenda,30 anos ou mais,5293,53
+2025-07-01,Gestão e Inovação,0 a 4 anos,169,0
+2025-07-01,Gestão e Inovação,5 a 9 anos,264,0
+2025-07-01,Gestão e Inovação,10 a 19 anos,2013,1
+2025-07-01,Gestão e Inovação,20 a 29 anos,389,1
+2025-07-01,Gestão e Inovação,30 anos ou mais,804,6
+2025-07-01,INSS,0 a 4 anos,1514,5
+2025-07-01,INSS,5 a 9 anos,852,3
+2025-07-01,INSS,10 a 19 anos,8511,7
+2025-07-01,INSS,20 a 29 anos,3549,6
+2025-07-01,INSS,30 anos ou mais,3760,26
+2025-07-01,Institutos federais,0 a 4 anos,7874,18
+2025-07-01,Institutos federais,5 a 9 anos,16244,19
+2025-07-01,Institutos federais,10 a 19 anos,43986,42
+2025-07-01,Institutos federais,20 a 29 anos,3464,11
+2025-07-01,Institutos federais,30 anos ou mais,4752,44
+2025-07-01,Saúde,0 a 4 anos,209,0
+2025-07-01,Saúde,5 a 9 anos,202,0
+2025-07-01,Saúde,10 a 19 anos,11495,15
+2025-07-01,Saúde,20 a 29 anos,600,2
+2025-07-01,Saúde,30 anos ou mais,3214,36
+2025-07-01,Universidades,0 a 4 anos,19177,48
+2025-07-01,Universidades,5 a 9 anos,30238,53
+2025-07-01,Universidades,10 a 19 anos,85023,98
+2025-07-01,Universidades,20 a 29 anos,20640,66
+2025-07-01,Universidades,30 anos ou mais,27968,234
+2025-08-01,Demais órgãos,0 a 4 anos,5787,18
+2025-08-01,Demais órgãos,5 a 9 anos,3436,5
+2025-08-01,Demais órgãos,10 a 19 anos,33483,53
+2025-08-01,Demais órgãos,20 a 29 anos,13427,18
+2025-08-01,Demais órgãos,30 anos ou mais,20136,156
+2025-08-01,Ex-territórios,0 a 4 anos,21,1
+2025-08-01,Ex-territórios,5 a 9 anos,1,0
+2025-08-01,Ex-territórios,10 a 19 anos,3,0
+2025-08-01,Ex-territórios,30 anos ou mais,11621,68
+2025-08-01,Fazenda,0 a 4 anos,1066,2
+2025-08-01,Fazenda,5 a 9 anos,232,0
+2025-08-01,Fazenda,10 a 19 anos,6794,10
+2025-08-01,Fazenda,20 a 29 anos,5382,10
+2025-08-01,Fazenda,30 anos ou mais,5268,31
+2025-08-01,Gestão e Inovação,0 a 4 anos,325,2
+2025-08-01,Gestão e Inovação,5 a 9 anos,268,2
+2025-08-01,Gestão e Inovação,10 a 19 anos,2435,3
+2025-08-01,Gestão e Inovação,20 a 29 anos,394,0
+2025-08-01,Gestão e Inovação,30 anos ou mais,858,6
+2025-08-01,INSS,0 a 4 anos,1506,5
+2025-08-01,INSS,5 a 9 anos,849,2
+2025-08-01,INSS,10 a 19 anos,8486,13
+2025-08-01,INSS,20 a 29 anos,3542,8
+2025-08-01,INSS,30 anos ou mais,3733,28
+2025-08-01,Institutos federais,0 a 4 anos,7972,17
+2025-08-01,Institutos federais,5 a 9 anos,16213,19
+2025-08-01,Institutos federais,10 a 19 anos,43927,35
+2025-08-01,Institutos federais,20 a 29 anos,3464,7
+2025-08-01,Institutos federais,30 anos ou mais,4737,27
+2025-08-01,Saúde,0 a 4 anos,204,0
+2025-08-01,Saúde,5 a 9 anos,202,0
+2025-08-01,Saúde,10 a 19 anos,11293,9
+2025-08-01,Saúde,20 a 29 anos,595,1
+2025-08-01,Saúde,30 anos ou mais,3153,47
+2025-08-01,Universidades,0 a 4 anos,19566,62
+2025-08-01,Universidades,5 a 9 anos,30146,71
+2025-08-01,Universidades,10 a 19 anos,84858,111
+2025-08-01,Universidades,20 a 29 anos,20614,46
+2025-08-01,Universidades,30 anos ou mais,27777,206
+2025-09-01,Demais órgãos,0 a 4 anos,6356,9
+2025-09-01,Demais órgãos,5 a 9 anos,3431,5
+2025-09-01,Demais órgãos,10 a 19 anos,32930,32
+2025-09-01,Demais órgãos,20 a 29 anos,13392,26
+2025-09-01,Demais órgãos,30 anos ou mais,19885,181
+2025-09-01,Ex-territórios,0 a 4 anos,24,0
+2025-09-01,Ex-territórios,5 a 9 anos,1,0
+2025-09-01,Ex-territórios,10 a 19 anos,3,0
+2025-09-01,Ex-territórios,30 anos ou mais,11554,57
+2025-09-01,Fazenda,0 a 4 anos,1086,0
+2025-09-01,Fazenda,5 a 9 anos,232,0
+2025-09-01,Fazenda,10 a 19 anos,6782,10
+2025-09-01,Fazenda,20 a 29 anos,5373,10
+2025-09-01,Fazenda,30 anos ou mais,5217,33
+2025-09-01,Gestão e Inovação,0 a 4 anos,365,2
+2025-09-01,Gestão e Inovação,5 a 9 anos,307,1
+2025-09-01,Gestão e Inovação,10 a 19 anos,3450,2
+2025-09-01,Gestão e Inovação,20 a 29 anos,421,1
+2025-09-01,Gestão e Inovação,30 anos ou mais,994,7
+2025-09-01,INSS,0 a 4 anos,1498,4
+2025-09-01,INSS,5 a 9 anos,844,4
+2025-09-01,INSS,10 a 19 anos,8476,10
+2025-09-01,INSS,20 a 29 anos,3534,10
+2025-09-01,INSS,30 anos ou mais,3619,114
+2025-09-01,Institutos federais,0 a 4 anos,8094,12
+2025-09-01,Institutos federais,5 a 9 anos,16185,14
+2025-09-01,Institutos federais,10 a 19 anos,43887,19
+2025-09-01,Institutos federais,20 a 29 anos,3462,8
+2025-09-01,Institutos federais,30 anos ou mais,4721,19
+2025-09-01,Saúde,0 a 4 anos,189,1
+2025-09-01,Saúde,5 a 9 anos,178,1
+2025-09-01,Saúde,10 a 19 anos,10846,5
+2025-09-01,Saúde,20 a 29 anos,589,1
+2025-09-01,Saúde,30 anos ou mais,3112,21
+2025-09-01,Universidades,0 a 4 anos,20085,46
+2025-09-01,Universidades,5 a 9 anos,30082,47
+2025-09-01,Universidades,10 a 19 anos,84760,73
+2025-09-01,Universidades,20 a 29 anos,20555,69
+2025-09-01,Universidades,30 anos ou mais,27581,212
+2025-10-01,Demais órgãos,0 a 4 anos,7016,21
+2025-10-01,Demais órgãos,5 a 9 anos,3430,4
+2025-10-01,Demais órgãos,10 a 19 anos,32814,39
+2025-10-01,Demais órgãos,20 a 29 anos,13388,23
+2025-10-01,Demais órgãos,30 anos ou mais,19731,157
+2025-10-01,Ex-territórios,0 a 4 anos,25,0
+2025-10-01,Ex-territórios,5 a 9 anos,3,0
+2025-10-01,Ex-territórios,10 a 19 anos,5,0
+2025-10-01,Ex-territórios,30 anos ou mais,11851,73
+2025-10-01,Fazenda,0 a 4 anos,1142,3
+2025-10-01,Fazenda,5 a 9 anos,234,0
+2025-10-01,Fazenda,10 a 19 anos,6769,3
+2025-10-01,Fazenda,20 a 29 anos,5373,15
+2025-10-01,Fazenda,30 anos ou mais,5222,26
+2025-10-01,Gestão e Inovação,0 a 4 anos,1007,2
+2025-10-01,Gestão e Inovação,5 a 9 anos,354,1
+2025-10-01,Gestão e Inovação,10 a 19 anos,3726,4
+2025-10-01,Gestão e Inovação,20 a 29 anos,426,0
+2025-10-01,Gestão e Inovação,30 anos ou mais,1021,4
+2025-10-01,INSS,0 a 4 anos,1495,1
+2025-10-01,INSS,5 a 9 anos,845,1
+2025-10-01,INSS,10 a 19 anos,8466,12
+2025-10-01,INSS,20 a 29 anos,3535,1
+2025-10-01,INSS,30 anos ou mais,3589,33
+2025-10-01,Institutos federais,0 a 4 anos,8246,13
+2025-10-01,Institutos federais,5 a 9 anos,16164,15
+2025-10-01,Institutos federais,10 a 19 anos,43821,32
+2025-10-01,Institutos federais,20 a 29 anos,3457,8
+2025-10-01,Institutos federais,30 anos ou mais,4704,24
+2025-10-01,Saúde,0 a 4 anos,182,0
+2025-10-01,Saúde,5 a 9 anos,153,2
+2025-10-01,Saúde,10 a 19 anos,10500,19
+2025-10-01,Saúde,20 a 29 anos,577,6
+2025-10-01,Saúde,30 anos ou mais,3090,34
+2025-10-01,Universidades,0 a 4 anos,20601,50
+2025-10-01,Universidades,5 a 9 anos,30033,47
+2025-10-01,Universidades,10 a 19 anos,84656,90
+2025-10-01,Universidades,20 a 29 anos,20510,54
+2025-10-01,Universidades,30 anos ou mais,27381,217
+2025-11-01,Demais órgãos,0 a 4 anos,7222,29
+2025-11-01,Demais órgãos,5 a 9 anos,3421,12
+2025-11-01,Demais órgãos,10 a 19 anos,32740,63
+2025-11-01,Demais órgãos,20 a 29 anos,13353,33
+2025-11-01,Demais órgãos,30 anos ou mais,19579,164
+2025-11-01,Ex-territórios,0 a 4 anos,25,0
+2025-11-01,Ex-territórios,5 a 9 anos,2,2
+2025-11-01,Ex-territórios,10 a 19 anos,3,2
+2025-11-01,Ex-territórios,30 anos ou mais,11423,439
+2025-11-01,Fazenda,0 a 4 anos,1142,3
+2025-11-01,Fazenda,5 a 9 anos,234,0
+2025-11-01,Fazenda,10 a 19 anos,6763,6
+2025-11-01,Fazenda,20 a 29 anos,5344,26
+2025-11-01,Fazenda,30 anos ou mais,5183,48
+2025-11-01,Gestão e Inovação,0 a 4 anos,1140,1
+2025-11-01,Gestão e Inovação,5 a 9 anos,373,2
+2025-11-01,Gestão e Inovação,10 a 19 anos,3774,6
+2025-11-01,Gestão e Inovação,20 a 29 anos,430,1
+2025-11-01,Gestão e Inovação,30 anos ou mais,1010,10
+2025-11-01,INSS,0 a 4 anos,1491,3
+2025-11-01,INSS,5 a 9 anos,843,2
+2025-11-01,INSS,10 a 19 anos,8449,18
+2025-11-01,INSS,20 a 29 anos,3522,11
+2025-11-01,INSS,30 anos ou mais,3544,45
+2025-11-01,Institutos federais,0 a 4 anos,8361,21
+2025-11-01,Institutos federais,5 a 9 anos,16135,26
+2025-11-01,Institutos federais,10 a 19 anos,43761,41
+2025-11-01,Institutos federais,20 a 29 anos,3456,6
+2025-11-01,Institutos federais,30 anos ou mais,4681,26
+2025-11-01,Saúde,0 a 4 anos,183,0
+2025-11-01,Saúde,5 a 9 anos,153,1
+2025-11-01,Saúde,10 a 19 anos,10268,15
+2025-11-01,Saúde,20 a 29 anos,566,2
+2025-11-01,Saúde,30 anos ou mais,3024,38
+2025-11-01,Universidades,0 a 4 anos,21041,54
+2025-11-01,Universidades,5 a 9 anos,29971,50
+2025-11-01,Universidades,10 a 19 anos,84571,77
+2025-11-01,Universidades,20 a 29 anos,20449,64
+2025-11-01,Universidades,30 anos ou mais,27222,160
+2025-12-01,Demais órgãos,0 a 4 anos,8113,34
+2025-12-01,Demais órgãos,5 a 9 anos,3469,7
+2025-12-01,Demais órgãos,10 a 19 anos,32791,44
+2025-12-01,Demais órgãos,20 a 29 anos,13349,19
+2025-12-01,Demais órgãos,30 anos ou mais,19474,110
+2025-12-01,Ex-territórios,0 a 4 anos,27,0
+2025-12-01,Ex-territórios,5 a 9 anos,1,1
+2025-12-01,Ex-territórios,10 a 19 anos,3,0
+2025-12-01,Ex-territórios,30 anos ou mais,11350,79
+2025-12-01,Fazenda,0 a 4 anos,1145,0
+2025-12-01,Fazenda,5 a 9 anos,235,0
+2025-12-01,Fazenda,10 a 19 anos,6753,1
+2025-12-01,Fazenda,20 a 29 anos,5336,8
+2025-12-01,Fazenda,30 anos ou mais,5160,20
+2025-12-01,Gestão e Inovação,0 a 4 anos,1139,2
+2025-12-01,Gestão e Inovação,5 a 9 anos,376,0
+2025-12-01,Gestão e Inovação,10 a 19 anos,3766,4
+2025-12-01,Gestão e Inovação,20 a 29 anos,432,0
+2025-12-01,Gestão e Inovação,30 anos ou mais,1009,5
+2025-12-01,INSS,0 a 4 anos,1484,5
+2025-12-01,INSS,5 a 9 anos,837,2
+2025-12-01,INSS,10 a 19 anos,8412,10
+2025-12-01,INSS,20 a 29 anos,3515,4
+2025-12-01,INSS,30 anos ou mais,3508,34
+2025-12-01,Institutos federais,0 a 4 anos,8421,11
+2025-12-01,Institutos federais,5 a 9 anos,16120,13
+2025-12-01,Institutos federais,10 a 19 anos,43713,30
+2025-12-01,Institutos federais,20 a 29 anos,3453,6
+2025-12-01,Institutos federais,30 anos ou mais,4679,7
+2025-12-01,Saúde,0 a 4 anos,185,0
+2025-12-01,Saúde,5 a 9 anos,152,0
+2025-12-01,Saúde,10 a 19 anos,10016,13
+2025-12-01,Saúde,20 a 29 anos,554,2
+2025-12-01,Saúde,30 anos ou mais,2948,23
+2025-12-01,Universidades,0 a 4 anos,21307,41
+2025-12-01,Universidades,5 a 9 anos,29903,30
+2025-12-01,Universidades,10 a 19 anos,84500,61
+2025-12-01,Universidades,20 a 29 anos,20401,58
+2025-12-01,Universidades,30 anos ou mais,27062,172
+2026-01-01,Demais órgãos,0 a 4 anos,8424,24
+2026-01-01,Demais órgãos,5 a 9 anos,2590,5
+2026-01-01,Demais órgãos,10 a 19 anos,28533,35
+2026-01-01,Demais órgãos,20 a 29 anos,17667,32
+2026-01-01,Demais órgãos,30 anos ou mais,20202,141
+2026-01-01,Ex-territórios,0 a 4 anos,29,0
+2026-01-01,Ex-territórios,5 a 9 anos,3,0
+2026-01-01,Ex-territórios,10 a 19 anos,4,0
+2026-01-01,Ex-territórios,30 anos ou mais,11314,51
+2026-01-01,Fazenda,0 a 4 anos,1132,2
+2026-01-01,Fazenda,5 a 9 anos,146,0
+2026-01-01,Fazenda,10 a 19 anos,4940,4
+2026-01-01,Fazenda,20 a 29 anos,7067,16
+2026-01-01,Fazenda,30 anos ou mais,5311,22
+2026-01-01,Gestão e Inovação,0 a 4 anos,1340,3
+2026-01-01,Gestão e Inovação,5 a 9 anos,177,1
+2026-01-01,Gestão e Inovação,10 a 19 anos,3599,5
+2026-01-01,Gestão e Inovação,20 a 29 anos,783,1
+2026-01-01,Gestão e Inovação,30 anos ou mais,1041,4
+2026-01-01,INSS,0 a 4 anos,1475,5
+2026-01-01,INSS,5 a 9 anos,726,2
+2026-01-01,INSS,10 a 19 anos,7624,12
+2026-01-01,INSS,20 a 29 anos,4369,7
+2026-01-01,INSS,30 anos ou mais,3502,30
+2026-01-01,Institutos federais,0 a 4 anos,7643,13
+2026-01-01,Institutos federais,5 a 9 anos,11434,11
+2026-01-01,Institutos federais,10 a 19 anos,47988,33
+2026-01-01,Institutos federais,20 a 29 anos,4062,4
+2026-01-01,Institutos federais,30 anos ou mais,5262,15
+2026-01-01,Saúde,0 a 4 anos,226,0
+2026-01-01,Saúde,5 a 9 anos,74,0
+2026-01-01,Saúde,10 a 19 anos,7912,19
+2026-01-01,Saúde,20 a 29 anos,2123,6
+2026-01-01,Saúde,30 anos ou mais,3154,22
+2026-01-01,Universidades,0 a 4 anos,19702,45
+2026-01-01,Universidades,5 a 9 anos,24236,34
+2026-01-01,Universidades,10 a 19 anos,86375,67
+2026-01-01,Universidades,20 a 29 anos,24259,47
+2026-01-01,Universidades,30 anos ou mais,28687,154
+2026-02-01,Demais órgãos,0 a 4 anos,9291,31
+2026-02-01,Demais órgãos,5 a 9 anos,2595,5
+2026-02-01,Demais órgãos,10 a 19 anos,28516,39
+2026-02-01,Demais órgãos,20 a 29 anos,17651,20
+2026-02-01,Demais órgãos,30 anos ou mais,20077,131
+2026-02-01,Ex-territórios,0 a 4 anos,31,0
+2026-02-01,Ex-territórios,5 a 9 anos,5,0
+2026-02-01,Ex-territórios,10 a 19 anos,4,0
+2026-02-01,Ex-territórios,30 anos ou mais,11278,55
+2026-02-01,Fazenda,0 a 4 anos,1128,2
+2026-02-01,Fazenda,5 a 9 anos,146,0
+2026-02-01,Fazenda,10 a 19 anos,4940,3
+2026-02-01,Fazenda,20 a 29 anos,7057,5
+2026-02-01,Fazenda,30 anos ou mais,5298,24
+2026-02-01,Gestão e Inovação,0 a 4 anos,1361,6
+2026-02-01,Gestão e Inovação,5 a 9 anos,176,0
+2026-02-01,Gestão e Inovação,10 a 19 anos,3596,2
+2026-02-01,Gestão e Inovação,20 a 29 anos,783,1
+2026-02-01,Gestão e Inovação,30 anos ou mais,1034,7
+2026-02-01,INSS,0 a 4 anos,1471,2
+2026-02-01,INSS,5 a 9 anos,726,1
+2026-02-01,INSS,10 a 19 anos,7626,3
+2026-02-01,INSS,20 a 29 anos,4359,7
+2026-02-01,INSS,30 anos ou mais,3485,19
+2026-02-01,Institutos federais,0 a 4 anos,7987,8
+2026-02-01,Institutos federais,5 a 9 anos,11429,7
+2026-02-01,Institutos federais,10 a 19 anos,47951,36
+2026-02-01,Institutos federais,20 a 29 anos,4062,6
+2026-02-01,Institutos federais,30 anos ou mais,5253,11
+2026-02-01,Saúde,0 a 4 anos,226,0
+2026-02-01,Saúde,5 a 9 anos,74,0
+2026-02-01,Saúde,10 a 19 anos,7828,10
+2026-02-01,Saúde,20 a 29 anos,2122,3
+2026-02-01,Saúde,30 anos ou mais,3152,12
+2026-02-01,Universidades,0 a 4 anos,20025,34
+2026-02-01,Universidades,5 a 9 anos,24194,27
+2026-02-01,Universidades,10 a 19 anos,86290,69
+2026-02-01,Universidades,20 a 29 anos,24224,37
+2026-02-01,Universidades,30 anos ou mais,28589,107
+2026-03-01,Demais órgãos,0 a 4 anos,9504,16
+2026-03-01,Demais órgãos,5 a 9 anos,2601,1
+2026-03-01,Demais órgãos,10 a 19 anos,28506,28
+2026-03-01,Demais órgãos,20 a 29 anos,17630,18
+2026-03-01,Demais órgãos,30 anos ou mais,19905,170
+2026-03-01,Ex-territórios,0 a 4 anos,34,0
+2026-03-01,Ex-territórios,5 a 9 anos,9,0
+2026-03-01,Ex-territórios,10 a 19 anos,4,0
+2026-03-01,Ex-territórios,30 anos ou mais,11219,55
+2026-03-01,Fazenda,0 a 4 anos,1116,11
+2026-03-01,Fazenda,5 a 9 anos,146,1
+2026-03-01,Fazenda,10 a 19 anos,4932,7
+2026-03-01,Fazenda,20 a 29 anos,7036,24
+2026-03-01,Fazenda,30 anos ou mais,5258,42
+2026-03-01,Gestão e Inovação,0 a 4 anos,1347,1
+2026-03-01,Gestão e Inovação,5 a 9 anos,174,0
+2026-03-01,Gestão e Inovação,10 a 19 anos,3598,3
+2026-03-01,Gestão e Inovação,20 a 29 anos,784,0
+2026-03-01,Gestão e Inovação,30 anos ou mais,1029,7
+2026-03-01,INSS,0 a 4 anos,1467,3
+2026-03-01,INSS,5 a 9 anos,724,2
+2026-03-01,INSS,10 a 19 anos,7616,14
+2026-03-01,INSS,20 a 29 anos,4352,6
+2026-03-01,INSS,30 anos ou mais,3463,23
+2026-03-01,Institutos federais,0 a 4 anos,8109,11
+2026-03-01,Institutos federais,5 a 9 anos,11420,6
+2026-03-01,Institutos federais,10 a 19 anos,47896,33
+2026-03-01,Institutos federais,20 a 29 anos,4062,11
+2026-03-01,Institutos federais,30 anos ou mais,5234,24
+2026-03-01,Saúde,0 a 4 anos,224,0
+2026-03-01,Saúde,5 a 9 anos,74,0
+2026-03-01,Saúde,10 a 19 anos,7748,12
+2026-03-01,Saúde,20 a 29 anos,2112,4
+2026-03-01,Saúde,30 anos ou mais,3117,37
+2026-03-01,Universidades,0 a 4 anos,20495,31
+2026-03-01,Universidades,5 a 9 anos,24158,17
+2026-03-01,Universidades,10 a 19 anos,86231,62
+2026-03-01,Universidades,20 a 29 anos,24174,42
+2026-03-01,Universidades,30 anos ou mais,28395,205
+2026-04-01,Demais órgãos,0 a 4 anos,9311,15
+2026-04-01,Demais órgãos,5 a 9 anos,2554,6
+2026-04-01,Demais órgãos,10 a 19 anos,28092,33
+2026-04-01,Demais órgãos,20 a 29 anos,17314,22
+2026-04-01,Demais órgãos,30 anos ou mais,19629,142
+2026-04-01,Ex-territórios,0 a 4 anos,36,0
+2026-04-01,Ex-territórios,5 a 9 anos,9,0
+2026-04-01,Ex-territórios,10 a 19 anos,3,0
+2026-04-01,Ex-territórios,20 a 29 anos,1,0
+2026-04-01,Ex-territórios,30 anos ou mais,11173,43
+2026-04-01,Fazenda,0 a 4 anos,1117,5
+2026-04-01,Fazenda,5 a 9 anos,146,0
+2026-04-01,Fazenda,10 a 19 anos,4854,4
+2026-04-01,Fazenda,20 a 29 anos,7015,14
+2026-04-01,Fazenda,30 anos ou mais,5215,44
+2026-04-01,Gestão e Inovação,0 a 4 anos,1670,5
+2026-04-01,Gestão e Inovação,5 a 9 anos,222,0
+2026-04-01,Gestão e Inovação,10 a 19 anos,4210,6
+2026-04-01,Gestão e Inovação,20 a 29 anos,1097,3
+2026-04-01,Gestão e Inovação,30 anos ou mais,1190,7
+2026-04-01,INSS,0 a 4 anos,1467,1
+2026-04-01,INSS,5 a 9 anos,721,3
+2026-04-01,INSS,10 a 19 anos,7608,5
+2026-04-01,INSS,20 a 29 anos,4345,8
+2026-04-01,INSS,30 anos ou mais,3427,42
+2026-04-01,Institutos federais,0 a 4 anos,8382,9
+2026-04-01,Institutos federais,5 a 9 anos,11404,8
+2026-04-01,Institutos federais,10 a 19 anos,47848,34
+2026-04-01,Institutos federais,20 a 29 anos,4059,11
+2026-04-01,Institutos federais,30 anos ou mais,5204,35
+2026-04-01,Saúde,0 a 4 anos,224,0
+2026-04-01,Saúde,5 a 9 anos,73,0
+2026-04-01,Saúde,10 a 19 anos,7657,6
+2026-04-01,Saúde,20 a 29 anos,2103,4
+2026-04-01,Saúde,30 anos ou mais,3079,34
+2026-04-01,Universidades,0 a 4 anos,20868,26
+2026-04-01,Universidades,5 a 9 anos,24126,25
+2026-04-01,Universidades,10 a 19 anos,86138,74
+2026-04-01,Universidades,20 a 29 anos,24114,64
+2026-04-01,Universidades,30 anos ou mais,28182,219
+2026-05-01,Demais órgãos,0 a 4 anos,9428,15
+2026-05-01,Demais órgãos,5 a 9 anos,2545,5
+2026-05-01,Demais órgãos,10 a 19 anos,27893,31
+2026-05-01,Demais órgãos,20 a 29 anos,17182,24
+2026-05-01,Demais órgãos,30 anos ou mais,19444,156
+2026-05-01,Ex-territórios,0 a 4 anos,39,1
+2026-05-01,Ex-territórios,5 a 9 anos,4,4
+2026-05-01,Ex-territórios,10 a 19 anos,3,0
+2026-05-01,Ex-territórios,20 a 29 anos,1,0
+2026-05-01,Ex-territórios,30 anos ou mais,11091,81
+2026-05-01,Fazenda,0 a 4 anos,1119,2
+2026-05-01,Fazenda,5 a 9 anos,146,0
+2026-05-01,Fazenda,10 a 19 anos,4819,4
+2026-05-01,Fazenda,20 a 29 anos,7012,7
+2026-05-01,Fazenda,30 anos ou mais,5181,39
+2026-05-01,Gestão e Inovação,0 a 4 anos,1837,3
+2026-05-01,Gestão e Inovação,5 a 9 anos,243,0
+2026-05-01,Gestão e Inovação,10 a 19 anos,4445,3
+2026-05-01,Gestão e Inovação,20 a 29 anos,1211,1
+2026-05-01,Gestão e Inovação,30 anos ou mais,1241,8
+2026-05-01,INSS,0 a 4 anos,1473,1
+2026-05-01,INSS,5 a 9 anos,721,0
+2026-05-01,INSS,10 a 19 anos,7611,2
+2026-05-01,INSS,20 a 29 anos,4344,4
+2026-05-01,INSS,30 anos ou mais,3413,15
+2026-05-01,Institutos federais,0 a 4 anos,8573,16
+2026-05-01,Institutos federais,5 a 9 anos,11398,3
+2026-05-01,Institutos federais,10 a 19 anos,47782,40
+2026-05-01,Institutos federais,20 a 29 anos,4059,8
+2026-05-01,Institutos federais,30 anos ou mais,5185,24
+2026-05-01,Saúde,0 a 4 anos,240,0
+2026-05-01,Saúde,5 a 9 anos,72,0
+2026-05-01,Saúde,10 a 19 anos,7615,6
+2026-05-01,Saúde,20 a 29 anos,2090,5
+2026-05-01,Saúde,30 anos ou mais,3039,34
+2026-05-01,Universidades,0 a 4 anos,21282,40
+2026-05-01,Universidades,5 a 9 anos,24096,19
+2026-05-01,Universidades,10 a 19 anos,86048,89
+2026-05-01,Universidades,20 a 29 anos,24072,46
+2026-05-01,Universidades,30 anos ou mais,28011,178
+2026-06-01,Demais órgãos,0 a 4 anos,9785,17
+2026-06-01,Demais órgãos,5 a 9 anos,2548,1
+2026-06-01,Demais órgãos,10 a 19 anos,27877,24
+2026-06-01,Demais órgãos,20 a 29 anos,17142,31
+2026-06-01,Demais órgãos,30 anos ou mais,19288,166
+2026-06-01,Ex-territórios,0 a 4 anos,40,2
+2026-06-01,Ex-territórios,5 a 9 anos,5,0
+2026-06-01,Ex-territórios,10 a 19 anos,3,0
+2026-06-01,Ex-territórios,20 a 29 anos,1,0
+2026-06-01,Ex-territórios,30 anos ou mais,11009,80
+2026-06-01,Fazenda,0 a 4 anos,1119,0
+2026-06-01,Fazenda,5 a 9 anos,147,0
+2026-06-01,Fazenda,10 a 19 anos,4807,7
+2026-06-01,Fazenda,20 a 29 anos,6989,19
+2026-06-01,Fazenda,30 anos ou mais,5104,77
+2026-06-01,Gestão e Inovação,0 a 4 anos,2294,7
+2026-06-01,Gestão e Inovação,5 a 9 anos,243,1
+2026-06-01,Gestão e Inovação,10 a 19 anos,4448,3
+2026-06-01,Gestão e Inovação,20 a 29 anos,1211,3
+2026-06-01,Gestão e Inovação,30 anos ou mais,1240,6
+2026-06-01,INSS,0 a 4 anos,1715,3
+2026-06-01,INSS,5 a 9 anos,721,0
+2026-06-01,INSS,10 a 19 anos,7598,11
+2026-06-01,INSS,20 a 29 anos,4338,4
+2026-06-01,INSS,30 anos ou mais,3388,26
+2026-06-01,Institutos federais,0 a 4 anos,8801,14
+2026-06-01,Institutos federais,5 a 9 anos,11394,8
+2026-06-01,Institutos federais,10 a 19 anos,47743,28
+2026-06-01,Institutos federais,20 a 29 anos,4058,10
+2026-06-01,Institutos federais,30 anos ou mais,5171,17
+2026-06-01,Saúde,0 a 4 anos,302,0
+2026-06-01,Saúde,5 a 9 anos,73,0
+2026-06-01,Saúde,10 a 19 anos,7605,9
+2026-06-01,Saúde,20 a 29 anos,2083,5
+2026-06-01,Saúde,30 anos ou mais,3014,34
+2026-06-01,Universidades,0 a 4 anos,21542,34
+2026-06-01,Universidades,5 a 9 anos,24044,34
+2026-06-01,Universidades,10 a 19 anos,85962,76
+2026-06-01,Universidades,20 a 29 anos,24029,42
+2026-06-01,Universidades,30 anos ou mais,27836,175
+2026-07-01,Demais órgãos,0 a 4 anos,10333,33
+2026-07-01,Demais órgãos,5 a 9 anos,2569,0
+2026-07-01,Demais órgãos,10 a 19 anos,27857,43
+2026-07-01,Demais órgãos,20 a 29 anos,17098,30
+2026-07-01,Demais órgãos,30 anos ou mais,19113,183
+2026-07-01,Ex-territórios,0 a 4 anos,42,0
+2026-07-01,Ex-territórios,5 a 9 anos,1,4
+2026-07-01,Ex-territórios,10 a 19 anos,2,0
+2026-07-01,Ex-territórios,20 a 29 anos,1,0
+2026-07-01,Ex-territórios,30 anos ou mais,10925,83
+2026-07-01,Fazenda,0 a 4 anos,1116,1
+2026-07-01,Fazenda,5 a 9 anos,148,0
+2026-07-01,Fazenda,10 a 19 anos,4806,3
+2026-07-01,Fazenda,20 a 29 anos,6972,15
+2026-07-01,Fazenda,30 anos ou mais,5066,46
+2026-07-01,Gestão e Inovação,0 a 4 anos,2896,9
+2026-07-01,Gestão e Inovação,5 a 9 anos,249,1
+2026-07-01,Gestão e Inovação,10 a 19 anos,4459,7
+2026-07-01,Gestão e Inovação,20 a 29 anos,1232,1
+2026-07-01,Gestão e Inovação,30 anos ou mais,1237,7
+2026-07-01,INSS,0 a 4 anos,1725,5
+2026-07-01,INSS,5 a 9 anos,720,1
+2026-07-01,INSS,10 a 19 anos,7582,12
+2026-07-01,INSS,20 a 29 anos,4325,12
+2026-07-01,INSS,30 anos ou mais,3341,48
+2026-07-01,Institutos federais,0 a 4 anos,9254,8
+2026-07-01,Institutos federais,5 a 9 anos,11375,11
+2026-07-01,Institutos federais,10 a 19 anos,47697,29
+2026-07-01,Institutos federais,20 a 29 anos,4055,7
+2026-07-01,Institutos federais,30 anos ou mais,5150,23
+2026-07-01,Saúde,0 a 4 anos,455,0
+2026-07-01,Saúde,5 a 9 anos,71,0
+2026-07-01,Saúde,10 a 19 anos,7569,8
+2026-07-01,Saúde,20 a 29 anos,2074,5
+2026-07-01,Saúde,30 anos ou mais,2958,45
+2026-07-01,Universidades,0 a 4 anos,22141,40
+2026-07-01,Universidades,5 a 9 anos,23985,34
+2026-07-01,Universidades,10 a 19 anos,85873,69
+2026-07-01,Universidades,20 a 29 anos,23986,52
+2026-07-01,Universidades,30 anos ou mais,27700,140
+2026-08-01,Demais órgãos,0 a 4 anos,10370,45
+2026-08-01,Demais órgãos,5 a 9 anos,2569,5
+2026-08-01,Demais órgãos,10 a 19 anos,27808,38
+2026-08-01,Demais órgãos,20 a 29 anos,17026,29
+2026-08-01,Demais órgãos,30 anos ou mais,18937,166
+2026-08-01,Ex-territórios,0 a 4 anos,54,0
+2026-08-01,Ex-territórios,5 a 9 anos,0,1
+2026-08-01,Ex-territórios,10 a 19 anos,2,0
+2026-08-01,Ex-territórios,20 a 29 anos,1,0
+2026-08-01,Ex-territórios,30 anos ou mais,10849,81
+2026-08-01,Fazenda,0 a 4 anos,1114,2
+2026-08-01,Fazenda,5 a 9 anos,148,0
+2026-08-01,Fazenda,10 a 19 anos,4804,5
+2026-08-01,Fazenda,20 a 29 anos,6956,16
+2026-08-01,Fazenda,30 anos ou mais,5005,67
+2026-08-01,Gestão e Inovação,0 a 4 anos,3648,13
+2026-08-01,Gestão e Inovação,5 a 9 anos,256,2
+2026-08-01,Gestão e Inovação,10 a 19 anos,4489,6
+2026-08-01,Gestão e Inovação,20 a 29 anos,1275,4
+2026-08-01,Gestão e Inovação,30 anos ou mais,1237,7
+2026-08-01,INSS,0 a 4 anos,1716,9
+2026-08-01,INSS,5 a 9 anos,718,1
+2026-08-01,INSS,10 a 19 anos,7568,11
+2026-08-01,INSS,20 a 29 anos,4311,10
+2026-08-01,INSS,30 anos ou mais,3305,38
+2026-08-01,Institutos federais,0 a 4 anos,9577,15
+2026-08-01,Institutos federais,5 a 9 anos,11362,6
+2026-08-01,Institutos federais,10 a 19 anos,47630,36
+2026-08-01,Institutos federais,20 a 29 anos,4055,5
+2026-08-01,Institutos federais,30 anos ou mais,5139,14
+2026-08-01,Saúde,0 a 4 anos,504,0
+2026-08-01,Saúde,5 a 9 anos,71,0
+2026-08-01,Saúde,10 a 19 anos,7421,8
+2026-08-01,Saúde,20 a 29 anos,2030,5
+2026-08-01,Saúde,30 anos ou mais,2922,33
+2026-08-01,Universidades,0 a 4 anos,23322,55
+2026-08-01,Universidades,5 a 9 anos,23924,43
+2026-08-01,Universidades,10 a 19 anos,85764,93
+2026-08-01,Universidades,20 a 29 anos,23947,45
+2026-08-01,Universidades,30 anos ou mais,27536,170
+2026-09-01,Demais órgãos,0 a 4 anos,10604,44
+2026-09-01,Demais órgãos,5 a 9 anos,2576,1
+2026-09-01,Demais órgãos,10 a 19 anos,27778,42
+2026-09-01,Demais órgãos,20 a 29 anos,16997,39
+2026-09-01,Demais órgãos,30 anos ou mais,18778,156
+2026-09-01,Ex-territórios,0 a 4 anos,52,1
+2026-09-01,Ex-territórios,10 a 19 anos,2,0
+2026-09-01,Ex-territórios,20 a 29 anos,1,0
+2026-09-01,Ex-territórios,30 anos ou mais,10753,95
+2026-09-01,Fazenda,0 a 4 anos,1113,4
+2026-09-01,Fazenda,5 a 9 anos,147,1
+2026-09-01,Fazenda,10 a 19 anos,4793,8
+2026-09-01,Fazenda,20 a 29 anos,6940,18
+2026-09-01,Fazenda,30 anos ou mais,4967,44
+2026-09-01,Gestão e Inovação,0 a 4 anos,3863,15
+2026-09-01,Gestão e Inovação,5 a 9 anos,259,1
+2026-09-01,Gestão e Inovação,10 a 19 anos,4499,6
+2026-09-01,Gestão e Inovação,20 a 29 anos,1274,0
+2026-09-01,Gestão e Inovação,30 anos ou mais,1231,8
+2026-09-01,INSS,0 a 4 anos,1723,7
+2026-09-01,INSS,5 a 9 anos,715,3
+2026-09-01,INSS,10 a 19 anos,7568,3
+2026-09-01,INSS,20 a 29 anos,4308,3
+2026-09-01,INSS,30 anos ou mais,3266,38
+2026-09-01,Institutos federais,0 a 4 anos,9725,15
+2026-09-01,Institutos federais,5 a 9 anos,11344,7
+2026-09-01,Institutos federais,10 a 19 anos,47593,31
+2026-09-01,Institutos federais,20 a 29 anos,4054,7
+2026-09-01,Institutos federais,30 anos ou mais,5102,33
+2026-09-01,Saúde,0 a 4 anos,504,1
+2026-09-01,Saúde,5 a 9 anos,70,0
+2026-09-01,Saúde,10 a 19 anos,7342,8
+2026-09-01,Saúde,20 a 29 anos,1965,5
+2026-09-01,Saúde,30 anos ou mais,2886,29
+2026-09-01,Universidades,0 a 4 anos,23859,53
+2026-09-01,Universidades,5 a 9 anos,23881,41
+2026-09-01,Universidades,10 a 19 anos,85675,93
+2026-09-01,Universidades,20 a 29 anos,23889,58
+2026-09-01,Universidades,30 anos ou mais,27327,215
+2026-10-01,Demais órgãos,0 a 4 anos,10693,43
+2026-10-01,Demais órgãos,5 a 9 anos,2574,5
+2026-10-01,Demais órgãos,10 a 19 anos,27756,49
+2026-10-01,Demais órgãos,20 a 29 anos,17001,22
+2026-10-01,Demais órgãos,30 anos ou mais,18653,158
+2026-10-01,Ex-territórios,0 a 4 anos,55,0
+2026-10-01,Ex-territórios,5 a 9 anos,3,0
+2026-10-01,Ex-territórios,10 a 19 anos,3,1
+2026-10-01,Ex-territórios,20 a 29 anos,1,0
+2026-10-01,Ex-territórios,30 anos ou mais,10702,101
+2026-10-01,Fazenda,0 a 4 anos,1118,4
+2026-10-01,Fazenda,5 a 9 anos,148,1
+2026-10-01,Fazenda,10 a 19 anos,4791,5
+2026-10-01,Fazenda,20 a 29 anos,6922,26
+2026-10-01,Fazenda,30 anos ou mais,4939,49
+2026-10-01,Gestão e Inovação,0 a 4 anos,4044,9
+2026-10-01,Gestão e Inovação,5 a 9 anos,261,2
+2026-10-01,Gestão e Inovação,10 a 19 anos,4495,1
+2026-10-01,Gestão e Inovação,20 a 29 anos,1273,0
+2026-10-01,Gestão e Inovação,30 anos ou mais,1221,10
+2026-10-01,INSS,0 a 4 anos,1727,10
+2026-10-01,INSS,5 a 9 anos,715,1
+2026-10-01,INSS,10 a 19 anos,7559,10
+2026-10-01,INSS,20 a 29 anos,4299,11
+2026-10-01,INSS,30 anos ou mais,3239,28
+2026-10-01,Institutos federais,0 a 4 anos,9992,9
+2026-10-01,Institutos federais,5 a 9 anos,11330,9
+2026-10-01,Institutos federais,10 a 19 anos,47568,29
+2026-10-01,Institutos federais,20 a 29 anos,4051,9
+2026-10-01,Institutos federais,30 anos ou mais,5073,32
+2026-10-01,Saúde,0 a 4 anos,511,0
+2026-10-01,Saúde,5 a 9 anos,70,0
+2026-10-01,Saúde,10 a 19 anos,7319,11
+2026-10-01,Saúde,20 a 29 anos,1961,4
+2026-10-01,Saúde,30 anos ou mais,2860,31
+2026-10-01,Universidades,0 a 4 anos,24299,37
+2026-10-01,Universidades,5 a 9 anos,23868,21
+2026-10-01,Universidades,10 a 19 anos,85568,81
+2026-10-01,Universidades,20 a 29 anos,23847,42
+2026-10-01,Universidades,30 anos ou mais,27158,178
+2026-11-01,Demais órgãos,0 a 4 anos,10766,36
+2026-11-01,Demais órgãos,5 a 9 anos,2577,3
+2026-11-01,Demais órgãos,10 a 19 anos,27733,36
+2026-11-01,Demais órgãos,20 a 29 anos,16957,42
+2026-11-01,Demais órgãos,30 anos ou mais,18522,154
+2026-11-01,Ex-territórios,0 a 4 anos,56,0
+2026-11-01,Ex-territórios,5 a 9 anos,4,0
+2026-11-01,Ex-territórios,10 a 19 anos,2,0
+2026-11-01,Ex-territórios,20 a 29 anos,1,0
+2026-11-01,Ex-territórios,30 anos ou mais,10604,105
+2026-11-01,Fazenda,0 a 4 anos,1118,1
+2026-11-01,Fazenda,5 a 9 anos,148,0
+2026-11-01,Fazenda,10 a 19 anos,4792,3
+2026-11-01,Fazenda,20 a 29 anos,6895,30
+2026-11-01,Fazenda,30 anos ou mais,4876,74
+2026-11-01,Gestão e Inovação,0 a 4 anos,3996,7
+2026-11-01,Gestão e Inovação,5 a 9 anos,259,0
+2026-11-01,Gestão e Inovação,10 a 19 anos,4494,8
+2026-11-01,Gestão e Inovação,20 a 29 anos,1276,0
+2026-11-01,Gestão e Inovação,30 anos ou mais,1201,19
+2026-11-01,INSS,0 a 4 anos,1777,7
+2026-11-01,INSS,5 a 9 anos,715,2
+2026-11-01,INSS,10 a 19 anos,7550,11
+2026-11-01,INSS,20 a 29 anos,4294,8
+2026-11-01,INSS,30 anos ou mais,3219,21
+2026-11-01,Institutos federais,0 a 4 anos,10245,9
+2026-11-01,Institutos federais,5 a 9 anos,11323,4
+2026-11-01,Institutos federais,10 a 19 anos,47547,27
+2026-11-01,Institutos federais,20 a 29 anos,4050,11
+2026-11-01,Institutos federais,30 anos ou mais,5046,29
+2026-11-01,Saúde,0 a 4 anos,508,2
+2026-11-01,Saúde,5 a 9 anos,70,0
+2026-11-01,Saúde,10 a 19 anos,7301,6
+2026-11-01,Saúde,20 a 29 anos,1948,4
+2026-11-01,Saúde,30 anos ou mais,2850,10
+2026-11-01,Universidades,0 a 4 anos,24530,61
+2026-11-01,Universidades,5 a 9 anos,23844,27
+2026-11-01,Universidades,10 a 19 anos,85497,79
+2026-11-01,Universidades,20 a 29 anos,23813,36
+2026-11-01,Universidades,30 anos ou mais,27030,134

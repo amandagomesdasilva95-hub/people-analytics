@@ -7,6 +7,9 @@ const num = (v, c = 0) => v.toLocaleString("pt-BR", {minimumFractionDigits: c, m
 const pct = v => num(100 * v, 1) + "%";
 let aba = 0, fila = []; // os gráficos só são desenhados quando todos já têm lugar na página
 
+/* tabela compacta {colunas, linhas} em lista de objetos */
+const abrir = t => t.linhas.map(l => Object.fromEntries(t.colunas.map((c, i) => [c, l[i]])));
+
 /* ---------- página 16:9 ---------- */
 const palco = () => document.body.classList.contains("palco");
 const xLocal = (e, svg) => { const r = svg.getBoundingClientRect(); return (e.clientX - r.left) * svg.clientWidth / r.width; };
@@ -35,27 +38,30 @@ function moldura(titulo, series, fmt, desenha, alt = 300) {
   if (!palco()) svg.style.height = alt + "px";
   fila.push(() => desenha(svg, svg.clientWidth, palco() ? svg.clientHeight : alt));
 }
-function linhas(titulo, series, fmt, min = 0) {
+/* marca: rótulo do ponto em destaque, usado quando um filtro escolhe um dos pontos */
+function linhas(titulo, series, fmt, min = 0, marca) {
   moldura(titulo, series, fmt, (svg, w, h) => {
     const n = series[0].dados.length, todos = series.flatMap(s => s.dados.map(d => d[1]));
     const topo = Math.max(...todos), mx = min ? topo + (topo - min) * .15 : topo * 1.12;
-    const X = i => 26 + i * (w - 60) / Math.max(1, n - 1), Y = v => h - 28 - (v - min) / (mx - min) * (h - 48);
-    const salto = Math.ceil(n / Math.max(2, Math.floor(w / 72)));
+    const pad = Math.max(28, series[0].dados[0][0].length * 3.7), X = i => pad + i * (w - 2 * pad) / Math.max(1, n - 1), Y = v => h - 28 - (v - min) / (mx - min) * (h - 48);
+    const salto = Math.ceil(n / Math.max(2, Math.floor(w / (2 * pad + 16))));
     let s = `<line x1="0" x2="${w}" y1="${h - 28}" y2="${h - 28}" stroke="var(--cinza)"/>`;
     for (let i = 0; i < n; i += salto) s += `<text x="${X(i)}" y="${h - 9}" text-anchor="middle">${series[0].dados[i][0]}</text>`;
     s += `<line class="guia" y1="8" y2="${h - 28}" stroke="var(--cinza)" opacity="0"/>`;
     for (const r of series) {
       s += `<polyline fill="none" stroke="${r.cor}" stroke-width="2" stroke-linejoin="round" points="${r.dados.map((d, i) => X(i) + "," + Y(d[1])).join(" ")}"/>`;
-      for (const i of n > 1 ? [0, n - 1] : [0]) {
+      const pontos = new Set([0, n - 1]), foco = r.dados.findIndex(d => d[0] === marca);
+      if (foco >= 0) pontos.add(foco);
+      for (const i of pontos) {
         const acima = r.dados[i][1] >= Math.max(...series.map(q => q.dados[i][1]));
-        s += `<circle cx="${X(i)}" cy="${Y(r.dados[i][1])}" r="4" fill="${r.cor}" stroke="#fff" stroke-width="2"/>` +
+        s += `<circle cx="${X(i)}" cy="${Y(r.dados[i][1])}" r="${i === foco ? 6 : 4}" fill="${i === foco ? ROSA : r.cor}" stroke="#fff" stroke-width="2"/>` +
           `<text class="v" x="${X(i)}" y="${Y(r.dados[i][1]) + (acima ? -11 : 20)}" text-anchor="middle">${fmt(r.dados[i][1])}</text>`;
       }
     }
     svg.innerHTML = s;
     const guia = svg.querySelector(".guia");
     svg.onpointermove = e => {
-      const i = Math.max(0, Math.min(n - 1, Math.round((xLocal(e, svg) - 26) / ((w - 60) / Math.max(1, n - 1)))));
+      const i = Math.max(0, Math.min(n - 1, Math.round((xLocal(e, svg) - pad) / ((w - 2 * pad) / Math.max(1, n - 1)))));
       guia.setAttribute("x1", X(i)); guia.setAttribute("x2", X(i)); guia.setAttribute("opacity", 1);
       dica(e, series[0].dados[i][0] + "\n" + series.map(r => (series.length > 1 ? r.nome + ": " : "") + fmt(r.dados[i][1])).join("\n"));
     };
@@ -74,11 +80,7 @@ function barras(titulo, itens, fmt, filtra = true, destaque) {
         `<text x="${col - 8}" y="${y + 4}" text-anchor="end">${d.nome}</text><rect x="${col}" y="${y - 10}" width="${larg}" height="20" rx="4" fill="${foco ? ROSA : ROXO}"/>` +
         `<text class="v" x="${col + larg + 7}" y="${y + 4}">${fmt(d.v)}</text></g>`;
     }).join("");
-    svg.querySelectorAll(".barra").forEach(g => {
-      const troca = () => { $("#area").value = sel === g.dataset.id ? "" : g.dataset.id; desenhar(); };
-      g.onclick = troca;
-      g.onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); troca(); } };
-    });
+    filtrarAoClicar(svg, sel);
   });
 }
 /* negativo, neutro e positivo em uma barra de 100% */
@@ -116,6 +118,33 @@ function colunas(titulo, series, fmt) {
     svg.onpointerleave = () => dica();
   });
 }
+/* mapa em blocos: um quadro por estado, na posição aproximada. Mais escuro = maior diferença. */
+const BLOCOS = {Roraima: ["RR", 1, 0], Amapá: ["AP", 3, 0], Amazonas: ["AM", 1, 1], Pará: ["PA", 2, 1], Maranhão: ["MA", 3, 1], Ceará: ["CE", 4, 1], "Rio Grande do Norte": ["RN", 5, 1],
+  Acre: ["AC", 0, 2], Rondônia: ["RO", 1, 2], Tocantins: ["TO", 2, 2], Piauí: ["PI", 3, 2], Pernambuco: ["PE", 4, 2], Paraíba: ["PB", 5, 2],
+  "Mato Grosso": ["MT", 1, 3], Goiás: ["GO", 2, 3], Bahia: ["BA", 3, 3], Alagoas: ["AL", 4, 3], Sergipe: ["SE", 5, 3], "Mato Grosso do Sul": ["MS", 1, 4], "Distrito Federal": ["DF", 2, 4], "Minas Gerais": ["MG", 3, 4], "Espírito Santo": ["ES", 4, 4],
+  Paraná: ["PR", 1, 5], "São Paulo": ["SP", 2, 5], "Rio de Janeiro": ["RJ", 3, 5], "Santa Catarina": ["SC", 1, 6], "Rio Grande do Sul": ["RS", 1, 7]};
+const TONS = ["#4a22b5", "#7450d9", "#9c82e6", "#c6b6f2", "#e8e1fb"];
+function mapa(titulo, itens, fmt) {
+  const sel = $("#area").value, v = itens.map(i => i.v), mn = Math.min(...v), mx = Math.max(...v);
+  moldura(titulo, [{nome: "Valor", dados: itens.map(i => [i.nome, i.v])}], fmt, (svg, w, h) => {
+    const a = (h - 4) / 8, l = Math.min(a * 1.9, w / 6), x0 = (w - 6 * l) / 2;
+    svg.innerHTML = itens.map(d => {
+      const [uf, c, f] = BLOCOS[d.nome], t = Math.min(4, Math.floor(5 * (d.v - mn) / (mx - mn || 1))), claro = t < 2 ? " claro" : "", x = x0 + c * l, y = 2 + f * a;
+      return `<g class="barra" data-id="${d.id}" tabindex="0" role="button" aria-label="Filtrar ${d.nome}: ${fmt(d.v)}"><rect x="${x + 2}" y="${y + 2}" width="${l - 4}" height="${a - 4}" rx="4" fill="${TONS[t]}"${d.id === sel ? ` stroke="${ROSA}" stroke-width="3"` : ""}/>` +
+        `<text class="v${claro}" x="${x + l / 2}" y="${y + a / 2 + 4}" text-anchor="middle">${uf}${l > 70 ? " " + fmt(d.v) : ""}</text></g>`;
+    }).join("");
+    svg.querySelectorAll(".barra").forEach((g, i) => { g.onpointermove = e => dica(e, itens[i].nome + "\n" + fmt(itens[i].v)); g.onpointerleave = () => dica(); });
+    filtrarAoClicar(svg, sel);
+  }, 380);
+}
+/* clicar em uma barra ou estado filtra o painel inteiro; clicar de novo limpa */
+function filtrarAoClicar(svg, sel) {
+  svg.querySelectorAll(".barra").forEach(g => {
+    const troca = () => { $("#area").value = sel === g.dataset.id ? "" : g.dataset.id; desenhar(); };
+    g.onclick = troca;
+    g.onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); troca(); } };
+  });
+}
 function dica(e, t) {
   const d = $("#dica");
   if (!e) { d.style.opacity = 0; return; }
@@ -126,6 +155,8 @@ function dica(e, t) {
 
 /* ---------- navegação ---------- */
 function mostrar(p) {
+  $("#contexto").textContent = "People Analytics · " + p.contexto; // período e filtro valem para todas as abas
+  if (p.fonte) $("#fonte").textContent = p.fonte;
   document.querySelectorAll("nav button").forEach((b, i) => { b.setAttribute("aria-selected", i === aba); b.tabIndex = i === aba ? 0 : -1; });
   $("#frase").textContent = p.frase;
   $(".cartoes").innerHTML = p.cartoes.map(([n, v, d]) => `<div class="cartao"><p>${n}</p><b>${v}</b><small>${d}</small></div>`).join("");
@@ -133,6 +164,7 @@ function mostrar(p) {
   $(".grafs").innerHTML = ""; dica(); fila = []; p.graf(); fila.forEach(f => f()); scrollTo(0, y);
 }
 function iniciar(abas) {
+  $("nav").hidden = abas.length < 2;
   abas.forEach(([nome], i) => {
     const b = document.createElement("button");
     b.textContent = nome; b.setAttribute("role", "tab");

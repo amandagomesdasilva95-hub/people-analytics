@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clima e desenvolvimento | People Analytics</title>
+<meta name="description" content="Engajamento, liderança, T&D e sentimento dos servidores federais, por tipo de órgão.">
+<link rel="icon" href="../marca/icone.svg">
+<link rel="stylesheet" href="../marca/painel.css">
+</head>
+<body>
+<div class="pag">
+<header>
+  <a class="marca" href="../" title="Voltar à capa"><img src="../marca/simbolo-fundo-escuro.svg" alt="Capa"><div><h1>Clima e desenvolvimento</h1><p id="contexto">People Analytics</p></div></a>
+  <div class="filtros">
+    <label>Tipo de órgão<select id="area"><option value="">Todos</option></select></label>
+    <a class="capa" href="../">Capa</a>
+  </div>
+</header>
+<nav role="tablist" aria-label="Páginas do painel"></nav>
+<main id="conteudo" role="tabpanel">
+  <p id="frase" aria-live="polite">Carregando os dados…</p>
+  <div class="cartoes"></div>
+  <div class="grafs"></div>
+</main>
+<footer><span id="fonte">Fonte: Pesquisa Vozes do Serviço Público, 1ª edição, MGI e Enap. Taxa de resposta de 9,2%. Nota 4 e 5 = positivo, 3 = neutro, 1 e 2 = negativo; em frases negativas, a ordem se inverte. O sentimento vem das notas, não de comentários. Remuneração e carga de trabalho não são divulgadas por tipo de órgão e ficam fora do painel.</span>
+  <a href="https://github.com/amandagomesdasilva95-hub/people-analytics/tree/main/04-ciclo-do-servidor-federal">Ver código e regras de cálculo</a> · Amanda Gomes</footer>
+</div>
+<div id="dica"></div>
+<script src="../marca/painel.js"></script>
+<script>
+"use strict";
+let P, TIPOS, PERGUNTAS;
+
+/* ---------- regras de cálculo ---------- */
+// percentual negativo, neutro e positivo de uma lista de linhas da pesquisa
+function calc(ls) {
+  const s = k => ls.reduce((a, l) => a + l["qt_resposta_" + k], 0), n = s("negativo"), u = s("neutro"), p = s("positivo"), t = n + u + p;
+  return {neg: 100 * n / t, neu: 100 * u / t, pos: 100 * p / t, total: t};
+}
+const linhasDe = (tipo, f) => P.filter(l => (!tipo || l.tp_organizacao === tipo) && f(l));
+const perg = (c, t, nome = t) => ({nome, ...calc(linhasDe(c.tipo, l => l.ds_pergunta === t))});
+const doTema = (c, t) => [...new Set(P.filter(l => l.nm_tema === t).map(l => l.ds_pergunta))].map(q => perg(c, q)).sort((a, b) => b.pos - a.pos);
+const porTipo = f => TIPOS.map(t => ({id: t, nome: t, v: calc(linhasDe(t, f)).pos})).sort((a, b) => b.v - a.v);
+const saldo = v => (v > 0 ? "+" : "") + num(v);
+const cartao = (n, q) => [n, inteiro(q.pos), "respostas positivas"];
+
+/* ---------- páginas ---------- */
+const ABAS = [
+  ["Engajamento", c => { const rec = perg(c, "Recomendaria a organização para trabalhar"), sat = perg(c, "Estou satisfeito com meu trabalho"), t = porTipo(l => l.ds_pergunta === rec.nome), pior = t[t.length - 1]; return {
+    frase: c.tipo ? `${c.nome}: ${inteiro(rec.pos)} recomendam a organização como lugar para trabalhar.` : `${pior.nome}: menor recomendação como lugar para trabalhar, com ${inteiro(pior.v)}, contra ${inteiro(rec.pos)} no total.`,
+    cartoes: [cartao("Recomendam a organização", rec), cartao("Satisfeitos com o trabalho", sat), cartao("Identificam-se com a missão", perg(c, "Identifico-me com a missão da organização")), cartao("Sentem apego à organização", perg(c, "Sinto apego à organização"))],
+    graf() { sentimento("Engajamento com o trabalho e a organização", doTema(c, "Engajamento")); barras("Recomendam a organização, por tipo de órgão", t.slice().reverse(), inteiro, true, pior.nome); }}; }],
+  ["Liderança", c => { const q = doTema(c, "Liderança"), t = porTipo(l => l.nm_tema === "Liderança"), g = calc(linhasDe(c.tipo, l => l.nm_tema === "Liderança")), pior = t[t.length - 1]; return {
+    frase: `${c.nome}: a liderança vai melhor em “${q[0].nome.toLowerCase()}” e pior em “${q[q.length - 1].nome.toLowerCase()}”.`,
+    cartoes: [["Avaliação positiva da liderança", inteiro(g.pos), "média de 9 perguntas"], ["Avaliação negativa", inteiro(g.neg), "média de 9 perguntas"], cartao("Clareza de propósito", perg(c, "Deixa claro o propósito da equipe")), cartao("Age como mentor", perg(c, "Age como mentor"))],
+    graf() { sentimento("Como a equipe avalia a liderança", q); barras("Avaliação positiva da liderança, por tipo de órgão", t.slice().reverse(), inteiro, true, pior.nome); }}; }],
+  ["T&D", c => { const q = doTema(c, "Desenvolvimento"), tr = perg(c, "Recebo treinamento suficiente"), h = perg(c, "Tenho as habilidades necessárias"), t = porTipo(l => l.ds_pergunta === tr.nome), pior = t[t.length - 1]; return {
+    frase: `${c.nome}: só ${inteiro(tr.pos)} recebem treinamento suficiente, embora ${inteiro(h.pos)} se sintam habilitados.`,
+    cartoes: [cartao("Treinamento suficiente", tr), cartao("Têm as habilidades", h), cartao("Feedback ajuda a melhorar", perg(c, "O feedback me ajuda a melhorar")), cartao("Liderança incentiva a capacitação", perg(c, "A liderança incentiva a capacitação"))],
+    graf() { sentimento("Desenvolvimento na visão dos servidores", q); barras("Recebem treinamento suficiente, por tipo de órgão", t.slice().reverse(), inteiro, true, pior.nome); }}; }],
+  ["Análise de sentimento", c => { const g = calc(linhasDe(c.tipo, () => true)), temas = [...new Set(P.map(l => l.nm_tema))].map(t => ({nome: t, ...calc(linhasDe(c.tipo, l => l.nm_tema === t))})).sort((a, b) => (b.pos - b.neg) - (a.pos - a.neg));
+    const q = PERGUNTAS.map(p => perg(c, p)).sort((a, b) => (a.pos - a.neg) - (b.pos - b.neg)), pior = temas[temas.length - 1]; return {
+    frase: `${c.nome}: ${pior.nome.toLowerCase()} é o tema com pior sentimento, e “${q[0].nome.toLowerCase()}” é a pergunta mais crítica.`,
+    cartoes: [["Sentimento positivo", inteiro(g.pos), `das respostas a ${PERGUNTAS.length} perguntas`], ["Sentimento neutro", inteiro(g.neu), "das respostas"], ["Sentimento negativo", inteiro(g.neg), "das respostas"], ["Melhor tema", temas[0].nome, `saldo de ${saldo(temas[0].pos - temas[0].neg)} pontos`]],
+    graf() { sentimento("Sentimento por tema", temas); sentimento("As 7 perguntas mais críticas", q.slice(0, 7)); }}; }]];
+
+function desenhar() {
+  const tipo = $("#area").value, c = {tipo, nome: tipo || "Governo federal"};
+  const resp = calc(linhasDe(tipo, l => l.ds_pergunta === PERGUNTAS[0])).total;
+  mostrar({...ABAS[aba][1](c), contexto: `${c.nome}, pesquisa de nov/24 a jan/25, ${num(resp)} respostas`});
+}
+fetch("dados.json").then(r => { if (!r.ok) throw r.status; return r.json(); }).then(d => {
+  P = abrir(d.pesquisa); TIPOS = [...new Set(P.map(l => l.tp_organizacao))]; PERGUNTAS = [...new Set(P.map(l => l.ds_pergunta))];
+  TIPOS.forEach(t => $("#area").add(new Option(t, t)));
+  iniciar(ABAS);
+}).catch(semDados);
+</script>
+</body>
+</html>

@@ -1,4 +1,4 @@
-"""Resume a base por mês e área e grava docs/dados.json, lido pelo painel web."""
+"""Resume a base por mês e área e grava docs/gestao/dados.json, lido pelo painel web."""
 import json
 from pathlib import Path
 
@@ -19,5 +19,5 @@ base = mov.join(t["tb_gold_fato_orcamentos"].set_index(CHAVE)).join([clima, aval
 assert len(base) == base["id_calendario_fk"].nunique() * len(t["tb_gold_dim_areas"]), "falta mês ou área"
 saida = {"areas": dict(t["tb_gold_dim_areas"].astype({"id_area_pk": str}).values.tolist()),
          "linhas": base.to_dict("records")}
-(RAIZ / "docs" / "dados.json").write_text(json.dumps(saida, ensure_ascii=False), encoding="utf-8")
+(RAIZ / "docs" / "gestao" / "dados.json").write_text(json.dumps(saida, ensure_ascii=False), encoding="utf-8")
 print(len(base), "linhas exportadas")

@@ -2,9 +2,9 @@
 
 Painel interativo que responde ao que a liderança pergunta sobre pessoas: quantas são, quem sai, quanto custa e como está o engajamento.
 
-### [Abrir o painel interativo](https://amandagomesdasilva95-hub.github.io/people-analytics/)
+### [Abrir o painel interativo](https://amandagomesdasilva95-hub.github.io/people-analytics/gestao/)
 
-[![Página de custos do painel](imagens/painel-custos.png)](https://amandagomesdasilva95-hub.github.io/people-analytics/)
+[![Página de custos do painel](imagens/painel-custos.png)](https://amandagomesdasilva95-hub.github.io/people-analytics/gestao/)
 
 > **Todos os dados são simulados.** A empresa é fictícia, e os padrões foram definidos no gerador de dados.
 
@@ -54,7 +54,7 @@ Os números do painel foram conferidos com um cálculo independente em Python ([
 | `dados/base_painel.xlsx` | Base em modelo estrela, uma aba por tabela |
 | [`src/gerar_dados.py`](src/gerar_dados.py) | Geração da base simulada, com verificações |
 | [`src/exportar_web.py`](src/exportar_web.py) | Resumo por mês e área usado pelo painel |
-| [`docs/index.html`](../docs/index.html) | Painel web: regras de cálculo, filtros e gráficos |
+| [`docs/gestao/index.html`](../docs/gestao/index.html) | Painel web: regras de cálculo, filtros e gráficos |
 
 ## Como atualizar
 

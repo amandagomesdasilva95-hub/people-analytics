@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gente e Gestão | People Analytics</title>
+<meta name="description" content="Headcount, turnover, custos de pessoal e engajamento de uma empresa fictícia, com dados simulados.">
+<link rel="icon" href="../marca/icone.svg">
+<link rel="stylesheet" href="../marca/painel.css">
+</head>
+<body>
+<div class="pag">
+<header>
+  <a class="marca" href="../" title="Voltar à capa"><img src="../marca/simbolo-fundo-escuro.svg" alt="Capa"><div><h1>Gente e Gestão</h1><p id="contexto">People Analytics</p></div></a>
+  <div class="filtros">
+    <label>Ano<select id="ano"><option>2025</option><option>2024</option></select></label>
+    <label>Área<select id="area"><option value="">Todas</option></select></label>
+    <a class="capa" href="../">Capa</a>
+  </div>
+</header>
+<nav role="tablist" aria-label="Páginas do painel"></nav>
+<main id="conteudo" role="tabpanel">
+  <p id="frase" aria-live="polite">Carregando os dados…</p>
+  <div class="cartoes"></div>
+  <div class="grafs"></div>
+</main>
+<footer><span id="fonte">Dados simulados. Clique em uma barra para filtrar a área. Turnover = desligamentos ÷ headcount médio. Custo = salários + horas extras + encargos. Favorabilidade = notas 4 e 5.</span>
+  <a href="https://github.com/amandagomesdasilva95-hub/people-analytics/tree/main/03-painel-gente-e-gestao">Ver código e regras de cálculo</a> · Amanda Gomes</footer>
+</div>
+<div id="dica"></div>
+<script src="../marca/painel.js"></script>
+<script>
+"use strict";
+const milhoes = (v, c = 1) => (v < 0 ? "-" : "") + "R$ " + num(Math.abs(v) / 1e6, c) + " mi";
+const rotulo = m => MES[Math.floor(m / 100) % 100 - 1] + "/" + String(Math.floor(m / 10000)).slice(2);
+let D;
+
+/* ---------- regras de cálculo ---------- */
+const soma = (ls, c) => ls.reduce((s, l) => s + l[c], 0);
+const meses = ls => [...new Set(ls.map(l => l.id_calendario_fk))].sort((a, b) => a - b);
+const filtra = (ano, area) => D.linhas.filter(l =>
+  (!ano || Math.floor(l.id_calendario_fk / 10000) === +ano) && (!area || l.id_area_fk === +area));
+function calc(ls) {
+  const ms = meses(ls), fim = ls.filter(l => l.id_calendario_fk === ms[ms.length - 1]);
+  const medio = (soma(ls, "qt_ativo_inicial") + soma(ls, "qt_ativo_final")) / 2 / ms.length;
+  const he = soma(ls, "vl_hora_extra_brl"), sal = soma(ls, "vl_salario_brl");
+  const custo = sal + he + soma(ls, "vl_encargo_brl"), orcado = soma(ls, "vl_orcado_brl");
+  return {headcount: soma(fim, "qt_ativo_final"), adm: soma(ls, "qt_admissao"), des: soma(ls, "qt_desligamento"),
+    turnover: soma(ls, "qt_desligamento") / medio, voluntario: soma(ls, "qt_desligamento_voluntario") / medio,
+    custo, orcado, desvio: custo - orcado, desvioPct: custo / orcado - 1, he: he / sal,
+    fav: soma(ls, "qt_favoravel") / soma(ls, "qt_resposta"),
+    engaj: soma(ls, "no_nota_engajamento_sum") / soma(ls, "qt_resposta"),
+    desemp: soma(ls, "no_nota_desempenho_sum") / soma(ls, "qt_avaliacao")};
+}
+const porMes = (ls, k) => meses(ls).map(m => [rotulo(m), calc(ls.filter(l => l.id_calendario_fk === m))[k]]);
+const porArea = (ano, k) => Object.entries(D.areas).map(([id, nome]) => ({id, nome, v: calc(filtra(ano, id))[k]})).sort((a, b) => b.v - a.v);
+
+/* ---------- páginas ---------- */
+const lado = v => v >= 0 ? "acima" : "abaixo";
+const ABAS = [
+  ["Resumo executivo", c => ({
+    frase: `${c.nome}: custo ${pct(Math.abs(c.a.desvioPct))} ${lado(c.a.desvioPct)} do orçado e favorabilidade de ${pct(c.a.fav)} em ${c.ano}.`,
+    cartoes: [["Headcount", num(c.a.headcount), c.dif("headcount", num)], ["Turnover", pct(c.a.turnover), c.pp("turnover")],
+      ["Custo total", milhoes(c.a.custo), `${pct(Math.abs(c.a.desvioPct))} ${lado(c.a.desvioPct)} do orçado`],
+      ["Hora extra / salário", pct(c.a.he), c.pp("he")], ["Favorabilidade", pct(c.a.fav), c.pp("fav")]],
+    graf() { linhas("Headcount no fim do mês", [{nome: "Headcount", cor: ROXO, dados: porMes(c.ls, "headcount")}], num);
+      barras(`Turnover por área em ${c.ano}`, porArea(c.ano, "turnover"), pct, true, porArea(c.ano, "turnover")[0].nome); }})],
+  ["Movimentação", c => { const t = porArea(c.ano, "turnover")[0]; return {
+    frase: c.area ? `${c.nome}: ${num(c.a.des)} desligamentos e turnover de ${pct(c.a.turnover)} em ${c.ano}.`
+      : `${t.nome} tem o maior turnover em ${c.ano}: ${pct(t.v)}, contra ${pct(c.a.turnover)} na empresa.`,
+    cartoes: [["Admissões", num(c.a.adm), c.dif("adm", num)], ["Desligamentos", num(c.a.des), c.dif("des", num)],
+      ["Turnover", pct(c.a.turnover), c.pp("turnover")], ["Turnover voluntário", pct(c.a.voluntario), c.pp("voluntario")]],
+    graf() { colunas(`Admissões e desligamentos em ${c.ano}`, [{nome: "Admissões", cor: ROXO, dados: porMes(c.ls, "adm")}, {nome: "Desligamentos", cor: AZUL, dados: porMes(c.ls, "des")}], num);
+      linhas("Turnover por mês", [{nome: "Total", cor: ROXO, dados: porMes(c.ls, "turnover")}, {nome: "Voluntário", cor: AZUL, dados: porMes(c.ls, "voluntario")}], pct); }}; }],
+  ["Custos de pessoal", c => { const t = porArea(c.ano, "desvioPct")[0]; return {
+    frase: c.area ? `${c.nome}: custo ${pct(Math.abs(c.a.desvioPct))} ${lado(c.a.desvioPct)} do orçado em ${c.ano}.`
+      : `${t.nome} tem o maior desvio do orçamento em ${c.ano}: ${pct(t.v)}.`,
+    cartoes: [["Custo total", milhoes(c.a.custo), "salários, hora extra e encargos"], ["Custo orçado", milhoes(c.a.orcado), "plano do ano"],
+      ["Desvio", milhoes(c.a.desvio, 2), `${pct(Math.abs(c.a.desvioPct))} ${lado(c.a.desvioPct)} do orçado`], ["Hora extra / salário", pct(c.a.he), c.pp("he")]],
+    graf() { const r = porMes(c.ls, "custo"), o = porMes(c.ls, "orcado"), mn = Math.min(...r.concat(o).map(d => d[1])) * .9;
+      linhas("Realizado e orçado em R$ mi (eixo cortado)", [{nome: "Realizado", cor: ROXO, dados: r}, {nome: "Orçado", cor: AZUL, dados: o}], v => num(v / 1e6, 2), mn);
+      barras(`Desvio do orçamento por área em ${c.ano}`, porArea(c.ano, "desvioPct"), pct, true, t.nome);
+      linhas("Hora extra sobre o salário", [{nome: "Hora extra", cor: ROXO, dados: porMes(c.ls, "he")}], pct); }}; }],
+  ["Engajamento", c => { const l = porArea(c.ano, "fav"), t = l[l.length - 1]; return {
+    frase: c.area ? `${c.nome}: favorabilidade de ${pct(c.a.fav)} em ${c.ano}.` : `${t.nome} tem a menor favorabilidade em ${c.ano}: ${pct(t.v)}, contra ${pct(c.a.fav)} na empresa.`,
+    cartoes: [["Engajamento médio", num(c.a.engaj, 2), "nota de 1 a 5"], ["Favorabilidade", pct(c.a.fav), c.pp("fav")], ["Desempenho médio", num(c.a.desemp, 2), "nota de 1 a 5"]],
+    graf() { const q = ls => porMes(ls.filter(x => x.qt_resposta), "fav"), s = [{nome: "Empresa", cor: ROXO, dados: q(filtra(c.ano, ""))}];
+      if (c.area) s.push({nome: c.nome, cor: ROSA, dados: q(c.ls)});
+      linhas("Favorabilidade por pesquisa", s, pct);
+      barras(`Favorabilidade por área em ${c.ano}`, l.slice().reverse(), pct, true, t.nome); }}; }]];
+
+function desenhar() {
+  const ano = $("#ano").value, area = $("#area").value, ls = filtra(ano, area), a = calc(ls);
+  const ant = ano === "2025" ? calc(filtra("2024", area)) : null, sinal = v => (v > 0 ? "+" : "");
+  const c = {ano, area, ls, a, nome: area ? D.areas[area] : "Empresa",
+    dif: (k, f) => ant ? sinal(a[k] - ant[k]) + f(a[k] - ant[k]) + " vs. 2024" : "primeiro ano da base",
+    pp: k => ant ? sinal(a[k] - ant[k]) + num(100 * (a[k] - ant[k]), 1) + " p.p. vs. 2024" : "primeiro ano da base"};
+  const p = ABAS[aba][1](c);
+  mostrar({...p, contexto: `${c.nome}, ${ano}, empresa fictícia com dados simulados`});
+}
+fetch("dados.json").then(r => { if (!r.ok) throw r.status; return r.json(); }).then(d => {
+  D = d;
+  for (const [id, nome] of Object.entries(d.areas)) $("#area").add(new Option(nome, id));
+  iniciar(ABAS);
+}).catch(semDados);
+</script>
+</body>
+</html>

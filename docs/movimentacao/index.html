@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Movimentação de pessoas | People Analytics</title>
+<meta name="description" content="Headcount, workforce, admissões, desligamentos e turnover do governo federal, com dados abertos.">
+<link rel="icon" href="../marca/icone.svg">
+<link rel="stylesheet" href="../marca/painel.css">
+</head>
+<body>
+<div class="pag">
+<header>
+  <a class="marca" href="../" title="Voltar à capa"><img src="../marca/simbolo-fundo-escuro.svg" alt="Capa"><div><h1>Movimentação de pessoas</h1><p id="contexto">People Analytics</p></div></a>
+  <div class="filtros">
+    <label>Período<select id="per"><option value="12">Últimos 12 meses</option><option value="2025">Ano de 2025</option></select></label>
+    <label>Órgão<select id="area"><option value="">Todos</option></select></label>
+    <a class="capa" href="../">Capa</a>
+  </div>
+</header>
+<nav role="tablist" aria-label="Páginas do painel"></nav>
+<main id="conteudo" role="tabpanel">
+  <p id="frase" aria-live="polite">Carregando os dados…</p>
+  <div class="cartoes"></div>
+  <div class="grafs"></div>
+</main>
+<footer><span id="fonte">Fonte: cadastro de servidores do Portal da Transparência. Servidores civis permanentes; carreiras sigilosas, como a Polícia Federal, não entram. Ex-territórios são um quadro em extinção, sem reposição prevista. Clique em uma barra para filtrar o órgão.</span>
+  <a href="https://github.com/amandagomesdasilva95-hub/people-analytics/tree/main/04-ciclo-do-servidor-federal">Ver código e regras de cálculo</a> · Amanda Gomes</footer>
+</div>
+<div id="dica"></div>
+<script src="../marca/painel.js"></script>
+<script>
+"use strict";
+const rotulo = d => MES[+d.slice(5, 7) - 1] + "/" + d.slice(2, 4);
+let D, MESES, ORGAOS;
+
+/* ---------- regras de cálculo: tudo parte dos mesmos meses (ms) e do mesmo órgão (org) ---------- */
+const soma = (ls, c) => ls.reduce((s, l) => s + l[c], 0);
+const filtra = (ls, m, org) => ls.filter(l => l.dt_mes === m && (!org || l.tp_orgao === org));
+const anterior = m => MESES[MESES.indexOf(m) - 1];
+// headcount médio: média entre o início e o fim de cada mês
+const medio = (ls, ms, org) => ms.reduce((s, m) => s + soma(filtra(ls, anterior(m), org), "qt_headcount") + soma(filtra(ls, m, org), "qt_headcount"), 0) / 2 / ms.length;
+function calc(ms, org) {
+  const ls = ms.flatMap(m => filtra(D.ciclos, m, org)), fim = filtra(D.ciclos, ms[ms.length - 1], org), med = medio(D.ciclos, ms, org);
+  const adm = soma(ls, "qt_admissao"), apo = soma(ls, "qt_aposentadoria"), out = soma(ls, "qt_outro_desligamento");
+  const hc = soma(fim, "qt_headcount"), base = soma(fim, "qt_servidor_com_ingresso");
+  return {hc, ini: soma(filtra(D.ciclos, anterior(ms[0]), org), "qt_headcount"), adm, apo, out, des: apo + out, turnover: (apo + out) / med, turnApo: apo / med, turnOut: out / med,
+    repos: 100 * adm / (apo + out), t30: soma(fim, "qt_servidor_30_anos") / base, t5: soma(fim, "qt_servidor_ate_5_anos") / base};
+}
+const porMes = (c, k) => c.ms.map(m => [rotulo(m), calc([m], c.org)[k]]);
+const porOrgao = (c, k) => ORGAOS.map(o => ({id: o, nome: o, v: calc(c.ms, o)[k]})).sort((a, b) => b.v - a.v);
+const porTempo = c => [...new Set(D.tempo.map(t => t.tp_faixa_tempo))].map(f => { const ls = D.tempo.filter(t => t.tp_faixa_tempo === f);
+  return {nome: f, v: soma(c.ms.flatMap(m => filtra(ls, m, c.org)), "qt_desligamento") / (medio(ls, c.ms, c.org) || 1)}; }).sort((a, b) => b.v - a.v);
+function porVinculo(c) {
+  const ls = filtra(D.vinculos, c.ms[c.ms.length - 1], c.org);
+  return [...new Set(ls.map(l => l.tp_vinculo))].map(v => ({nome: v, v: soma(ls.filter(l => l.tp_vinculo === v), "qt_pessoa")})).sort((a, b) => b.v - a.v);
+}
+const saldo = v => (v > 0 ? "+" : "") + num(v);
+
+/* ---------- páginas ---------- */
+const ABAS = [
+  ["Headcount", c => ({
+    frase: `${c.nome}: ${num(c.a.hc)} servidores em ${c.fim}, ${num(Math.abs(c.a.hc - c.a.ini))} ${c.a.hc >= c.a.ini ? "a mais" : "a menos"} que no início do período.`,
+    cartoes: [["Headcount", num(c.a.hc), "em " + c.fim], ["Variação no período", (c.a.hc >= c.a.ini ? "+" : "-") + pct(Math.abs(c.a.hc / c.a.ini - 1)), saldo(c.a.hc - c.a.ini) + " pessoas"],
+      ["Admissões", num(c.a.adm), c.per], ["Desligamentos", num(c.a.des), c.per]],
+    graf() { const d = porMes(c, "hc"), v = d.map(x => x[1]), mn = Math.min(...v), mx = Math.max(...v);
+      linhas("Headcount no fim do mês (eixo cortado)", [{nome: "Headcount", cor: ROXO, dados: d}], num, mn - (mx - mn) * .5);
+      barras(`Headcount por órgão em ${c.fim}`, porOrgao(c, "hc"), num); }})],
+  ["Workforce", c => { const v = porVinculo(c), t = soma(v, "v"), o = porOrgao(c, "t30"); return {
+    frase: `${c.nome}: ${pct(c.a.t30)} dos servidores têm 30 anos ou mais de serviço, perto da aposentadoria.`,
+    cartoes: [["30 anos ou mais de serviço", pct(c.a.t30), "dos servidores permanentes"], ["Menos de 5 anos", pct(c.a.t5), "dos servidores permanentes"],
+      ["Força de trabalho total", num(t), "todos os vínculos"], ["Servidores permanentes", pct((v.find(x => x.nome === "Servidor permanente") || {v: 0}).v / t), "do total de vínculos"]],
+    graf() { barras("Servidores com 30 anos ou mais de serviço", o, pct, true, o[0].nome); barras(`Pessoas por vínculo em ${c.fim}`, v, num, false); }}; }],
+  ["Admissões", c => { const o = porOrgao(c, "repos"), t = o.filter(x => x.id !== "Ex-territórios").pop(); /* quadro em extinção, sem reposição prevista */ return {
+    frase: c.org ? `${c.nome}: ${num(c.a.repos)} admissões para cada 100 desligamentos.` : `${t.nome} tem a menor reposição: ${num(t.v)} admissões para cada 100 desligamentos.`,
+    cartoes: [["Admissões", num(c.a.adm), c.per], ["Média por mês", num(c.a.adm / 12), "admissões"], ["Reposição", num(c.a.repos), "admissões por 100 desligamentos"]],
+    graf() { colunas("Admissões e desligamentos por mês", [{nome: "Admissões", cor: ROXO, dados: porMes(c, "adm")}, {nome: "Desligamentos", cor: AZUL, dados: porMes(c, "des")}], num);
+      barras("Admissões para cada 100 desligamentos", o.slice().reverse(), num, true, t.nome); }}; }],
+  ["Desligamentos", c => { const t = porTempo(c); return {
+    frase: `${c.nome}: ${pct(c.a.apo / c.a.des)} dos desligamentos foram por aposentadoria.`,
+    cartoes: [["Desligamentos", num(c.a.des), c.per], ["Aposentadorias", num(c.a.apo), pct(c.a.apo / c.a.des) + " do total"], ["Outros motivos", num(c.a.out), "exoneração, falecimento e outros"]],
+    graf() { colunas("Desligamentos por mês", [{nome: "Aposentadoria", cor: ROXO, dados: porMes(c, "apo")}, {nome: "Outros motivos", cor: AZUL, dados: porMes(c, "out")}], num);
+      barras("Turnover por tempo de serviço", t, pct, false, t[0].nome); }}; }],
+  ["Turnover", c => { const o = porOrgao(c, "turnover"), p2 = v => num(100 * v, 2) + "%"; return {
+    frase: c.org ? `${c.nome}: turnover de ${pct(c.a.turnover)}, ${pct(c.a.turnOut)} sem contar aposentadorias.` : `Turnover de ${pct(c.a.turnover)} no governo federal. Maior taxa: ${o[0].nome}, com ${pct(o[0].v)}.`,
+    cartoes: [["Turnover", pct(c.a.turnover), c.per], ["Por aposentadoria", pct(c.a.turnApo), "do headcount médio"], ["Por outros motivos", pct(c.a.turnOut), "do headcount médio"], ["Reposição", num(c.a.repos), "admissões por 100 desligamentos"]],
+    graf() { linhas("Turnover por mês", [{nome: "Total", cor: ROXO, dados: porMes(c, "turnover")}, {nome: "Sem aposentadorias", cor: AZUL, dados: porMes(c, "turnOut")}], p2);
+      barras("Turnover por órgão", o, pct, true, o[0].nome); }}; }]];
+
+function desenhar() {
+  const org = $("#area").value, ms = $("#per").value === "12" ? MESES.slice(-12) : MESES.filter(m => m.startsWith($("#per").value));
+  const per = `${rotulo(ms[0])} a ${rotulo(ms[ms.length - 1])}`;
+  const c = {org, ms, a: calc(ms, org), nome: org || "Governo federal", fim: rotulo(ms[ms.length - 1]), per};
+  mostrar({...ABAS[aba][1](c), contexto: `${c.nome}, ${per}`});
+}
+fetch("dados.json").then(r => { if (!r.ok) throw r.status; return r.json(); }).then(d => {
+  D = {ciclos: abrir(d.ciclos), vinculos: abrir(d.vinculos), tempo: abrir(d.tempo)};
+  MESES = [...new Set(D.ciclos.map(l => l.dt_mes))].sort();
+  ORGAOS = [...new Set(D.ciclos.map(l => l.tp_orgao))];
+  ORGAOS.forEach(o => $("#area").add(new Option(o, o)));
+  iniciar(ABAS);
+}).catch(semDados);
+</script>
+</body>
+</html>

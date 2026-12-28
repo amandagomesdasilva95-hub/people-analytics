@@ -1,145 +1,937 @@
-dt_mes,tp_vinculo,qt_pessoa
-2024-12-01,Servidor permanente,404177
-2024-12-01,Empregado público,87141
-2024-12-01,Cedidos e outros,40134
-2024-12-01,Residência e Mais Médicos,37196
-2024-12-01,Contrato temporário,33196
-2024-12-01,Cargo em comissão,6597
-2025-01-01,Servidor permanente,404193
-2025-01-01,Empregado público,87439
-2025-01-01,Cedidos e outros,39985
-2025-01-01,Residência e Mais Médicos,36831
-2025-01-01,Contrato temporário,31610
-2025-01-01,Cargo em comissão,6640
-2025-02-01,Servidor permanente,404210
-2025-02-01,Empregado público,87853
-2025-02-01,Cedidos e outros,39825
-2025-02-01,Residência e Mais Médicos,36522
-2025-02-01,Contrato temporário,30750
-2025-02-01,Cargo em comissão,6651
-2025-03-01,Servidor permanente,403854
-2025-03-01,Empregado público,97414
-2025-03-01,Cedidos e outros,39644
-2025-03-01,Residência e Mais Médicos,35577
-2025-03-01,Contrato temporário,30859
-2025-03-01,Cargo em comissão,6622
-2025-04-01,Servidor permanente,403510
-2025-04-01,Empregado público,97500
-2025-04-01,Cedidos e outros,39506
-2025-04-01,Residência e Mais Médicos,36685
-2025-04-01,Contrato temporário,31619
-2025-04-01,Cargo em comissão,6691
-2025-05-01,Servidor permanente,403323
-2025-05-01,Empregado público,97560
-2025-05-01,Cedidos e outros,39374
-2025-05-01,Residência e Mais Médicos,36837
-2025-05-01,Contrato temporário,32451
-2025-05-01,Cargo em comissão,6681
-2025-06-01,Servidor permanente,403817
-2025-06-01,Empregado público,97956
-2025-06-01,Cedidos e outros,39130
-2025-06-01,Residência e Mais Médicos,36592
-2025-06-01,Contrato temporário,33527
-2025-06-01,Cargo em comissão,6639
-2025-07-01,Servidor permanente,404624
-2025-07-01,Empregado público,99436
-2025-07-01,Cedidos e outros,38964
-2025-07-01,Residência e Mais Médicos,38284
-2025-07-01,Contrato temporário,35374
-2025-07-01,Cargo em comissão,6681
-2025-08-01,Servidor permanente,405345
-2025-08-01,Empregado público,100260
-2025-08-01,Cedidos e outros,39039
-2025-08-01,Residência e Mais Médicos,38200
-2025-08-01,Contrato temporário,35697
-2025-08-01,Cargo em comissão,6669
-2025-09-01,Servidor permanente,405657
-2025-09-01,Empregado público,101555
-2025-09-01,Residência e Mais Médicos,38777
-2025-09-01,Cedidos e outros,38674
-2025-09-01,Contrato temporário,35998
-2025-09-01,Cargo em comissão,6789
-2025-10-01,Servidor permanente,407103
-2025-10-01,Empregado público,102214
-2025-10-01,Residência e Mais Médicos,38756
-2025-10-01,Cedidos e outros,38664
-2025-10-01,Contrato temporário,36824
-2025-10-01,Cargo em comissão,6808
-2025-11-01,Servidor permanente,406404
-2025-11-01,Empregado público,102969
-2025-11-01,Residência e Mais Médicos,38803
-2025-11-01,Cedidos e outros,38788
-2025-11-01,Contrato temporário,36658
-2025-11-01,Cargo em comissão,6785
-2025-12-01,Servidor permanente,406639
-2025-12-01,Empregado público,103776
-2025-12-01,Residência e Mais Médicos,39125
-2025-12-01,Cedidos e outros,38972
-2025-12-01,Contrato temporário,36586
-2025-12-01,Cargo em comissão,6834
-2026-01-01,Servidor permanente,406670
-2026-01-01,Empregado público,103724
-2026-01-01,Cedidos e outros,39336
-2026-01-01,Contrato temporário,34168
-2026-01-01,Residência e Mais Médicos,26379
-2026-01-01,Cargo em comissão,6869
-2026-02-01,Servidor permanente,407552
-2026-02-01,Empregado público,104449
-2026-02-01,Cedidos e outros,39255
-2026-02-01,Contrato temporário,32711
-2026-02-01,Residência e Mais Médicos,26418
-2026-02-01,Cargo em comissão,6871
-2026-03-01,Servidor permanente,407407
-2026-03-01,Empregado público,105062
-2026-03-01,Cedidos e outros,39220
-2026-03-01,Contrato temporário,32971
-2026-03-01,Residência e Mais Médicos,25519
-2026-03-01,Cargo em comissão,6911
-2026-04-01,Servidor permanente,407384
-2026-04-01,Empregado público,105881
-2026-04-01,Cedidos e outros,38981
-2026-04-01,Contrato temporário,33135
-2026-04-01,Residência e Mais Médicos,25250
-2026-04-01,Cargo em comissão,6886
-2026-05-01,Servidor permanente,407487
-2026-05-01,Empregado público,106533
-2026-05-01,Cedidos e outros,38906
-2026-05-01,Contrato temporário,33480
-2026-05-01,Residência e Mais Médicos,25094
-2026-05-01,Cargo em comissão,6918
-2026-06-01,Servidor permanente,408193
-2026-06-01,Empregado público,107221
-2026-06-01,Cedidos e outros,38773
-2026-06-01,Contrato temporário,36495
-2026-06-01,Residência e Mais Médicos,25640
-2026-06-01,Cargo em comissão,6874
-2026-07-01,Servidor permanente,409620
-2026-07-01,Empregado público,107659
-2026-07-01,Cedidos e outros,38748
-2026-07-01,Contrato temporário,38517
-2026-07-01,Residência e Mais Médicos,25940
-2026-07-01,Cargo em comissão,6895
-2026-08-01,Servidor permanente,410823
-2026-08-01,Empregado público,108183
-2026-08-01,Cedidos e outros,38866
-2026-08-01,Contrato temporário,38721
-2026-08-01,Residência e Mais Médicos,25862
-2026-08-01,Cargo em comissão,6849
-2026-09-01,Servidor permanente,410877
-2026-09-01,Empregado público,108649
-2026-09-01,Cedidos e outros,38918
-2026-09-01,Contrato temporário,38667
-2026-09-01,Residência e Mais Médicos,25790
-2026-09-01,Cargo em comissão,6836
-2026-10-01,Servidor permanente,411111
-2026-10-01,Empregado público,108998
-2026-10-01,Cedidos e outros,38895
-2026-10-01,Contrato temporário,38339
-2026-10-01,Residência e Mais Médicos,25981
-2026-10-01,Cargo em comissão,6842
-2026-11-01,Servidor permanente,410863
-2026-11-01,Empregado público,109195
-2026-11-01,Cedidos e outros,38805
-2026-11-01,Contrato temporário,37978
-2026-11-01,Residência e Mais Médicos,25865
-2026-11-01,Cargo em comissão,6831
+dt_mes,tp_orgao,tp_vinculo,qt_pessoa
+2024-12-01,Demais órgãos,Empregado público,80016
+2024-12-01,Demais órgãos,Servidor permanente,75526
+2024-12-01,Demais órgãos,Contrato temporário,14457
+2024-12-01,Demais órgãos,Cedidos e outros,14175
+2024-12-01,Demais órgãos,Cargo em comissão,5964
+2024-12-01,Demais órgãos,Residência e Mais Médicos,1229
+2024-12-01,Ex-territórios,Servidor permanente,12045
+2024-12-01,Ex-territórios,Empregado público,6716
+2024-12-01,Ex-territórios,Cedidos e outros,602
+2024-12-01,Fazenda,Servidor permanente,19146
+2024-12-01,Fazenda,Cedidos e outros,1438
+2024-12-01,Fazenda,Empregado público,209
+2024-12-01,Fazenda,Cargo em comissão,186
+2024-12-01,Gestão e Inovação,Servidor permanente,3496
+2024-12-01,Gestão e Inovação,Cedidos e outros,1261
+2024-12-01,Gestão e Inovação,Contrato temporário,187
+2024-12-01,Gestão e Inovação,Cargo em comissão,174
+2024-12-01,Gestão e Inovação,Empregado público,116
+2024-12-01,INSS,Servidor permanente,18279
+2024-12-01,INSS,Cedidos e outros,840
+2024-12-01,INSS,Cargo em comissão,29
+2024-12-01,INSS,Empregado público,14
+2024-12-01,Institutos federais,Servidor permanente,76570
+2024-12-01,Institutos federais,Contrato temporário,5507
+2024-12-01,Institutos federais,Cedidos e outros,894
+2024-12-01,Institutos federais,Cargo em comissão,11
+2024-12-01,Institutos federais,Empregado público,4
+2024-12-01,Saúde,Residência e Mais Médicos,22954
+2024-12-01,Saúde,Cedidos e outros,18018
+2024-12-01,Saúde,Servidor permanente,16009
+2024-12-01,Saúde,Contrato temporário,5171
+2024-12-01,Saúde,Cargo em comissão,133
+2024-12-01,Saúde,Empregado público,39
+2024-12-01,Universidades,Servidor permanente,183106
+2024-12-01,Universidades,Residência e Mais Médicos,13013
+2024-12-01,Universidades,Contrato temporário,7874
+2024-12-01,Universidades,Cedidos e outros,2906
+2024-12-01,Universidades,Cargo em comissão,100
+2024-12-01,Universidades,Empregado público,27
+2025-01-01,Demais órgãos,Empregado público,80117
+2025-01-01,Demais órgãos,Servidor permanente,75594
+2025-01-01,Demais órgãos,Cedidos e outros,14127
+2025-01-01,Demais órgãos,Contrato temporário,13169
+2025-01-01,Demais órgãos,Cargo em comissão,5996
+2025-01-01,Demais órgãos,Residência e Mais Médicos,1227
+2025-01-01,Ex-territórios,Servidor permanente,12025
+2025-01-01,Ex-territórios,Empregado público,6916
+2025-01-01,Ex-territórios,Cedidos e outros,624
+2025-01-01,Fazenda,Servidor permanente,19083
+2025-01-01,Fazenda,Cedidos e outros,1429
+2025-01-01,Fazenda,Empregado público,208
+2025-01-01,Fazenda,Cargo em comissão,187
+2025-01-01,Gestão e Inovação,Servidor permanente,3499
+2025-01-01,Gestão e Inovação,Cedidos e outros,1249
+2025-01-01,Gestão e Inovação,Contrato temporário,184
+2025-01-01,Gestão e Inovação,Cargo em comissão,173
+2025-01-01,Gestão e Inovação,Empregado público,114
+2025-01-01,INSS,Servidor permanente,18228
+2025-01-01,INSS,Cedidos e outros,843
+2025-01-01,INSS,Cargo em comissão,31
+2025-01-01,INSS,Empregado público,14
+2025-01-01,Institutos federais,Servidor permanente,76650
+2025-01-01,Institutos federais,Contrato temporário,5415
+2025-01-01,Institutos federais,Cedidos e outros,898
+2025-01-01,Institutos federais,Cargo em comissão,11
+2025-01-01,Institutos federais,Empregado público,4
+2025-01-01,Saúde,Residência e Mais Médicos,22638
+2025-01-01,Saúde,Cedidos e outros,17924
+2025-01-01,Saúde,Servidor permanente,15975
+2025-01-01,Saúde,Contrato temporário,5115
+2025-01-01,Saúde,Cargo em comissão,138
+2025-01-01,Saúde,Empregado público,40
+2025-01-01,Universidades,Servidor permanente,183139
+2025-01-01,Universidades,Residência e Mais Médicos,12966
+2025-01-01,Universidades,Contrato temporário,7727
+2025-01-01,Universidades,Cedidos e outros,2891
+2025-01-01,Universidades,Cargo em comissão,104
+2025-01-01,Universidades,Empregado público,26
+2025-02-01,Demais órgãos,Empregado público,80540
+2025-02-01,Demais órgãos,Servidor permanente,75516
+2025-02-01,Demais órgãos,Cedidos e outros,14053
+2025-02-01,Demais órgãos,Contrato temporário,12725
+2025-02-01,Demais órgãos,Cargo em comissão,6019
+2025-02-01,Demais órgãos,Residência e Mais Médicos,1226
+2025-02-01,Ex-territórios,Servidor permanente,11969
+2025-02-01,Ex-territórios,Empregado público,6919
+2025-02-01,Ex-territórios,Cedidos e outros,626
+2025-02-01,Fazenda,Servidor permanente,19049
+2025-02-01,Fazenda,Cedidos e outros,1436
+2025-02-01,Fazenda,Empregado público,196
+2025-02-01,Fazenda,Cargo em comissão,184
+2025-02-01,Gestão e Inovação,Servidor permanente,3481
+2025-02-01,Gestão e Inovação,Cedidos e outros,1248
+2025-02-01,Gestão e Inovação,Contrato temporário,245
+2025-02-01,Gestão e Inovação,Cargo em comissão,171
+2025-02-01,Gestão e Inovação,Empregado público,114
+2025-02-01,INSS,Servidor permanente,18179
+2025-02-01,INSS,Cedidos e outros,841
+2025-02-01,INSS,Cargo em comissão,30
+2025-02-01,INSS,Empregado público,14
+2025-02-01,Institutos federais,Servidor permanente,76874
+2025-02-01,Institutos federais,Contrato temporário,5300
+2025-02-01,Institutos federais,Cedidos e outros,903
+2025-02-01,Institutos federais,Cargo em comissão,11
+2025-02-01,Institutos federais,Empregado público,4
+2025-02-01,Saúde,Residência e Mais Médicos,22391
+2025-02-01,Saúde,Cedidos e outros,17822
+2025-02-01,Saúde,Servidor permanente,15951
+2025-02-01,Saúde,Contrato temporário,5036
+2025-02-01,Saúde,Cargo em comissão,138
+2025-02-01,Saúde,Empregado público,40
+2025-02-01,Universidades,Servidor permanente,183191
+2025-02-01,Universidades,Residência e Mais Médicos,12905
+2025-02-01,Universidades,Contrato temporário,7444
+2025-02-01,Universidades,Cedidos e outros,2896
+2025-02-01,Universidades,Cargo em comissão,98
+2025-02-01,Universidades,Empregado público,26
+2025-03-01,Demais órgãos,Empregado público,90105
+2025-03-01,Demais órgãos,Servidor permanente,75441
+2025-03-01,Demais órgãos,Cedidos e outros,14027
+2025-03-01,Demais órgãos,Contrato temporário,13026
+2025-03-01,Demais órgãos,Cargo em comissão,5984
+2025-03-01,Demais órgãos,Residência e Mais Médicos,1196
+2025-03-01,Ex-territórios,Servidor permanente,11913
+2025-03-01,Ex-territórios,Empregado público,6918
+2025-03-01,Ex-territórios,Cedidos e outros,626
+2025-03-01,Fazenda,Servidor permanente,19001
+2025-03-01,Fazenda,Cedidos e outros,1434
+2025-03-01,Fazenda,Empregado público,194
+2025-03-01,Fazenda,Cargo em comissão,187
+2025-03-01,Gestão e Inovação,Servidor permanente,3483
+2025-03-01,Gestão e Inovação,Cedidos e outros,1241
+2025-03-01,Gestão e Inovação,Contrato temporário,245
+2025-03-01,Gestão e Inovação,Cargo em comissão,172
+2025-03-01,Gestão e Inovação,Empregado público,113
+2025-03-01,INSS,Servidor permanente,18117
+2025-03-01,INSS,Cedidos e outros,840
+2025-03-01,INSS,Cargo em comissão,30
+2025-03-01,INSS,Empregado público,14
+2025-03-01,Institutos federais,Servidor permanente,76845
+2025-03-01,Institutos federais,Contrato temporário,5233
+2025-03-01,Institutos federais,Cedidos e outros,905
+2025-03-01,Institutos federais,Cargo em comissão,11
+2025-03-01,Institutos federais,Empregado público,4
+2025-03-01,Saúde,Residência e Mais Médicos,21897
+2025-03-01,Saúde,Cedidos e outros,17674
+2025-03-01,Saúde,Servidor permanente,15884
+2025-03-01,Saúde,Contrato temporário,4990
+2025-03-01,Saúde,Cargo em comissão,141
+2025-03-01,Saúde,Empregado público,40
+2025-03-01,Universidades,Servidor permanente,183170
+2025-03-01,Universidades,Residência e Mais Médicos,12484
+2025-03-01,Universidades,Contrato temporário,7365
+2025-03-01,Universidades,Cedidos e outros,2897
+2025-03-01,Universidades,Cargo em comissão,97
+2025-03-01,Universidades,Empregado público,26
+2025-04-01,Demais órgãos,Empregado público,90190
+2025-04-01,Demais órgãos,Servidor permanente,75359
+2025-04-01,Demais órgãos,Cedidos e outros,14017
+2025-04-01,Demais órgãos,Contrato temporário,13283
+2025-04-01,Demais órgãos,Cargo em comissão,6046
+2025-04-01,Demais órgãos,Residência e Mais Médicos,1675
+2025-04-01,Ex-territórios,Servidor permanente,11880
+2025-04-01,Ex-territórios,Empregado público,6923
+2025-04-01,Ex-territórios,Cedidos e outros,628
+2025-04-01,Fazenda,Servidor permanente,18947
+2025-04-01,Fazenda,Cedidos e outros,1428
+2025-04-01,Fazenda,Empregado público,191
+2025-04-01,Fazenda,Cargo em comissão,190
+2025-04-01,Gestão e Inovação,Servidor permanente,3485
+2025-04-01,Gestão e Inovação,Cedidos e outros,1232
+2025-04-01,Gestão e Inovação,Contrato temporário,237
+2025-04-01,Gestão e Inovação,Cargo em comissão,173
+2025-04-01,Gestão e Inovação,Empregado público,113
+2025-04-01,INSS,Servidor permanente,18068
+2025-04-01,INSS,Cedidos e outros,840
+2025-04-01,INSS,Cargo em comissão,29
+2025-04-01,INSS,Empregado público,14
+2025-04-01,Institutos federais,Servidor permanente,76914
+2025-04-01,Institutos federais,Contrato temporário,5383
+2025-04-01,Institutos federais,Cedidos e outros,901
+2025-04-01,Institutos federais,Cargo em comissão,12
+2025-04-01,Institutos federais,Empregado público,4
+2025-04-01,Saúde,Residência e Mais Médicos,21283
+2025-04-01,Saúde,Cedidos e outros,17559
+2025-04-01,Saúde,Servidor permanente,15795
+2025-04-01,Saúde,Contrato temporário,4967
+2025-04-01,Saúde,Cargo em comissão,148
+2025-04-01,Saúde,Empregado público,39
+2025-04-01,Universidades,Servidor permanente,183062
+2025-04-01,Universidades,Residência e Mais Médicos,13727
+2025-04-01,Universidades,Contrato temporário,7749
+2025-04-01,Universidades,Cedidos e outros,2901
+2025-04-01,Universidades,Cargo em comissão,93
+2025-04-01,Universidades,Empregado público,26
+2025-05-01,Demais órgãos,Empregado público,90112
+2025-05-01,Demais órgãos,Servidor permanente,75638
+2025-05-01,Demais órgãos,Cedidos e outros,14002
+2025-05-01,Demais órgãos,Contrato temporário,13267
+2025-05-01,Demais órgãos,Cargo em comissão,6041
+2025-05-01,Demais órgãos,Residência e Mais Médicos,1679
+2025-05-01,Ex-territórios,Servidor permanente,11834
+2025-05-01,Ex-territórios,Empregado público,7063
+2025-05-01,Ex-territórios,Cedidos e outros,631
+2025-05-01,Fazenda,Servidor permanente,18501
+2025-05-01,Fazenda,Cedidos e outros,1422
+2025-05-01,Fazenda,Empregado público,190
+2025-05-01,Fazenda,Cargo em comissão,189
+2025-05-01,Gestão e Inovação,Servidor permanente,3485
+2025-05-01,Gestão e Inovação,Cedidos e outros,1227
+2025-05-01,Gestão e Inovação,Contrato temporário,309
+2025-05-01,Gestão e Inovação,Cargo em comissão,169
+2025-05-01,Gestão e Inovação,Empregado público,114
+2025-05-01,INSS,Servidor permanente,18028
+2025-05-01,INSS,Cedidos e outros,840
+2025-05-01,INSS,Cargo em comissão,34
+2025-05-01,INSS,Empregado público,14
+2025-05-01,Institutos federais,Servidor permanente,76964
+2025-05-01,Institutos federais,Contrato temporário,5614
+2025-05-01,Institutos federais,Cedidos e outros,916
+2025-05-01,Institutos federais,Cargo em comissão,11
+2025-05-01,Institutos federais,Empregado público,4
+2025-05-01,Saúde,Residência e Mais Médicos,21485
+2025-05-01,Saúde,Cedidos e outros,17425
+2025-05-01,Saúde,Servidor permanente,15747
+2025-05-01,Saúde,Contrato temporário,4941
+2025-05-01,Saúde,Cargo em comissão,148
+2025-05-01,Saúde,Empregado público,38
+2025-05-01,Universidades,Servidor permanente,183126
+2025-05-01,Universidades,Residência e Mais Médicos,13673
+2025-05-01,Universidades,Contrato temporário,8320
+2025-05-01,Universidades,Cedidos e outros,2911
+2025-05-01,Universidades,Cargo em comissão,89
+2025-05-01,Universidades,Empregado público,25
+2025-06-01,Demais órgãos,Empregado público,90295
+2025-06-01,Demais órgãos,Servidor permanente,75771
+2025-06-01,Demais órgãos,Contrato temporário,14667
+2025-06-01,Demais órgãos,Cedidos e outros,13924
+2025-06-01,Demais órgãos,Cargo em comissão,6006
+2025-06-01,Demais órgãos,Residência e Mais Médicos,1673
+2025-06-01,Ex-territórios,Servidor permanente,11773
+2025-06-01,Ex-territórios,Empregado público,7303
+2025-06-01,Ex-territórios,Cedidos e outros,659
+2025-06-01,Fazenda,Servidor permanente,18467
+2025-06-01,Fazenda,Cedidos e outros,1410
+2025-06-01,Fazenda,Cargo em comissão,189
+2025-06-01,Fazenda,Empregado público,166
+2025-06-01,Gestão e Inovação,Servidor permanente,3644
+2025-06-01,Gestão e Inovação,Cedidos e outros,1216
+2025-06-01,Gestão e Inovação,Contrato temporário,293
+2025-06-01,Gestão e Inovação,Cargo em comissão,166
+2025-06-01,Gestão e Inovação,Empregado público,112
+2025-06-01,INSS,Servidor permanente,18276
+2025-06-01,INSS,Cedidos e outros,843
+2025-06-01,INSS,Cargo em comissão,31
+2025-06-01,INSS,Empregado público,14
+2025-06-01,Institutos federais,Servidor permanente,77072
+2025-06-01,Institutos federais,Contrato temporário,5571
+2025-06-01,Institutos federais,Cedidos e outros,904
+2025-06-01,Institutos federais,Cargo em comissão,11
+2025-06-01,Institutos federais,Empregado público,4
+2025-06-01,Saúde,Residência e Mais Médicos,21317
+2025-06-01,Saúde,Cedidos e outros,17261
+2025-06-01,Saúde,Servidor permanente,15807
+2025-06-01,Saúde,Contrato temporário,4901
+2025-06-01,Saúde,Cargo em comissão,147
+2025-06-01,Saúde,Empregado público,38
+2025-06-01,Universidades,Servidor permanente,183007
+2025-06-01,Universidades,Residência e Mais Médicos,13602
+2025-06-01,Universidades,Contrato temporário,8095
+2025-06-01,Universidades,Cedidos e outros,2913
+2025-06-01,Universidades,Cargo em comissão,89
+2025-06-01,Universidades,Empregado público,24
+2025-07-01,Demais órgãos,Empregado público,91618
+2025-07-01,Demais órgãos,Servidor permanente,76832
+2025-07-01,Demais órgãos,Contrato temporário,16620
+2025-07-01,Demais órgãos,Cedidos e outros,13881
+2025-07-01,Demais órgãos,Cargo em comissão,6045
+2025-07-01,Demais órgãos,Residência e Mais Médicos,1650
+2025-07-01,Ex-territórios,Servidor permanente,11711
+2025-07-01,Ex-territórios,Empregado público,7477
+2025-07-01,Ex-territórios,Cedidos e outros,664
+2025-07-01,Fazenda,Servidor permanente,18388
+2025-07-01,Fazenda,Cedidos e outros,1399
+2025-07-01,Fazenda,Cargo em comissão,189
+2025-07-01,Fazenda,Empregado público,148
+2025-07-01,Gestão e Inovação,Servidor permanente,3649
+2025-07-01,Gestão e Inovação,Cedidos e outros,1209
+2025-07-01,Gestão e Inovação,Contrato temporário,283
+2025-07-01,Gestão e Inovação,Cargo em comissão,165
+2025-07-01,Gestão e Inovação,Empregado público,112
+2025-07-01,INSS,Servidor permanente,18236
+2025-07-01,INSS,Cedidos e outros,840
+2025-07-01,INSS,Cargo em comissão,29
+2025-07-01,INSS,Empregado público,14
+2025-07-01,Institutos federais,Servidor permanente,77039
+2025-07-01,Institutos federais,Contrato temporário,5574
+2025-07-01,Institutos federais,Cedidos e outros,904
+2025-07-01,Institutos federais,Cargo em comissão,13
+2025-07-01,Institutos federais,Empregado público,4
+2025-07-01,Saúde,Residência e Mais Médicos,23105
+2025-07-01,Saúde,Cedidos e outros,17146
+2025-07-01,Saúde,Servidor permanente,15788
+2025-07-01,Saúde,Contrato temporário,4837
+2025-07-01,Saúde,Cargo em comissão,151
+2025-07-01,Saúde,Empregado público,38
+2025-07-01,Universidades,Servidor permanente,182981
+2025-07-01,Universidades,Residência e Mais Médicos,13529
+2025-07-01,Universidades,Contrato temporário,8060
+2025-07-01,Universidades,Cedidos e outros,2921
+2025-07-01,Universidades,Cargo em comissão,89
+2025-07-01,Universidades,Empregado público,25
+2025-08-01,Demais órgãos,Empregado público,92253
+2025-08-01,Demais órgãos,Servidor permanente,76752
+2025-08-01,Demais órgãos,Contrato temporário,16908
+2025-08-01,Demais órgãos,Cedidos e outros,13943
+2025-08-01,Demais órgãos,Cargo em comissão,6045
+2025-08-01,Demais órgãos,Residência e Mais Médicos,1646
+2025-08-01,Ex-territórios,Servidor permanente,11645
+2025-08-01,Ex-territórios,Empregado público,7671
+2025-08-01,Ex-territórios,Cedidos e outros,691
+2025-08-01,Fazenda,Servidor permanente,18751
+2025-08-01,Fazenda,Cedidos e outros,1394
+2025-08-01,Fazenda,Cargo em comissão,186
+2025-08-01,Fazenda,Empregado público,147
+2025-08-01,Gestão e Inovação,Servidor permanente,4609
+2025-08-01,Gestão e Inovação,Cedidos e outros,1204
+2025-08-01,Gestão e Inovação,Contrato temporário,295
+2025-08-01,Gestão e Inovação,Cargo em comissão,167
+2025-08-01,Gestão e Inovação,Empregado público,111
+2025-08-01,INSS,Servidor permanente,18166
+2025-08-01,INSS,Cedidos e outros,835
+2025-08-01,INSS,Cargo em comissão,28
+2025-08-01,INSS,Empregado público,12
+2025-08-01,Institutos federais,Servidor permanente,77033
+2025-08-01,Institutos federais,Contrato temporário,5607
+2025-08-01,Institutos federais,Cedidos e outros,906
+2025-08-01,Institutos federais,Cargo em comissão,10
+2025-08-01,Institutos federais,Empregado público,4
+2025-08-01,Saúde,Residência e Mais Médicos,23099
+2025-08-01,Saúde,Cedidos e outros,17134
+2025-08-01,Saúde,Servidor permanente,15487
+2025-08-01,Saúde,Contrato temporário,4770
+2025-08-01,Saúde,Cargo em comissão,151
+2025-08-01,Saúde,Empregado público,38
+2025-08-01,Universidades,Servidor permanente,182902
+2025-08-01,Universidades,Residência e Mais Médicos,13455
+2025-08-01,Universidades,Contrato temporário,8117
+2025-08-01,Universidades,Cedidos e outros,2932
+2025-08-01,Universidades,Cargo em comissão,82
+2025-08-01,Universidades,Empregado público,24
+2025-09-01,Demais órgãos,Empregado público,93419
+2025-09-01,Demais órgãos,Servidor permanente,76677
+2025-09-01,Demais órgãos,Contrato temporário,17267
+2025-09-01,Demais órgãos,Cedidos e outros,13387
+2025-09-01,Demais órgãos,Cargo em comissão,6169
+2025-09-01,Demais órgãos,Residência e Mais Médicos,1774
+2025-09-01,Ex-territórios,Servidor permanente,11581
+2025-09-01,Ex-territórios,Empregado público,7805
+2025-09-01,Ex-territórios,Cedidos e outros,712
+2025-09-01,Fazenda,Servidor permanente,18700
+2025-09-01,Fazenda,Cedidos e outros,1329
+2025-09-01,Fazenda,Cargo em comissão,185
+2025-09-01,Fazenda,Empregado público,145
+2025-09-01,Gestão e Inovação,Servidor permanente,5803
+2025-09-01,Gestão e Inovação,Cedidos e outros,1640
+2025-09-01,Gestão e Inovação,Contrato temporário,292
+2025-09-01,Gestão e Inovação,Cargo em comissão,164
+2025-09-01,Gestão e Inovação,Empregado público,109
+2025-09-01,INSS,Servidor permanente,18020
+2025-09-01,INSS,Cedidos e outros,828
+2025-09-01,INSS,Cargo em comissão,28
+2025-09-01,INSS,Empregado público,12
+2025-09-01,Institutos federais,Servidor permanente,77058
+2025-09-01,Institutos federais,Contrato temporário,5665
+2025-09-01,Institutos federais,Cedidos e outros,911
+2025-09-01,Institutos federais,Cargo em comissão,10
+2025-09-01,Institutos federais,Empregado público,4
+2025-09-01,Saúde,Residência e Mais Médicos,23628
+2025-09-01,Saúde,Cedidos e outros,16931
+2025-09-01,Saúde,Servidor permanente,14812
+2025-09-01,Saúde,Contrato temporário,4720
+2025-09-01,Saúde,Cargo em comissão,150
+2025-09-01,Saúde,Empregado público,38
+2025-09-01,Universidades,Servidor permanente,183006
+2025-09-01,Universidades,Residência e Mais Médicos,13375
+2025-09-01,Universidades,Contrato temporário,8054
+2025-09-01,Universidades,Cedidos e outros,2936
+2025-09-01,Universidades,Cargo em comissão,83
+2025-09-01,Universidades,Empregado público,23
+2025-10-01,Demais órgãos,Empregado público,93973
+2025-10-01,Demais órgãos,Servidor permanente,77158
+2025-10-01,Demais órgãos,Contrato temporário,17686
+2025-10-01,Demais órgãos,Cedidos e outros,13323
+2025-10-01,Demais órgãos,Cargo em comissão,6174
+2025-10-01,Demais órgãos,Residência e Mais Médicos,1793
+2025-10-01,Ex-territórios,Servidor permanente,11884
+2025-10-01,Ex-territórios,Empregado público,7931
+2025-10-01,Ex-territórios,Cedidos e outros,725
+2025-10-01,Fazenda,Servidor permanente,18752
+2025-10-01,Fazenda,Cedidos e outros,1327
+2025-10-01,Fazenda,Cargo em comissão,184
+2025-10-01,Fazenda,Empregado público,122
+2025-10-01,Gestão e Inovação,Servidor permanente,6544
+2025-10-01,Gestão e Inovação,Cedidos e outros,1627
+2025-10-01,Gestão e Inovação,Contrato temporário,291
+2025-10-01,Gestão e Inovação,Cargo em comissão,166
+2025-10-01,Gestão e Inovação,Empregado público,108
+2025-10-01,INSS,Servidor permanente,17977
+2025-10-01,INSS,Cedidos e outros,822
+2025-10-01,INSS,Cargo em comissão,29
+2025-10-01,INSS,Empregado público,12
+2025-10-01,Institutos federais,Servidor permanente,77109
+2025-10-01,Institutos federais,Contrato temporário,5860
+2025-10-01,Institutos federais,Cedidos e outros,929
+2025-10-01,Institutos federais,Cargo em comissão,10
+2025-10-01,Institutos federais,Empregado público,4
+2025-10-01,Saúde,Residência e Mais Médicos,23641
+2025-10-01,Saúde,Cedidos e outros,16964
+2025-10-01,Saúde,Servidor permanente,14564
+2025-10-01,Saúde,Contrato temporário,4674
+2025-10-01,Saúde,Cargo em comissão,154
+2025-10-01,Saúde,Empregado público,39
+2025-10-01,Universidades,Servidor permanente,183115
+2025-10-01,Universidades,Residência e Mais Médicos,13322
+2025-10-01,Universidades,Contrato temporário,8313
+2025-10-01,Universidades,Cedidos e outros,2947
+2025-10-01,Universidades,Cargo em comissão,91
+2025-10-01,Universidades,Empregado público,25
+2025-11-01,Demais órgãos,Empregado público,94645
+2025-11-01,Demais órgãos,Servidor permanente,77085
+2025-11-01,Demais órgãos,Contrato temporário,17724
+2025-11-01,Demais órgãos,Cedidos e outros,13301
+2025-11-01,Demais órgãos,Cargo em comissão,6161
+2025-11-01,Demais órgãos,Residência e Mais Médicos,1790
+2025-11-01,Ex-territórios,Servidor permanente,11453
+2025-11-01,Ex-territórios,Empregado público,8015
+2025-11-01,Ex-territórios,Cedidos e outros,730
+2025-11-01,Fazenda,Servidor permanente,18679
+2025-11-01,Fazenda,Cedidos e outros,1318
+2025-11-01,Fazenda,Cargo em comissão,182
+2025-11-01,Fazenda,Empregado público,122
+2025-11-01,Gestão e Inovação,Servidor permanente,6732
+2025-11-01,Gestão e Inovação,Cedidos e outros,1625
+2025-11-01,Gestão e Inovação,Contrato temporário,299
+2025-11-01,Gestão e Inovação,Cargo em comissão,167
+2025-11-01,Gestão e Inovação,Empregado público,108
+2025-11-01,INSS,Servidor permanente,17898
+2025-11-01,INSS,Cedidos e outros,822
+2025-11-01,INSS,Cargo em comissão,29
+2025-11-01,INSS,Empregado público,11
+2025-11-01,Institutos federais,Servidor permanente,77101
+2025-11-01,Institutos federais,Contrato temporário,5807
+2025-11-01,Institutos federais,Cedidos e outros,932
+2025-11-01,Institutos federais,Cargo em comissão,10
+2025-11-01,Institutos federais,Empregado público,4
+2025-11-01,Saúde,Residência e Mais Médicos,23726
+2025-11-01,Saúde,Cedidos e outros,17105
+2025-11-01,Saúde,Servidor permanente,14254
+2025-11-01,Saúde,Contrato temporário,4634
+2025-11-01,Saúde,Cargo em comissão,150
+2025-11-01,Saúde,Empregado público,40
+2025-11-01,Universidades,Servidor permanente,183202
+2025-11-01,Universidades,Residência e Mais Médicos,13287
+2025-11-01,Universidades,Contrato temporário,8194
+2025-11-01,Universidades,Cedidos e outros,2955
+2025-11-01,Universidades,Cargo em comissão,86
+2025-11-01,Universidades,Empregado público,24
+2025-12-01,Demais órgãos,Empregado público,95379
+2025-12-01,Demais órgãos,Servidor permanente,77949
+2025-12-01,Demais órgãos,Contrato temporário,17617
+2025-12-01,Demais órgãos,Cedidos e outros,13306
+2025-12-01,Demais órgãos,Cargo em comissão,6194
+2025-12-01,Demais órgãos,Residência e Mais Médicos,1790
+2025-12-01,Ex-territórios,Servidor permanente,11380
+2025-12-01,Ex-territórios,Empregado público,8088
+2025-12-01,Ex-territórios,Cedidos e outros,756
+2025-12-01,Fazenda,Servidor permanente,18645
+2025-12-01,Fazenda,Cedidos e outros,1315
+2025-12-01,Fazenda,Cargo em comissão,183
+2025-12-01,Fazenda,Empregado público,122
+2025-12-01,Gestão e Inovação,Servidor permanente,6737
+2025-12-01,Gestão e Inovação,Cedidos e outros,1618
+2025-12-01,Gestão e Inovação,Contrato temporário,294
+2025-12-01,Gestão e Inovação,Cargo em comissão,171
+2025-12-01,Gestão e Inovação,Empregado público,109
+2025-12-01,INSS,Servidor permanente,17805
+2025-12-01,INSS,Cedidos e outros,822
+2025-12-01,INSS,Cargo em comissão,29
+2025-12-01,INSS,Empregado público,11
+2025-12-01,Institutos federais,Servidor permanente,77089
+2025-12-01,Institutos federais,Contrato temporário,5823
+2025-12-01,Institutos federais,Cedidos e outros,932
+2025-12-01,Institutos federais,Cargo em comissão,10
+2025-12-01,Institutos federais,Empregado público,4
+2025-12-01,Saúde,Residência e Mais Médicos,24091
+2025-12-01,Saúde,Cedidos e outros,17285
+2025-12-01,Saúde,Servidor permanente,13913
+2025-12-01,Saúde,Contrato temporário,4604
+2025-12-01,Saúde,Cargo em comissão,159
+2025-12-01,Saúde,Empregado público,40
+2025-12-01,Universidades,Servidor permanente,183121
+2025-12-01,Universidades,Residência e Mais Médicos,13244
+2025-12-01,Universidades,Contrato temporário,8248
+2025-12-01,Universidades,Cedidos e outros,2938
+2025-12-01,Universidades,Cargo em comissão,88
+2025-12-01,Universidades,Empregado público,23
+2026-01-01,Demais órgãos,Empregado público,95269
+2026-01-01,Demais órgãos,Servidor permanente,78173
+2026-01-01,Demais órgãos,Contrato temporário,15806
+2026-01-01,Demais órgãos,Cedidos e outros,13349
+2026-01-01,Demais órgãos,Cargo em comissão,6220
+2026-01-01,Demais órgãos,Residência e Mais Médicos,1111
+2026-01-01,Ex-territórios,Servidor permanente,11349
+2026-01-01,Ex-territórios,Empregado público,8142
+2026-01-01,Ex-territórios,Cedidos e outros,770
+2026-01-01,Fazenda,Servidor permanente,18611
+2026-01-01,Fazenda,Cedidos e outros,1307
+2026-01-01,Fazenda,Cargo em comissão,185
+2026-01-01,Fazenda,Empregado público,125
+2026-01-01,Gestão e Inovação,Servidor permanente,6950
+2026-01-01,Gestão e Inovação,Cedidos e outros,1629
+2026-01-01,Gestão e Inovação,Contrato temporário,291
+2026-01-01,Gestão e Inovação,Cargo em comissão,172
+2026-01-01,Gestão e Inovação,Empregado público,109
+2026-01-01,INSS,Servidor permanente,17745
+2026-01-01,INSS,Cedidos e outros,820
+2026-01-01,INSS,Cargo em comissão,30
+2026-01-01,INSS,Empregado público,11
+2026-01-01,Institutos federais,Servidor permanente,77087
+2026-01-01,Institutos federais,Contrato temporário,5617
+2026-01-01,Institutos federais,Cedidos e outros,946
+2026-01-01,Institutos federais,Cargo em comissão,10
+2026-01-01,Institutos federais,Empregado público,4
+2026-01-01,Saúde,Residência e Mais Médicos,24462
+2026-01-01,Saúde,Cedidos e outros,17571
+2026-01-01,Saúde,Servidor permanente,13544
+2026-01-01,Saúde,Contrato temporário,4579
+2026-01-01,Saúde,Cargo em comissão,162
+2026-01-01,Saúde,Empregado público,40
+2026-01-01,Universidades,Servidor permanente,183211
+2026-01-01,Universidades,Contrato temporário,7875
+2026-01-01,Universidades,Cedidos e outros,2944
+2026-01-01,Universidades,Residência e Mais Médicos,806
+2026-01-01,Universidades,Cargo em comissão,90
+2026-01-01,Universidades,Empregado público,24
+2026-02-01,Demais órgãos,Empregado público,95956
+2026-02-01,Demais órgãos,Servidor permanente,78874
+2026-02-01,Demais órgãos,Contrato temporário,15174
+2026-02-01,Demais órgãos,Cedidos e outros,13265
+2026-02-01,Demais órgãos,Cargo em comissão,6227
+2026-02-01,Demais órgãos,Residência e Mais Médicos,1109
+2026-02-01,Ex-territórios,Servidor permanente,11317
+2026-02-01,Ex-territórios,Empregado público,8180
+2026-02-01,Ex-territórios,Cedidos e outros,774
+2026-02-01,Fazenda,Servidor permanente,18582
+2026-02-01,Fazenda,Cedidos e outros,1297
+2026-02-01,Fazenda,Cargo em comissão,180
+2026-02-01,Fazenda,Empregado público,125
+2026-02-01,Gestão e Inovação,Servidor permanente,6961
+2026-02-01,Gestão e Inovação,Cedidos e outros,1625
+2026-02-01,Gestão e Inovação,Contrato temporário,284
+2026-02-01,Gestão e Inovação,Cargo em comissão,172
+2026-02-01,Gestão e Inovação,Empregado público,110
+2026-02-01,INSS,Servidor permanente,17716
+2026-02-01,INSS,Cedidos e outros,822
+2026-02-01,INSS,Cargo em comissão,29
+2026-02-01,INSS,Empregado público,11
+2026-02-01,Institutos federais,Servidor permanente,77374
+2026-02-01,Institutos federais,Contrato temporário,5507
+2026-02-01,Institutos federais,Cedidos e outros,940
+2026-02-01,Institutos federais,Cargo em comissão,10
+2026-02-01,Institutos federais,Empregado público,4
+2026-02-01,Saúde,Residência e Mais Médicos,24506
+2026-02-01,Saúde,Cedidos e outros,17590
+2026-02-01,Saúde,Servidor permanente,13457
+2026-02-01,Saúde,Contrato temporário,4544
+2026-02-01,Saúde,Cargo em comissão,164
+2026-02-01,Saúde,Empregado público,40
+2026-02-01,Universidades,Servidor permanente,183271
+2026-02-01,Universidades,Contrato temporário,7202
+2026-02-01,Universidades,Cedidos e outros,2942
+2026-02-01,Universidades,Residência e Mais Médicos,803
+2026-02-01,Universidades,Cargo em comissão,89
+2026-02-01,Universidades,Empregado público,23
+2026-03-01,Demais órgãos,Empregado público,96567
+2026-03-01,Demais órgãos,Servidor permanente,78880
+2026-03-01,Demais órgãos,Contrato temporário,14965
+2026-03-01,Demais órgãos,Cedidos e outros,13245
+2026-03-01,Demais órgãos,Cargo em comissão,6270
+2026-03-01,Demais órgãos,Residência e Mais Médicos,1070
+2026-03-01,Ex-territórios,Servidor permanente,11265
+2026-03-01,Ex-territórios,Empregado público,8184
+2026-03-01,Ex-territórios,Cedidos e outros,777
+2026-03-01,Fazenda,Servidor permanente,18503
+2026-03-01,Fazenda,Cedidos e outros,1291
+2026-03-01,Fazenda,Cargo em comissão,182
+2026-03-01,Fazenda,Empregado público,125
+2026-03-01,Gestão e Inovação,Servidor permanente,6945
+2026-03-01,Gestão e Inovação,Cedidos e outros,1631
+2026-03-01,Gestão e Inovação,Contrato temporário,275
+2026-03-01,Gestão e Inovação,Cargo em comissão,167
+2026-03-01,Gestão e Inovação,Empregado público,109
+2026-03-01,INSS,Servidor permanente,17671
+2026-03-01,INSS,Cedidos e outros,820
+2026-03-01,INSS,Cargo em comissão,28
+2026-03-01,INSS,Empregado público,11
+2026-03-01,Institutos federais,Servidor permanente,77409
+2026-03-01,Institutos federais,Contrato temporário,5609
+2026-03-01,Institutos federais,Cedidos e outros,950
+2026-03-01,Institutos federais,Cargo em comissão,10
+2026-03-01,Institutos federais,Empregado público,4
+2026-03-01,Saúde,Residência e Mais Médicos,23934
+2026-03-01,Saúde,Cedidos e outros,17561
+2026-03-01,Saúde,Servidor permanente,13330
+2026-03-01,Saúde,Contrato temporário,4513
+2026-03-01,Saúde,Cargo em comissão,167
+2026-03-01,Saúde,Empregado público,39
+2026-03-01,Universidades,Servidor permanente,183404
+2026-03-01,Universidades,Contrato temporário,7609
+2026-03-01,Universidades,Cedidos e outros,2945
+2026-03-01,Universidades,Residência e Mais Médicos,515
+2026-03-01,Universidades,Cargo em comissão,87
+2026-03-01,Universidades,Empregado público,23
+2026-04-01,Demais órgãos,Empregado público,97394
+2026-04-01,Demais órgãos,Servidor permanente,77581
+2026-04-01,Demais órgãos,Contrato temporário,14904
+2026-04-01,Demais órgãos,Cedidos e outros,13087
+2026-04-01,Demais órgãos,Cargo em comissão,6252
+2026-04-01,Demais órgãos,Residência e Mais Médicos,1124
+2026-04-01,Ex-territórios,Servidor permanente,11221
+2026-04-01,Ex-territórios,Empregado público,8176
+2026-04-01,Ex-territórios,Cedidos e outros,775
+2026-04-01,Fazenda,Servidor permanente,18324
+2026-04-01,Fazenda,Cedidos e outros,1212
+2026-04-01,Fazenda,Cargo em comissão,180
+2026-04-01,Fazenda,Empregado público,124
+2026-04-01,Gestão e Inovação,Servidor permanente,8513
+2026-04-01,Gestão e Inovação,Cedidos e outros,1761
+2026-04-01,Gestão e Inovação,Contrato temporário,266
+2026-04-01,Gestão e Inovação,Cargo em comissão,167
+2026-04-01,Gestão e Inovação,Empregado público,109
+2026-04-01,INSS,Servidor permanente,17617
+2026-04-01,INSS,Cedidos e outros,817
+2026-04-01,INSS,Cargo em comissão,28
+2026-04-01,INSS,Empregado público,11
+2026-04-01,Institutos federais,Servidor permanente,77580
+2026-04-01,Institutos federais,Contrato temporário,5546
+2026-04-01,Institutos federais,Cedidos e outros,953
+2026-04-01,Institutos federais,Cargo em comissão,10
+2026-04-01,Institutos federais,Empregado público,4
+2026-04-01,Saúde,Residência e Mais Médicos,23666
+2026-04-01,Saúde,Cedidos e outros,17417
+2026-04-01,Saúde,Servidor permanente,13171
+2026-04-01,Saúde,Contrato temporário,4485
+2026-04-01,Saúde,Cargo em comissão,161
+2026-04-01,Saúde,Empregado público,41
+2026-04-01,Universidades,Servidor permanente,183377
+2026-04-01,Universidades,Contrato temporário,7934
+2026-04-01,Universidades,Cedidos e outros,2959
+2026-04-01,Universidades,Residência e Mais Médicos,460
+2026-04-01,Universidades,Cargo em comissão,88
+2026-04-01,Universidades,Empregado público,22
+2026-05-01,Demais órgãos,Empregado público,97956
+2026-05-01,Demais órgãos,Servidor permanente,77226
+2026-05-01,Demais órgãos,Contrato temporário,14759
+2026-05-01,Demais órgãos,Cedidos e outros,13080
+2026-05-01,Demais órgãos,Cargo em comissão,6281
+2026-05-01,Demais órgãos,Residência e Mais Médicos,1124
+2026-05-01,Ex-territórios,Servidor permanente,11137
+2026-05-01,Ex-territórios,Empregado público,8266
+2026-05-01,Ex-territórios,Cedidos e outros,773
+2026-05-01,Fazenda,Servidor permanente,18289
+2026-05-01,Fazenda,Cedidos e outros,1204
+2026-05-01,Fazenda,Cargo em comissão,179
+2026-05-01,Fazenda,Empregado público,124
+2026-05-01,Gestão e Inovação,Servidor permanente,8990
+2026-05-01,Gestão e Inovação,Cedidos e outros,1753
+2026-05-01,Gestão e Inovação,Contrato temporário,260
+2026-05-01,Gestão e Inovação,Cargo em comissão,169
+2026-05-01,Gestão e Inovação,Empregado público,109
+2026-05-01,INSS,Servidor permanente,17612
+2026-05-01,INSS,Cedidos e outros,811
+2026-05-01,INSS,Cargo em comissão,29
+2026-05-01,INSS,Empregado público,11
+2026-05-01,Institutos federais,Servidor permanente,77675
+2026-05-01,Institutos federais,Contrato temporário,5763
+2026-05-01,Institutos federais,Cedidos e outros,950
+2026-05-01,Institutos federais,Cargo em comissão,10
+2026-05-01,Institutos federais,Empregado público,4
+2026-05-01,Saúde,Residência e Mais Médicos,23512
+2026-05-01,Saúde,Cedidos e outros,17374
+2026-05-01,Saúde,Servidor permanente,13107
+2026-05-01,Saúde,Contrato temporário,4443
+2026-05-01,Saúde,Cargo em comissão,162
+2026-05-01,Saúde,Empregado público,41
+2026-05-01,Universidades,Servidor permanente,183451
+2026-05-01,Universidades,Contrato temporário,8255
+2026-05-01,Universidades,Cedidos e outros,2961
+2026-05-01,Universidades,Residência e Mais Médicos,458
+2026-05-01,Universidades,Cargo em comissão,88
+2026-05-01,Universidades,Empregado público,22
+2026-06-01,Demais órgãos,Empregado público,98625
+2026-06-01,Demais órgãos,Servidor permanente,77364
+2026-06-01,Demais órgãos,Contrato temporário,17673
+2026-06-01,Demais órgãos,Cedidos e outros,13050
+2026-06-01,Demais órgãos,Cargo em comissão,6229
+2026-06-01,Demais órgãos,Residência e Mais Médicos,1121
+2026-06-01,Ex-territórios,Servidor permanente,11065
+2026-06-01,Ex-territórios,Empregado público,8288
+2026-06-01,Ex-territórios,Cedidos e outros,772
+2026-06-01,Fazenda,Servidor permanente,18181
+2026-06-01,Fazenda,Cedidos e outros,1196
+2026-06-01,Fazenda,Cargo em comissão,182
+2026-06-01,Fazenda,Empregado público,124
+2026-06-01,Gestão e Inovação,Servidor permanente,9451
+2026-06-01,Gestão e Inovação,Cedidos e outros,1756
+2026-06-01,Gestão e Inovação,Contrato temporário,243
+2026-06-01,Gestão e Inovação,Cargo em comissão,173
+2026-06-01,Gestão e Inovação,Empregado público,108
+2026-06-01,INSS,Servidor permanente,17809
+2026-06-01,INSS,Cedidos e outros,814
+2026-06-01,INSS,Cargo em comissão,28
+2026-06-01,INSS,Empregado público,11
+2026-06-01,Institutos federais,Servidor permanente,77843
+2026-06-01,Institutos federais,Contrato temporário,5799
+2026-06-01,Institutos federais,Cedidos e outros,961
+2026-06-01,Institutos federais,Cargo em comissão,13
+2026-06-01,Institutos federais,Empregado público,4
+2026-06-01,Saúde,Residência e Mais Médicos,24063
+2026-06-01,Saúde,Cedidos e outros,17260
+2026-06-01,Saúde,Servidor permanente,13125
+2026-06-01,Saúde,Contrato temporário,4410
+2026-06-01,Saúde,Cargo em comissão,162
+2026-06-01,Saúde,Empregado público,41
+2026-06-01,Universidades,Servidor permanente,183355
+2026-06-01,Universidades,Contrato temporário,8370
+2026-06-01,Universidades,Cedidos e outros,2964
+2026-06-01,Universidades,Residência e Mais Médicos,456
+2026-06-01,Universidades,Cargo em comissão,87
+2026-06-01,Universidades,Empregado público,20
+2026-07-01,Demais órgãos,Empregado público,98972
+2026-07-01,Demais órgãos,Servidor permanente,77522
+2026-07-01,Demais órgãos,Contrato temporário,19200
+2026-07-01,Demais órgãos,Cedidos e outros,13028
+2026-07-01,Demais órgãos,Cargo em comissão,6249
+2026-07-01,Demais órgãos,Residência e Mais Médicos,1121
+2026-07-01,Ex-territórios,Servidor permanente,10981
+2026-07-01,Ex-territórios,Empregado público,8384
+2026-07-01,Ex-territórios,Cedidos e outros,772
+2026-07-01,Fazenda,Servidor permanente,18122
+2026-07-01,Fazenda,Cedidos e outros,1184
+2026-07-01,Fazenda,Cargo em comissão,186
+2026-07-01,Fazenda,Empregado público,124
+2026-07-01,Gestão e Inovação,Servidor permanente,10247
+2026-07-01,Gestão e Inovação,Cedidos e outros,1802
+2026-07-01,Gestão e Inovação,Contrato temporário,224
+2026-07-01,Gestão e Inovação,Cargo em comissão,168
+2026-07-01,Gestão e Inovação,Empregado público,107
+2026-07-01,INSS,Servidor permanente,17742
+2026-07-01,INSS,Cedidos e outros,815
+2026-07-01,INSS,Cargo em comissão,29
+2026-07-01,INSS,Empregado público,11
+2026-07-01,Institutos federais,Servidor permanente,78204
+2026-07-01,Institutos federais,Contrato temporário,6083
+2026-07-01,Institutos federais,Cedidos e outros,972
+2026-07-01,Institutos federais,Cargo em comissão,13
+2026-07-01,Institutos federais,Empregado público,4
+2026-07-01,Saúde,Residência e Mais Médicos,24365
+2026-07-01,Saúde,Cedidos e outros,17199
+2026-07-01,Saúde,Servidor permanente,13177
+2026-07-01,Saúde,Contrato temporário,4345
+2026-07-01,Saúde,Cargo em comissão,163
+2026-07-01,Saúde,Empregado público,37
+2026-07-01,Universidades,Servidor permanente,183625
+2026-07-01,Universidades,Contrato temporário,8665
+2026-07-01,Universidades,Cedidos e outros,2976
+2026-07-01,Universidades,Residência e Mais Médicos,454
+2026-07-01,Universidades,Cargo em comissão,87
+2026-07-01,Universidades,Empregado público,20
+2026-08-01,Demais órgãos,Empregado público,99484
+2026-08-01,Demais órgãos,Servidor permanente,77425
+2026-08-01,Demais órgãos,Contrato temporário,19292
+2026-08-01,Demais órgãos,Cedidos e outros,13048
+2026-08-01,Demais órgãos,Cargo em comissão,6211
+2026-08-01,Demais órgãos,Residência e Mais Médicos,1115
+2026-08-01,Ex-territórios,Servidor permanente,10916
+2026-08-01,Ex-territórios,Empregado público,8398
+2026-08-01,Ex-territórios,Cedidos e outros,771
+2026-08-01,Fazenda,Servidor permanente,18041
+2026-08-01,Fazenda,Cedidos e outros,1176
+2026-08-01,Fazenda,Cargo em comissão,185
+2026-08-01,Fazenda,Empregado público,124
+2026-08-01,Gestão e Inovação,Servidor permanente,10914
+2026-08-01,Gestão e Inovação,Cedidos e outros,1805
+2026-08-01,Gestão e Inovação,Contrato temporário,216
+2026-08-01,Gestão e Inovação,Cargo em comissão,163
+2026-08-01,Gestão e Inovação,Empregado público,106
+2026-08-01,INSS,Servidor permanente,17668
+2026-08-01,INSS,Cedidos e outros,815
+2026-08-01,INSS,Cargo em comissão,29
+2026-08-01,INSS,Empregado público,11
+2026-08-01,Institutos federais,Servidor permanente,78428
+2026-08-01,Institutos federais,Contrato temporário,6049
+2026-08-01,Institutos federais,Cedidos e outros,973
+2026-08-01,Institutos federais,Cargo em comissão,12
+2026-08-01,Institutos federais,Empregado público,4
+2026-08-01,Saúde,Residência e Mais Médicos,24293
+2026-08-01,Saúde,Cedidos e outros,17303
+2026-08-01,Saúde,Servidor permanente,12999
+2026-08-01,Saúde,Contrato temporário,4324
+2026-08-01,Saúde,Cargo em comissão,163
+2026-08-01,Saúde,Empregado público,36
+2026-08-01,Universidades,Servidor permanente,184432
+2026-08-01,Universidades,Contrato temporário,8840
+2026-08-01,Universidades,Cedidos e outros,2975
+2026-08-01,Universidades,Residência e Mais Médicos,454
+2026-08-01,Universidades,Cargo em comissão,86
+2026-08-01,Universidades,Empregado público,20
+2026-09-01,Demais órgãos,Empregado público,99956
+2026-09-01,Demais órgãos,Servidor permanente,77458
+2026-09-01,Demais órgãos,Contrato temporário,19249
+2026-09-01,Demais órgãos,Cedidos e outros,13048
+2026-09-01,Demais órgãos,Cargo em comissão,6204
+2026-09-01,Demais órgãos,Residência e Mais Médicos,1112
+2026-09-01,Ex-territórios,Servidor permanente,10818
+2026-09-01,Ex-territórios,Empregado público,8393
+2026-09-01,Ex-territórios,Cedidos e outros,773
+2026-09-01,Fazenda,Servidor permanente,17975
+2026-09-01,Fazenda,Cedidos e outros,1170
+2026-09-01,Fazenda,Cargo em comissão,183
+2026-09-01,Fazenda,Empregado público,124
+2026-09-01,Gestão e Inovação,Servidor permanente,11135
+2026-09-01,Gestão e Inovação,Cedidos e outros,1810
+2026-09-01,Gestão e Inovação,Contrato temporário,208
+2026-09-01,Gestão e Inovação,Cargo em comissão,162
+2026-09-01,Gestão e Inovação,Empregado público,105
+2026-09-01,INSS,Servidor permanente,17630
+2026-09-01,INSS,Cedidos e outros,815
+2026-09-01,INSS,Cargo em comissão,29
+2026-09-01,INSS,Empregado público,11
+2026-09-01,Institutos federais,Servidor permanente,78475
+2026-09-01,Institutos federais,Contrato temporário,6053
+2026-09-01,Institutos federais,Cedidos e outros,981
+2026-09-01,Institutos federais,Cargo em comissão,12
+2026-09-01,Institutos federais,Empregado público,4
+2026-09-01,Saúde,Residência e Mais Médicos,24225
+2026-09-01,Saúde,Cedidos e outros,17354
+2026-09-01,Saúde,Servidor permanente,12817
+2026-09-01,Saúde,Contrato temporário,4283
+2026-09-01,Saúde,Cargo em comissão,161
+2026-09-01,Saúde,Empregado público,36
+2026-09-01,Universidades,Servidor permanente,184569
+2026-09-01,Universidades,Contrato temporário,8874
+2026-09-01,Universidades,Cedidos e outros,2967
+2026-09-01,Universidades,Residência e Mais Médicos,453
+2026-09-01,Universidades,Cargo em comissão,85
+2026-09-01,Universidades,Empregado público,20
+2026-10-01,Demais órgãos,Empregado público,100327
+2026-10-01,Demais órgãos,Servidor permanente,77394
+2026-10-01,Demais órgãos,Contrato temporário,18948
+2026-10-01,Demais órgãos,Cedidos e outros,13086
+2026-10-01,Demais órgãos,Cargo em comissão,6217
+2026-10-01,Demais órgãos,Residência e Mais Médicos,1109
+2026-10-01,Ex-territórios,Servidor permanente,10775
+2026-10-01,Ex-territórios,Empregado público,8371
+2026-10-01,Ex-territórios,Cedidos e outros,769
+2026-10-01,Fazenda,Servidor permanente,17933
+2026-10-01,Fazenda,Cedidos e outros,1160
+2026-10-01,Fazenda,Cargo em comissão,178
+2026-10-01,Fazenda,Empregado público,123
+2026-10-01,Gestão e Inovação,Servidor permanente,11307
+2026-10-01,Gestão e Inovação,Cedidos e outros,1811
+2026-10-01,Gestão e Inovação,Contrato temporário,202
+2026-10-01,Gestão e Inovação,Cargo em comissão,161
+2026-10-01,Gestão e Inovação,Empregado público,105
+2026-10-01,INSS,Servidor permanente,17588
+2026-10-01,INSS,Cedidos e outros,812
+2026-10-01,INSS,Cargo em comissão,29
+2026-10-01,INSS,Empregado público,11
+2026-10-01,Institutos federais,Servidor permanente,78663
+2026-10-01,Institutos federais,Contrato temporário,6025
+2026-10-01,Institutos federais,Cedidos e outros,992
+2026-10-01,Institutos federais,Cargo em comissão,13
+2026-10-01,Institutos federais,Empregado público,4
+2026-10-01,Saúde,Residência e Mais Médicos,24421
+2026-10-01,Saúde,Cedidos e outros,17276
+2026-10-01,Saúde,Servidor permanente,12770
+2026-10-01,Saúde,Contrato temporário,4267
+2026-10-01,Saúde,Cargo em comissão,163
+2026-10-01,Saúde,Empregado público,37
+2026-10-01,Universidades,Servidor permanente,184681
+2026-10-01,Universidades,Contrato temporário,8897
+2026-10-01,Universidades,Cedidos e outros,2989
+2026-10-01,Universidades,Residência e Mais Médicos,451
+2026-10-01,Universidades,Cargo em comissão,81
+2026-10-01,Universidades,Empregado público,20
+2026-11-01,Demais órgãos,Empregado público,100528
+2026-11-01,Demais órgãos,Servidor permanente,77263
+2026-11-01,Demais órgãos,Contrato temporário,18954
+2026-11-01,Demais órgãos,Cedidos e outros,13070
+2026-11-01,Demais órgãos,Cargo em comissão,6213
+2026-11-01,Demais órgãos,Residência e Mais Médicos,1108
+2026-11-01,Ex-territórios,Servidor permanente,10679
+2026-11-01,Ex-territórios,Empregado público,8367
+2026-11-01,Ex-territórios,Cedidos e outros,767
+2026-11-01,Fazenda,Servidor permanente,17842
+2026-11-01,Fazenda,Cedidos e outros,1155
+2026-11-01,Fazenda,Cargo em comissão,177
+2026-11-01,Fazenda,Empregado público,124
+2026-11-01,Gestão e Inovação,Servidor permanente,11239
+2026-11-01,Gestão e Inovação,Cedidos e outros,1809
+2026-11-01,Gestão e Inovação,Contrato temporário,207
+2026-11-01,Gestão e Inovação,Cargo em comissão,159
+2026-11-01,Gestão e Inovação,Empregado público,105
+2026-11-01,INSS,Servidor permanente,17604
+2026-11-01,INSS,Cedidos e outros,809
+2026-11-01,INSS,Cargo em comissão,29
+2026-11-01,INSS,Empregado público,11
+2026-11-01,Institutos federais,Servidor permanente,78856
+2026-11-01,Institutos federais,Contrato temporário,5914
+2026-11-01,Institutos federais,Cedidos e outros,993
+2026-11-01,Institutos federais,Cargo em comissão,12
+2026-11-01,Institutos federais,Empregado público,4
+2026-11-01,Saúde,Residência e Mais Médicos,24305
+2026-11-01,Saúde,Cedidos e outros,17214
+2026-11-01,Saúde,Servidor permanente,12725
+2026-11-01,Saúde,Contrato temporário,4251
+2026-11-01,Saúde,Cargo em comissão,162
+2026-11-01,Saúde,Empregado público,36
+2026-11-01,Universidades,Servidor permanente,184655
+2026-11-01,Universidades,Contrato temporário,8652
+2026-11-01,Universidades,Cedidos e outros,2988
+2026-11-01,Universidades,Residência e Mais Médicos,452
+2026-11-01,Universidades,Cargo em comissão,79
+2026-11-01,Universidades,Empregado público,20

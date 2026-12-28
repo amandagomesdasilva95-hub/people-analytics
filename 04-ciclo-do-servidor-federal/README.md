@@ -2,18 +2,27 @@
 
 Do headcount ao turnover e ao clima, com **dados reais e abertos do governo federal**: 410 mil servidores permanentes, 24 meses e uma pesquisa com 49.774 respostas.
 
-### [Abrir o painel interativo](https://amandagomesdasilva95-hub.github.io/people-analytics/ciclo/)
+| Painel | Abas | Período | Filtros |
+|---|---|---|---|
+| [Movimentação de pessoas](https://amandagomesdasilva95-hub.github.io/people-analytics/movimentacao/) | Headcount, workforce, admissões, desligamentos e turnover | dez/2024 a nov/2026 | Período e órgão |
+| [Clima e desenvolvimento](https://amandagomesdasilva95-hub.github.io/people-analytics/clima/) | Engajamento, liderança, T&D e análise de sentimento | nov/2024 a jan/2025 | Tipo de órgão |
+| [Atração e seleção](https://amandagomesdasilva95-hub.github.io/people-analytics/atracao/) | Funil do concurso nacional | 2024 e 2025 | Sem filtro |
 
-[![Página de turnover do painel](imagens/painel-turnover.png)](https://amandagomesdasilva95-hub.github.io/people-analytics/ciclo/)
+As fontes têm períodos diferentes, por isso são três painéis. Dentro de cada um, todas as abas usam o mesmo período e os mesmos filtros.
+
+[![Página de turnover do painel](imagens/painel-turnover.png)](https://amandagomesdasilva95-hub.github.io/people-analytics/movimentacao/)
 
 ## O que os dados mostram
 
-Últimos 12 meses, de dezembro de 2025 a novembro de 2026:
+Movimentação, de dezembro de 2025 a novembro de 2026:
 
 - **A saída é por aposentadoria.** O turnover foi de 2,8%, e 65% dos desligamentos foram aposentadorias.
 - **O total esconde a falta de reposição.** O governo admitiu 144 pessoas para cada 100 desligamentos, mas a Fazenda admitiu 3 e o INSS, 53.
 - **O risco continua.** Na Fazenda, 27,3% dos servidores têm 30 anos ou mais de serviço, contra 17,9% no total.
-- **Falta desenvolvimento.** 85% dizem ter as habilidades necessárias, mas só 42% recebem treinamento suficiente e 41% recebem feedback da chefia.
+
+Clima, de novembro de 2024 a janeiro de 2025:
+
+- **Falta desenvolvimento.** 87% dizem ter as habilidades necessárias, mas só 42% recebem treinamento suficiente. Nas agências reguladoras, são 57%; nas instituições de ensino, 40%.
 - **O salário é o ponto mais crítico do clima.** Remuneração justa é o único tema com mais sentimento negativo (46%) do que positivo (31%).
 
 **Recomendação:** priorizar Fazenda e INSS no planejamento de concursos e registrar o conhecimento de quem está perto de se aposentar.
@@ -23,9 +32,8 @@ Do headcount ao turnover e ao clima, com **dados reais e abertos do governo fede
 | Etapa | Fonte oficial |
 |---|---|
 | Headcount, workforce, admissões, desligamentos e turnover | [Portal da Transparência, cadastro mensal de servidores](https://portaldatransparencia.gov.br/download-de-dados/servidores) |
-| T&D, clima, engajamento e sentimento | [Pesquisa Vozes do Serviço Público, MGI e Enap](https://www.gov.br/gestao/pt-br/assuntos/pesquisa-vozes) |
+| T&D, clima, engajamento e sentimento | [Pesquisa Vozes do Serviço Público, MGI e Enap](https://www.gov.br/gestao/pt-br/assuntos/pesquisa-vozes): relatório e painel estatístico |
 | Atração e seleção | [Balanço do Concurso Público Nacional Unificado, MGI](https://www.gov.br/gestao/pt-br/concursonacional/cpnu-2/informacoes-gerais) |
-| Comparação com o mercado formal | Novo CAGED, pelo [Ipeadata](http://www.ipeadata.gov.br), e estoque de empregos do [Banco Central](https://api.bcb.gov.br/dados/serie/bcdata.sgs.28763/dados?formato=json&dataInicial=01/01/2025&dataFinal=31/12/2026) |
 
 ## Regras de cálculo
 
@@ -43,7 +51,7 @@ Mudança de órgão ou de vínculo não conta como desligamento.
 
 ## Qualidade e privacidade
 
-- Cinco testes rodam antes da exportação. O principal confirma que o headcount de cada mês fecha com as entradas e saídas.
+- Seis testes rodam antes da exportação. O principal confirma que o headcount de cada mês fecha com as entradas e saídas.
 - As datas oficiais de ingresso confirmam o método de contagem de admissões.
 - Nome, CPF e matrícula são descartados na leitura. Este repositório só tem totais.
 
@@ -52,9 +60,10 @@ Mudança de órgão ou de vínculo não conta como desligamento.
 - O cadastro não informa o motivo do desligamento, então demissão voluntária não é separada.
 - Carreiras com dados sigilosos, como a Polícia Federal, não entram.
 - Nos meses mais recentes, uma ausência temporária ainda pode aparecer como desligamento.
-- A pesquisa teve taxa de resposta de 9,2%, e os resultados não são divulgados por órgão no relatório.
+- A pesquisa teve taxa de resposta de 9,2%. O painel oficial divulga 27 perguntas por tipo de órgão. Remuneração, carga de trabalho e segurança psicológica só saem para o governo todo e ficam fora do painel.
+- Painel e relatório oficiais diferem em até 2 pontos na mesma pergunta. O painel deste projeto usa o primeiro.
+- A segunda edição da pesquisa já foi realizada, mas ainda não tem resultados detalhados publicados.
 - O sentimento vem das notas da pesquisa. Os relatórios consultados não trazem comentários escritos.
-- O mercado formal tem regras de contratação muito diferentes. Os 53,3% servem de referência, não de meta.
 
 ## Estrutura
 
@@ -64,8 +73,9 @@ Mudança de órgão ou de vínculo não conta como desligamento.
 | [`sql/silver.sql`](sql/silver.sql) | Uma linha por servidor e mês, com entradas e saídas |
 | [`sql/gold.sql`](sql/gold.sql) | Indicadores por mês e órgão |
 | [`src/processar.py`](src/processar.py) | Executa o SQL e os testes |
-| [`src/preparar_fontes.py`](src/preparar_fontes.py) | Pesquisa, concurso e mercado de trabalho |
-| [`src/exportar_web.py`](src/exportar_web.py) | Arquivo usado pelo painel |
+| [`src/preparar_fontes.py`](src/preparar_fontes.py) | Pesquisa (governo todo) e concurso |
+| [`src/coletar_pesquisa.py`](src/coletar_pesquisa.py) | Pesquisa por tipo de órgão, conferida com o relatório |
+| [`src/exportar_web.py`](src/exportar_web.py) | Arquivos usados pelos painéis |
 | `dados/` | Tabelas gold em CSV |
 
 ## Como executar
@@ -76,6 +86,7 @@ python src/coletar_siape.py coleta 202412 202501 202502 202503 202504 202505 202
 python src/coletar_siape.py coleta --aposentados 202611
 python src/processar.py coleta
 python src/preparar_fontes.py
+python src/coletar_pesquisa.py
 python src/exportar_web.py
 ```
 

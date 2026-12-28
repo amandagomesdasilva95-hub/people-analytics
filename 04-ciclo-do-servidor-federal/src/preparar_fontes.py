@@ -1,11 +1,10 @@
-"""Prepara as fontes agregadas: Pesquisa Vozes, CPNU, Novo CAGED e estoque de empregos.
+"""Prepara a Pesquisa Vozes (total do governo) e o CPNU.
 
 A pesquisa e o concurso foram transcritos dos relatórios oficiais, que só existem em PDF.
 """
 from pathlib import Path
 
 import pandas as pd
-import requests
 
 DADOS = Path(__file__).resolve().parents[1] / "dados"
 
@@ -70,9 +69,6 @@ CPNU = [
     ("CPNU 1", 2114145, 6640, 21, 0.54, None, None, 0.57, 0.37),
     ("CPNU 2", 761545, 3652, 32, 0.42, 42499, 3649, 0.60, 0.484),
 ]
-# Engajamento médio por geração, de 1 a 5 (Anexo 2 do relatório).
-GERACOES = [("Boomer", 3.98), ("X", 3.71), ("Millennial", 3.49), ("Z", 3.50)]
-
 
 def pesquisa():
     linhas = []
@@ -88,29 +84,9 @@ def pesquisa():
         "pc_positivo", "pc_neutro", "pc_negativo"])
 
 
-def mercado():
-    """Emprego formal no país: fluxo do Novo CAGED (Ipeadata) e estoque (Banco Central)."""
-    def ipea(serie):
-        r = requests.get(f"http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='{serie}')", timeout=60)
-        r.raise_for_status()
-        return pd.Series({v["VALDATA"][:10]: v["VALVALOR"] for v in r.json()["value"]})
-
-    r = requests.get("https://api.bcb.gov.br/dados/serie/bcdata.sgs.28763/dados",
-                     params={"formato": "json", "dataInicial": "01/01/2020", "dataFinal": "31/12/2030"}, timeout=60)
-    r.raise_for_status()
-    estoque = pd.Series({"-".join(reversed(v["data"].split("/"))): float(v["valor"]) for v in r.json()})
-    df = pd.DataFrame({"qt_admissao": ipea("CAGED12_ADMISN12"), "qt_desligamento": ipea("CAGED12_DESLIGN12"),
-                       "qt_estoque": estoque}).dropna().astype("int64")
-    df.index.name = "dt_mes"
-    return df.reset_index()
-
-
 if __name__ == "__main__":
     pesquisa().to_csv(DADOS / "tb_gold_pesquisas_clima.csv", index=False)
-    pd.DataFrame(GERACOES, columns=["nm_geracao", "no_engajamento_med"]).to_csv(
-        DADOS / "tb_gold_engajamento_geracoes.csv", index=False)
     pd.DataFrame(CPNU, columns=[
         "nm_concurso", "qt_inscrito", "qt_vaga", "qt_orgao", "pc_abstencao", "qt_classificado_segunda_prova",
         "qt_aprovado", "pc_mulher_inscrita", "pc_mulher_aprovada"]).astype(
         {"qt_classificado_segunda_prova": "Int64", "qt_aprovado": "Int64"}).to_csv(DADOS / "tb_gold_concursos.csv", index=False)
-    mercado().to_csv(DADOS / "tb_gold_mercado_trabalho_mensal.csv", index=False)

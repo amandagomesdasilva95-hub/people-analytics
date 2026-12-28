@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atração e seleção | People Analytics</title>
+<meta name="description" content="Funil do Concurso Público Nacional Unificado, com dados do governo federal.">
+<link rel="icon" href="../marca/icone.svg">
+<link rel="stylesheet" href="../marca/painel.css">
+</head>
+<body>
+<div class="pag">
+<header>
+  <a class="marca" href="../" title="Voltar à capa"><img src="../marca/simbolo-fundo-escuro.svg" alt="Capa"><div><h1>Atração e seleção</h1><p id="contexto">People Analytics</p></div></a>
+  <div class="filtros">
+    <a class="capa" href="../">Capa</a>
+  </div>
+</header>
+<nav role="tablist" aria-label="Páginas do painel"></nav>
+<main id="conteudo" role="tabpanel">
+  <p id="frase" aria-live="polite">Carregando os dados…</p>
+  <div class="cartoes"></div>
+  <div class="grafs"></div>
+</main>
+<footer><span id="fonte">Fonte: Ministério da Gestão, balanço do Concurso Público Nacional Unificado. Presentes = inscritos menos a abstenção divulgada.</span>
+  <a href="https://github.com/amandagomesdasilva95-hub/people-analytics/tree/main/04-ciclo-do-servidor-federal">Ver código e regras de cálculo</a> · Amanda Gomes</footer>
+</div>
+<div id="dica"></div>
+<script src="../marca/painel.js"></script>
+<script>
+"use strict";
+let C;
+const ABAS = [["Atração e seleção", () => { const [a, b] = C, pres = b.qt_inscrito * (1 - b.pc_abstencao); return {
+  frase: `O CPNU 2 atraiu ${num(b.qt_inscrito / b.qt_vaga)} inscritos por vaga, mas ${pct(b.pc_abstencao)} faltaram à primeira prova.`,
+  cartoes: [["Inscritos", num(b.qt_inscrito), "CPNU 2"], ["Vagas", num(b.qt_vaga), b.qt_orgao + " órgãos"], ["Inscritos por vaga", num(b.qt_inscrito / b.qt_vaga), `${num(a.qt_inscrito / a.qt_vaga)} no CPNU 1`],
+    ["Mulheres aprovadas", pct(b.pc_mulher_aprovada), `${pct(b.pc_mulher_inscrita)} das inscrições`]],
+  graf() { barras("Funil de seleção do CPNU 2", [{nome: "Inscritos", v: b.qt_inscrito}, {nome: "Presentes (estimado)", v: pres}, {nome: "Chamados à 2ª prova", v: b.qt_classificado_segunda_prova}, {nome: "Aprovados", v: b.qt_aprovado}], num, false);
+    barras("Mulheres entre inscritos e aprovados", [{nome: "Inscritas, CPNU 1", v: a.pc_mulher_inscrita}, {nome: "Aprovadas, CPNU 1", v: a.pc_mulher_aprovada}, {nome: "Inscritas, CPNU 2", v: b.pc_mulher_inscrita}, {nome: "Aprovadas, CPNU 2", v: b.pc_mulher_aprovada}], pct, false); }}; }]];
+function desenhar() { mostrar({...ABAS[0][1](), contexto: "Governo federal, CPNU 2 (2025) comparado ao CPNU 1 (2024)"}); }
+fetch("dados.json").then(r => { if (!r.ok) throw r.status; return r.json(); }).then(d => { C = abrir(d.concursos); iniciar(ABAS); }).catch(semDados);
+</script>
+</body>
+</html>
