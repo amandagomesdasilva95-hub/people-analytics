@@ -87,7 +87,7 @@ g["medio"] = (g["qt_ativo_inicial"] + g["qt_ativo_final"]) / 2
 g["t12"] = 100 * g["qt_desligamento"].rolling(12).sum() / g["medio"].rolling(12).mean()
 g25, m24 = g[g.index.year == 2025], [mes(d) for d in g.index]
 m25 = [mes(d) for d in g25.index]
-t12 = g["t12"].dropna()
+t12 = g.loc[g.index.year == 2025, "t12"]
 orc25 = orc[orc["data_mes"].dt.year == 2025].groupby("data_mes")["vl_orcado_brl"].sum()
 he = mov[mov["id_area_fk"] == 2].groupby("data_mes")[["vl_hora_extra_brl", "vl_salario_brl"]].sum()
 he = 100 * he["vl_hora_extra_brl"] / he["vl_salario_brl"]
@@ -106,7 +106,7 @@ paginas = [
             cartao("Custo total", f"R$ {n(A25['Custo total (R$ mi)'])} mi", f"{n(A25['Desvio %'])}% acima do orçado"),
             cartao("Hora extra / salário", p1(A25["Hora extra % do salário"]), var("Hora extra % do salário")),
             cartao("Favorabilidade", p1(A25["Favorabilidade %"]), var("Favorabilidade %"))],
-           [quadro("Headcount no fim do mês", linhas(m24, [(list(g["qt_ativo_final"]), ROXO)], lambda v: n(v, 0)), 600, 448),
+           [quadro("Headcount no fim do mês", linhas(m25, [(list(g25["qt_ativo_final"]), ROXO)], lambda v: n(v, 0)), 600, 448),
             quadro("Turnover em 2025 por área", barras(area("Turnover %"), p1, ["Vendas"]), 600, 448)]),
     pagina(2, "Movimentação de pessoas", "Vendas concentra a perda de pessoas e mantém a pressão por reposição.",
            [cartao("Admissões", n(A25["Admissões"], 0), f"{A25['Admissões'] - A24['Admissões']:+.0f} vs. 2024"),
@@ -124,22 +124,25 @@ paginas = [
            [quadro("Realizado e orçado (R$ mi, eixo a partir de 4,5)", linhas(m25, [(list(g25["custo"] / 1e6), ROXO), (list(orc25 / 1e6), AZUL)],
                    lambda v: n(v, 2), 4.5), 420, 448, [("Realizado", ROXO), ("Orçado", AZUL)]),
             quadro("Desvio do orçamento por área", barras(area("Desvio %"), p1, ["Operações"]), 380, 448),
-            quadro("Operações: hora extra / salário", linhas(m24, [(list(he), ROXO)], p1), 380, 448)]),
-    pagina(4, "Engajamento e desempenho", "A favorabilidade em Operações caiu junto com o aumento das horas extras.",
+            quadro("Hora extra sobre o salário", linhas(m25, [(list(100 * g25["vl_hora_extra_brl"] / g25["vl_salario_brl"]), ROXO)], p1), 380, 448)]),
+    pagina(4, "Engajamento e desempenho", "Operações teve a menor favorabilidade de 2025, no ano em que as horas extras subiram.",
            [cartao("Engajamento médio", n(A25["Engajamento médio"], 2), "nota de 1 a 5"),
             cartao("Favorabilidade", p1(A25["Favorabilidade %"]), var("Favorabilidade %")),
             cartao("Desempenho médio", n(A25["Desempenho médio"], 2), "nota de 1 a 5")],
-           [quadro("Favorabilidade por pesquisa", linhas([mes(d) for d in fav_t.index], [(list(fav_t), ROXO), (list(fav_op), ROSA)], p1),
-                   600, 448, [("Empresa", ROXO), ("Operações", ROSA)]),
+           [quadro("Favorabilidade por pesquisa", linhas([mes(d) for d in fav_t.index if d.year == 2025], [(list(fav_t[fav_t.index.year == 2025]), ROXO)], p1), 600, 448),
             quadro("Favorabilidade em 2025 por área", barras(area("Favorabilidade %"), p1, ["Operações"]), 600, 448)])]
 
+CAPA = (f'<main id="p0">{LOGO}<h1>People Analytics</h1><p>Dados de pessoas para decidir melhor. Por Amanda Gomes.</p><div class="bs">'
+        + "".join(f"<b>{x}</b>" for x in ("Resumo executivo", "Movimentação de pessoas", "Custos de pessoal", "Engajamento e desempenho"))
+        + '</div><footer>Empresa fictícia, dados simulados. Os filtros de ano e área valem para todas as páginas.</footer></main>')
 CSS = """body{margin:0;font-family:"Segoe UI",system-ui,sans-serif;color:#1c1830}main{width:1280px;height:720px;box-sizing:border-box;padding:24px 32px;background:#f6f5fb;position:relative}
 header{display:flex;justify-content:space-between;gap:16px;align-items:center;margin:-24px -32px 0;padding:0 32px;height:88px;background:#1e1546;color:#fff}header>div:nth-of-type(1){flex:1}h1{font-size:24px;margin:0;color:#fff}.f{color:#1c1830}header p{margin:4px 0 0;font-size:15px}.f span{background:#fff;border:1px solid #c9c6d6;border-radius:4px;padding:7px 12px;font-size:12px;margin-left:8px}.f{padding-top:8px}
 .ks{display:flex;gap:16px;margin:18px 0 16px}.k{flex:1;background:#fff;border:1px solid #e4e1ef;border-radius:6px;padding:12px 16px}.k p{margin:0;font-size:12px;color:#5e5a70}.k b{display:block;font-size:26px;margin:2px 0}.k small{color:#5e5a70;font-size:12px}
 .g{display:flex;gap:16px}section{background:#fff;border:1px solid #e4e1ef;border-radius:6px;padding:14px 16px;box-sizing:border-box;overflow:hidden}h2{font-size:14px;margin:0}.leg{height:20px;font-size:12px;color:#5e5a70;padding-top:6px}.leg span{margin-right:14px}.leg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px}
+#p0{background:#1e1546;color:#cfc8ee;padding:96px 56px}#p0>svg{position:absolute;width:168px;height:168px}#p0 h1{font-size:64px;margin:12px 0 0 200px}#p0>p{font-size:21px;margin:8px 0 0 200px}.bs{position:absolute;top:400px;display:flex;gap:16px}.bs b{width:280px;height:120px;border-radius:6px;background:#fff;color:#5b2fd0;font-size:19px;display:flex;align-items:center;justify-content:center;text-align:center}#p0 footer{color:#cfc8ee;font-size:13px;bottom:36px}
 footer{position:absolute;bottom:14px;font-size:11px;color:#5e5a70}"""
 saida = Path(sys.argv[1] if len(sys.argv) > 1 else "prototipo.html")
-saida.write_text(f'<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>Protótipo</title><style>{CSS}</style>{"".join(paginas)}</html>', encoding="utf-8")
+saida.write_text(f'<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>Protótipo</title><style>{CSS}</style>{CAPA}{"".join(paginas)}</html>', encoding="utf-8")
 print("Hora extra em Operações: 1º sem {} | 2º sem {}".format(p1(s2("2025-01-01", "2025-06-30")), p1(s2("2025-07-01", "2025-12-31"))))
 print("Favorabilidade em Operações:", [p1(v) for v in fav_op], "| empresa:", [p1(v) for v in fav_t])
 print("Turnover 12 meses:", p1(t12.iloc[0]), "->", p1(t12.iloc[-1]))

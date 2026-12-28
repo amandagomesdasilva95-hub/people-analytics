@@ -48,14 +48,14 @@ As 20 medidas DAX estão em [`powerbi/medidas.dax`](powerbi/medidas.dax). Os nú
 | Arquivo | Conteúdo |
 |---|---|
 | `dados/base_painel.xlsx` | Base do painel, uma aba por tabela |
-| `powerbi/painel.pbip` | Projeto do Power BI: modelo, medidas e as 4 páginas |
+| `powerbi/people-analytics.pbip` | Projeto do Power BI: modelo, medidas, capa e 4 páginas |
 | `powerbi/medidas.dax`, `powerbi/tema.json` | Medidas para consulta e tema de cores |
 | `src/` | Geração da base, conferência e protótipo das páginas |
 
 ## Como abrir
 
 1. Baixe o repositório (**Code → Download ZIP**) e extraia em uma pasta de caminho curto.
-2. Abra `03-painel-gente-e-gestao/powerbi/painel.pbip` no Power BI Desktop.
+2. Abra `03-painel-gente-e-gestao/powerbi/people-analytics.pbip` no Power BI Desktop.
 3. Clique em **Atualizar agora**. Se pedir credencial, escolha **Anônimo**: a base é lida direto deste repositório.
 
 ## Tecnologias

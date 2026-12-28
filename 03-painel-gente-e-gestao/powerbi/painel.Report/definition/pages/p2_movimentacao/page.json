@@ -30,12 +30,5 @@
         }
       }
     ]
-  },
-  "visualInteractions": [
-    {
-      "source": "filtro_ano",
-      "target": "grafico_2",
-      "type": "NoFilter"
-    }
-  ]
+  }
 }

@@ -43,11 +43,11 @@
                       "Entity": "_Medidas"
                     }
                   },
-                  "Property": "Hora extra Operações %"
+                  "Property": "Hora extra % do salário"
                 }
               },
-              "queryRef": "_Medidas.Hora extra Operações %",
-              "nativeQueryRef": "Hora extra Operações %",
+              "queryRef": "_Medidas.Hora extra % do salário",
+              "nativeQueryRef": "Hora extra % do salário",
               "displayName": "Hora extra / salário"
             }
           ]
@@ -89,7 +89,7 @@
             }
           },
           "selector": {
-            "metadata": "_Medidas.Hora extra Operações %"
+            "metadata": "_Medidas.Hora extra % do salário"
           }
         }
       ],
@@ -247,7 +247,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Operações: hora extra / salário'"
+                  "Value": "'Hora extra sobre o salário'"
                 }
               }
             },
