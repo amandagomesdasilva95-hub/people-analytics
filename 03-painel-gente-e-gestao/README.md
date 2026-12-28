@@ -1,6 +1,10 @@
-# Painel de Gente e Gestão no Power BI
+# Painel de Gente e Gestão
 
-Quatro páginas que respondem ao que a liderança pergunta sobre pessoas: quantas são, quem sai, quanto custa e como está o engajamento.
+Painel interativo que responde ao que a liderança pergunta sobre pessoas: quantas são, quem sai, quanto custa e como está o engajamento.
+
+### [Abrir o painel interativo](https://amandagomesdasilva95-hub.github.io/people-analytics/)
+
+[![Página de custos do painel](imagens/painel-custos.png)](https://amandagomesdasilva95-hub.github.io/people-analytics/)
 
 > **Todos os dados são simulados.** A empresa é fictícia, e os padrões foram definidos no gerador de dados.
 
@@ -41,23 +45,28 @@ O prefixo indica o tipo da informação: `id_` chave, `nm_` nome, `tp_` tipo, `d
 | Desvio do orçamento | (Custo total − orçado) ÷ orçado |
 | Favorabilidade | Respostas com nota 4 ou 5 ÷ total de respostas |
 
-As 20 medidas DAX estão em [`powerbi/medidas.dax`](powerbi/medidas.dax). Os números do painel são conferidos com um cálculo independente em Python ([`src/conferencia.py`](src/conferencia.py)).
+Os números do painel foram conferidos com um cálculo independente em Python ([`src/conferencia.py`](src/conferencia.py)).
 
 ## Estrutura
 
 | Arquivo | Conteúdo |
 |---|---|
-| `dados/base_painel.xlsx` | Base do painel, uma aba por tabela |
-| `powerbi/painel.pbip` | Projeto do Power BI: modelo, medidas e as 4 páginas |
-| `powerbi/medidas.dax`, `powerbi/tema.json` | Medidas para consulta e tema de cores |
-| `src/` | Geração da base, conferência e protótipo das páginas |
+| `dados/base_painel.xlsx` | Base em modelo estrela, uma aba por tabela |
+| [`src/gerar_dados.py`](src/gerar_dados.py) | Geração da base simulada, com verificações |
+| [`src/exportar_web.py`](src/exportar_web.py) | Resumo por mês e área usado pelo painel |
+| [`docs/index.html`](../docs/index.html) | Painel web: regras de cálculo, filtros e gráficos |
 
-## Como abrir
+## Como atualizar
 
-1. Baixe o repositório (**Code → Download ZIP**) e extraia em uma pasta de caminho curto.
-2. Abra `03-painel-gente-e-gestao/powerbi/painel.pbip` no Power BI Desktop.
-3. Clique em **Atualizar agora**. Se pedir credencial, escolha **Anônimo**: a base é lida direto deste repositório.
+```bash
+cd 03-painel-gente-e-gestao
+pip install -r requirements.txt
+python src/gerar_dados.py
+python src/exportar_web.py
+```
+
+O painel mostra os novos números depois que os arquivos são publicados.
 
 ## Tecnologias
 
-Power BI (DAX e Power Query) e Python.
+Python (pandas), JavaScript, HTML e GitHub Pages.
