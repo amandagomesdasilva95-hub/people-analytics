@@ -76,7 +76,7 @@ for i in sujas:
 clima = clima.sample(frac=0.92, random_state=2)  # 8% não responderam à pesquisa
 
 DADOS.mkdir(exist_ok=True)
-colaboradores.sample(frac=1, random_state=3).to_csv(DADOS / "tb_colaboradores.csv", index=False)
-clima.sort_values("id_colaborador").to_csv(DADOS / "tb_pesquisa_clima.csv", index=False)
-avaliacao.to_csv(DADOS / "tb_avaliacao_gestor.csv", index=False)
+colaboradores.sample(frac=1, random_state=3).to_csv(DADOS / "tb_bronze_colaboradores.csv", index=False)
+clima.sort_values("id_colaborador").to_csv(DADOS / "tb_bronze_pesquisas_clima.csv", index=False)
+avaliacao.to_csv(DADOS / "tb_bronze_avaliacoes_gestor.csv", index=False)
 print(f"{N} colaboradores | {desligado.mean():.1%} desligados em 12 meses")

@@ -55,25 +55,27 @@ O cálculo financeiro usa premissas declaradas no notebook: reposição a 3 sal�
 | [`01_analise_exploratoria.ipynb`](01_analise_exploratoria.ipynb) | Qualidade dos dados, união em SQL e análise dos fatores |
 | [`02_modelo_de_risco.ipynb`](02_modelo_de_risco.ipynb) | Modelo, avaliação, equidade, valor financeiro e recomendações |
 | [`src/gerar_dados.py`](src/gerar_dados.py) | Criação das bases simuladas |
-| `dados/` | Três bases de origem e a base tratada |
+| `dados/` | Três bases de origem (bronze) e a base tratada (silver) |
 
 ## Dicionário de dados
 
-| Variável | Descrição |
-|---|---|
-| `id_colaborador` | Identificador fictício |
-| `area`, `nivel` | Área e nível do cargo |
-| `idade`, `genero` | Usados só na verificação de equidade, fora do modelo |
-| `anos_casa` | Tempo de empresa, em anos |
-| `anos_sem_promocao` | Anos desde a última promoção |
-| `salario_mensal` | Salário em reais |
-| `salario_vs_mercado` | Salário ÷ referência do cargo (1,00 = igual ao mercado) |
-| `distancia_km` | Distância entre casa e trabalho |
-| `horas_extras_mes` | Média mensal de horas extras |
-| `treinamentos_ano` | Treinamentos no último ano |
-| `sat_lideranca`, `sat_equilibrio`, `sat_reconhecimento` | Pesquisa de clima, de 1 (muito baixa) a 5 (muito alta) |
-| `nota_desempenho` | Avaliação do gestor, de 1 a 5 |
-| `desligado_12m` | Saiu nos 12 meses seguintes? (vira `desligado`, 0 ou 1, na base tratada) |
+Tabela `tb_silver_colaboradores`: 1 linha por colaborador. O prefixo indica o tipo da informação: `id_` chave, `st_` situação (sim ou não), `nm_` nome, `tp_` tipo, `qt_` quantidade, `vl_` valor, `tx_` taxa e `no_` número. As bases `tb_bronze_` mantêm os nomes da origem.
+
+| Coluna | Tipo | Descrição |
+|---|---|---|
+| `id_colaborador_pk` | inteiro | Identificador fictício (chave primária) |
+| `st_desligado` | booleano | Saiu nos 12 meses seguintes? É o que o modelo prevê |
+| `nm_area`, `nm_nivel` | texto | Área e nível do cargo |
+| `tp_genero`, `qt_idade_ano` | texto, inteiro | Usados só na verificação de equidade, fora do modelo |
+| `qt_tempo_casa_ano` | decimal | Tempo de empresa, em anos |
+| `qt_sem_promocao_ano` | decimal | Anos desde a última promoção |
+| `vl_salario_brl` | decimal | Salário mensal, em reais |
+| `tx_salario_mercado` | decimal | Salário ÷ referência do cargo (1,00 = igual ao mercado) |
+| `qt_distancia_km` | decimal | Distância entre casa e trabalho, em km |
+| `qt_hora_extra` | decimal | Média mensal de horas extras |
+| `qt_treinamento` | inteiro | Treinamentos no último ano |
+| `no_nota_lideranca`, `no_nota_equilibrio`, `no_nota_reconhecimento` | inteiro | Pesquisa de clima, de 1 (muito baixa) a 5 (muito alta); vazia para quem não respondeu |
+| `no_nota_desempenho` | inteiro | Avaliação do gestor, de 1 a 5 |
 
 ## Uso responsável
 

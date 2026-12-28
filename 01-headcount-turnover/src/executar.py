@@ -30,9 +30,9 @@ def novo_grafico(titulo, subtitulo):
 
 def main():
     # BRONZE: dado como chegou, sem tratamento
-    con.read_csv(str(RAIZ / "dados" / "colaboradores.csv"), header=True).create("bronze_colaborador")
-    sql("01_silver.sql")
-    sql("02_gold.sql")
+    con.read_csv(str(RAIZ / "dados" / "colaboradores.csv"), header=True).create("tb_bronze_colaboradores")
+    sql("01_tb_silver_colaboradores.sql")
+    sql("02_tb_gold_movimentacoes_mensais.sql")
 
     testes = sql("03_testes.sql").fetchall()
     for nome, erros in testes:

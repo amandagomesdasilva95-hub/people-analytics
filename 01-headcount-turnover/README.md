@@ -27,8 +27,8 @@ CSV → bronze (como chegou) → silver (limpo) → testes + gold (regra de neg�
 | Arquivo | O que faz |
 |---|---|
 | `src/gerar_dados.py` | Cria a base fictícia, com duplicatas e nomes fora do padrão de propósito |
-| `sql/01_silver.sql` | Padroniza e remove duplicatas: 1 linha por colaborador |
-| `sql/02_gold.sql` | Calcula headcount e movimentações: 1 linha por mês e área |
+| `sql/01_tb_silver_colaboradores.sql` | Padroniza e remove duplicatas: 1 linha por colaborador |
+| `sql/02_tb_gold_movimentacoes_mensais.sql` | Calcula headcount e movimentações: 1 linha por mês e área |
 | `sql/03_testes.sql` | 6 testes de qualidade; se um falhar, as análises não são geradas |
 | `sql/04` a `06` | Turnover por área, acumulado de 12 meses e saída no primeiro ano |
 
@@ -37,6 +37,33 @@ CSV → bronze (como chegou) → silver (limpo) → testes + gold (regra de neg�
 - **Headcount médio:** média entre o quadro inicial e o final de cada mês.
 - **Turnover:** desligamentos do período ÷ headcount médio do período.
 - **Saída no primeiro ano:** só considera admitidos de 2021 a 2024, porque quem entrou em 2025 ainda não completou 12 meses.
+
+## Dicionário de dados
+
+O prefixo indica o tipo da informação: `id_` chave, `nm_` nome, `tp_` tipo, `dt_` data, `ds_` descrição, `qt_` quantidade e `pc_` percentual. O sufixo `_pk` marca a chave primária.
+
+**`tb_silver_colaboradores`**: 1 linha por colaborador
+
+| Coluna | Tipo | Descrição |
+|---|---|---|
+| `id_colaborador_pk` | inteiro | Identificador fictício do colaborador |
+| `nm_area` | texto | Área, com nome padronizado |
+| `tp_desligamento` | texto | Voluntário ou Involuntário; vazio para quem está ativo |
+| `dt_admissao` | data | Data de admissão |
+| `dt_desligamento` | data | Data de saída; vazia para quem está ativo |
+| `ds_motivo_desligamento` | texto | Motivo da saída |
+
+**`tb_gold_movimentacoes_mensais`**: 1 linha por mês e área
+
+| Coluna | Tipo | Descrição |
+|---|---|---|
+| `dt_mes` | data | Primeiro dia do mês |
+| `nm_area` | texto | Área |
+| `qt_headcount_inicial` | inteiro | Ativos no início do mês |
+| `qt_admissao` | inteiro | Admissões no mês |
+| `qt_desligamento` | inteiro | Desligamentos no mês |
+| `qt_desligamento_voluntario` | inteiro | Desligamentos a pedido do colaborador |
+| `qt_headcount_final` | inteiro | Ativos no fim do mês |
 
 ## Como executar
 
