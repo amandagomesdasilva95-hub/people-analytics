@@ -1,0 +1,779 @@
+id_colaborador,area,data_admissao,data_desligamento,tipo_desligamento,motivo_desligamento
+539,Oficina,2023-05-06,2024-07-28,Involuntário,Desempenho
+269,Administrativo,2017-05-11,,,
+191,Oficina,2017-05-29,,,
+315,Atendimento,2020-06-16,2022-05-11,Voluntário,Motivo pessoal
+40,Vendas,2016-06-25,,,
+189,Oficina,2019-07-04,2023-01-11,Voluntário,Motivo pessoal
+508,Oficina,2023-01-19,,,
+709,Oficina,2025-06-14,,,
+716,Vendas,2025-06-02,,,
+25,Vendas,2017-11-08,2021-09-27,Involuntário,Reestruturação
+690,Atendimento,2025-04-02,,,
+523,Vendas,2023-03-28,2024-02-27,Voluntário,Remuneração
+43,Vendas,2018-08-19,,,
+748,Vendas,2025-11-19,,,
+601,Vendas,2024-04-16,2024-06-26,Involuntário,Desempenho
+595,Tecnologia,2024-03-13,,,
+77,Vendas,2020-08-11,,,
+711,Vendas,2025-06-10,,,
+185,Oficina,2020-05-11,,,
+687,Vendas,2025-03-22,,,
+347,Tecnologia,2016-02-06,,,
+364,Oficina,2021-03-12,2021-12-12,Voluntário,Motivo pessoal
+612,Vendas,2024-06-20,,,
+670,Vendas,2025-01-12,2025-06-09,Voluntário,Remuneração
+299,Atendimento,2017-04-01,2024-02-04,Voluntário,Liderança
+659,Administrativo,2024-12-18,,,
+140,Oficina,2018-10-13,2023-12-14,Involuntário,Reestruturação
+584,Atendimento,2024-02-21,,,
+599,Vendas,2024-04-27,,,
+378,Vendas,2021-06-26,,,
+73,Vendas,2018-12-22,,,
+198,Oficina,2020-12-25,2022-11-24,Voluntário,Liderança
+294,Atendimento,2019-02-24,,,
+244,Administrativo,2020-08-12,2024-02-04,Voluntário,Liderança
+68,Vendas,2019-05-11,2023-03-09,Involuntário,Desempenho
+600,Atendimento,2024-04-27,,,
+706,Vendas,2025-05-02,2025-11-15,Involuntário,Desempenho
+225,Administrativo,2019-03-09,,,
+708,VENDAS,2025-06-19,,,
+231,Administrativo,2016-05-03,2021-11-02,Involuntário,Reestruturação
+58,Vendas,2019-07-09,2024-02-09,Voluntário,Remuneração
+653,Vendas,2024-10-16,,,
+431,Vendas,2022-01-18,2022-04-14,Involuntário,Reestruturação
+385,Vendas,2021-07-09,,,
+312,Atendimento,2018-09-20,,,
+80,Vendas,2019-09-22,,,
+173,Oficina,2020-08-23,,,
+527,Vendas,2023-04-28,2024-09-13,Voluntário,Liderança
+749,Vendas,2025-11-02,,,
+613,Vendas,2024-06-03,2025-03-09,Voluntário,Nova proposta
+756,Atendimento,2025-12-19,,,
+449,Vendas,2022-04-21,2025-04-21,Voluntário,Liderança
+233,Administrativo,2019-04-12,2021-10-18,Voluntário,Nova proposta
+542,Vendas,2023-06-15,,,
+157,Oficina,2019-10-09,2021-08-19,Involuntário,Reestruturação
+535, oficina ,2023-05-20,,,
+114,Vendas,2017-05-31,2025-04-02,Voluntário,Liderança
+587,Vendas,2024-02-13,2025-02-05,Involuntário,Reestruturação
+703,Vendas,2025-05-18,,,
+541,Atendimento,2023-06-03,2023-07-16,Involuntário,Desempenho
+678,Vendas,2025-02-19,,,
+322,Tecnologia,2016-02-27,2024-08-05,Voluntário,Liderança
+348,Tecnologia,2020-07-30,,,
+301,Atendimento,2019-10-20,,,
+551,Vendas,2023-09-06,2024-05-16,Voluntário,Nova proposta
+176,Oficina,2017-08-29,2025-08-07,Voluntário,Remuneração
+498,Atendimento,2022-11-27,2023-01-10,Voluntário,Nova proposta
+356,Administrativo,2021-01-09,2021-09-21,Voluntário,Liderança
+76,Vendas,2017-01-19,,,
+552,Oficina,2023-09-24,2025-06-10,Involuntário,Desempenho
+33,Vendas,2018-06-26,2021-02-13,Voluntário,Remuneração
+122,Oficina,2016-08-25,,,
+642,Atendimento,2024-09-24,2025-05-20,Involuntário,Reestruturação
+53,Vendas,2020-06-16,,,
+683,Atendimento,2025-03-14,,,
+483,Oficina,2022-10-16,,,
+108,Vendas,2016-11-29,2021-02-20,Voluntário,Motivo pessoal
+280,Atendimento,2017-09-14,2021-07-01,Involuntário,Desempenho
+586,Vendas,2024-02-09,,,
+297,Atendimento,2019-09-01,2023-06-20,Involuntário,Reestruturação
+564,Oficina,2023-11-26,2023-12-11,Voluntário,Liderança
+234,Administrativo,2019-08-29,,,
+186,Oficina,2017-03-06,2021-01-14,Voluntário,Liderança
+61,Vendas,2016-11-28,2025-07-12,Voluntário,Remuneração
+237,Administrativo,2016-01-29,,,
+554, vendas ,2023-09-15,2024-09-13,Involuntário,Desempenho
+429,Administrativo,2022-01-18,,,
+641,Administrativo,2024-09-19,,,
+377,Vendas,2021-06-03,2022-03-01,Voluntário,Remuneração
+571,Vendas,2024-01-09,2025-01-19,Voluntário,Liderança
+215,Administrativo,2019-11-20,2021-01-25,Involuntário,Desempenho
+602,Tecnologia,2024-04-06,2025-07-02,Voluntário,Nova proposta
+730,Vendas,2025-08-21,,,
+266,Administrativo,2019-04-03,,,
+28,Vendas,2017-05-11,2024-03-21,Voluntário,Remuneração
+565,Oficina,2023-11-17,2024-09-13,Voluntário,Remuneração
+710,Oficina,2025-06-27,,,
+252,Administrativo,2017-12-02,,,
+81,Vendas,2016-08-31,2025-05-25,Voluntário,Liderança
+727,Oficina,2025-07-21,,,
+423,Administrativo,2021-11-20,,,
+232,Administrativo,2016-06-23,2025-10-08,Voluntário,Remuneração
+351,Vendas,2021-01-14,,,
+123,Oficina,2020-09-08,,,
+589,Oficina,2024-02-26,2025-04-19,Voluntário,Remuneração
+619,Oficina,2024-07-18,,,
+605,Atendimento,2024-05-18,2024-07-24,Voluntário,Motivo pessoal
+758,Vendas,2025-12-21,,,
+148,Oficina,2017-11-08,,,
+442,Vendas,2022-03-10,2022-10-09,Involuntário,Desempenho
+136,Oficina,2019-03-28,2021-10-15,Involuntário,Desempenho
+242,Administrativo,2018-04-11,2022-07-06,Voluntário,Motivo pessoal
+419,Vendas,2021-11-27,2023-04-21,Voluntário,Liderança
+247,Administrativo,2016-09-15,2023-10-20,Voluntário,Motivo pessoal
+86,Vendas,2016-02-22,2022-09-03,Involuntário,Desempenho
+697,Vendas,2025-04-18,,,
+133,Oficina,2017-10-27,,,
+472,Atendimento,2022-08-21,,,
+221,Administrativo,2016-08-20,,,
+420,Vendas,2021-11-09,2022-01-21,Involuntário,Desempenho
+141,Oficina,2017-05-25,2022-03-04,Voluntário,Nova proposta
+106, vendas ,2020-01-16,2021-01-26,Voluntário,Nova proposta
+631,Oficina,2024-08-27,,,
+734,Vendas,2025-08-25,2025-10-13,Involuntário,Reestruturação
+626,Tecnologia,2024-08-21,,,
+616,Vendas,2024-06-22,2025-04-11,Voluntário,Liderança
+227,Administrativo,2020-11-22,2022-01-01,Involuntário,Reestruturação
+285,Atendimento,2020-12-17,2024-03-07,Voluntário,Motivo pessoal
+750,Vendas,2025-11-08,,,
+260,Administrativo,2017-12-23,2024-09-23,Voluntário,Remuneração
+363,Vendas,2021-03-22,2024-10-13,Voluntário,Nova proposta
+582,Administrativo,2024-02-01,,,
+177,Oficina,2018-05-18,,,
+57,Vendas,2017-08-13,2025-01-12,Involuntário,Reestruturação
+725,Vendas,2025-07-04,,,
+335,Tecnologia,2020-05-22,,,
+283,Atendimento,2017-09-13,,,
+754,Atendimento,2025-12-20,,,
+257,Administrativo,2017-08-07,2021-11-13,Involuntário,Desempenho
+515,Vendas,2023-02-21,2024-04-22,Voluntário,Remuneração
+139,Oficina,2018-03-15,2021-07-04,Voluntário,Motivo pessoal
+98,Vendas,2017-03-30,2021-04-19,Voluntário,Motivo pessoal
+408,Oficina,2021-10-06,,,
+66,VENDAS,2020-07-23,2025-07-14,Voluntário,Nova proposta
+333,Tecnologia,2016-07-06,,,
+182,Oficina,2020-12-08,2022-11-20,Voluntário,Liderança
+316,Atendimento,2017-04-22,2022-08-03,Voluntário,Motivo pessoal
+617,Vendas,2024-06-20,,,
+556,Oficina,2023-09-09,2024-01-11,Involuntário,Desempenho
+471,Oficina,2022-08-22,2024-11-05,Involuntário,Reestruturação
+536,Oficina,2023-05-03,,,
+197,Oficina,2018-06-16,,,
+84,Vendas,2016-03-16,,,
+463,Vendas,2022-07-07,,,
+738,Oficina,2025-09-24,2025-11-02,Voluntário,Motivo pessoal
+525,Vendas,2023-03-01,2023-08-10,Voluntário,Motivo pessoal
+62, vendas ,2018-06-05,2021-11-23,Involuntário,Reestruturação
+534,Oficina,2023-04-06,,,
+116,Vendas,2017-11-17,2024-01-26,Involuntário,Desempenho
+533,Oficina,2023-04-27,2025-02-08,Voluntário,Motivo pessoal
+251,Administrativo,2018-05-03,,,
+732,Oficina,2025-08-01,,,
+486,Administrativo,2022-10-06,,,
+500,Vendas,2022-12-21,,,
+324,Tecnologia,2020-09-12,,,
+67,Vendas,2017-11-27,,,
+499,Tecnologia,2022-11-02,2024-10-08,Involuntário,Reestruturação
+193,Oficina,2020-05-17,,,
+555,Atendimento,2023-09-01,,,
+459,Vendas,2022-06-15,2025-11-10,Voluntário,Motivo pessoal
+128,Oficina,2019-03-26,,,
+453,Atendimento,2022-04-10,,,
+627,Oficina,2024-08-19,,,
+699,Vendas,2025-04-07,,,
+579,Vendas,2024-02-16,,,
+211,Administrativo,2016-04-13,2025-07-14,Involuntário,Reestruturação
+544,Oficina,2023-07-04,2023-10-04,Involuntário,Reestruturação
+205,Oficina,2020-01-01,2024-11-19,Involuntário,Reestruturação
+31,Vendas,2018-08-25,2025-10-24,Involuntário,Reestruturação
+563,Vendas,2023-11-18,,,
+321,Tecnologia,2018-05-20,2022-09-13,Involuntário,Desempenho
+105,Vendas,2017-06-10,2022-06-06,Voluntário,Motivo pessoal
+360,Atendimento,2021-02-04,2021-04-05,Voluntário,Liderança
+446,Vendas,2022-03-15,2023-07-18,Voluntário,Liderança
+621,Atendimento,2024-07-06,2024-08-25,Involuntário,Desempenho
+229,Administrativo,2018-12-19,,,
+207,Oficina,2020-05-28,2023-11-11,Voluntário,Motivo pessoal
+657,Oficina,2024-11-07,2025-11-10,Involuntário,Desempenho
+759,Atendimento,2025-12-28,,,
+406,Oficina,2021-09-27,2023-03-01,Involuntário,Reestruturação
+170,Oficina,2017-03-09,2023-09-02,Voluntário,Motivo pessoal
+465,Administrativo,2022-07-11,,,
+309,Atendimento,2016-08-08,,,
+147,Oficina,2016-10-28,,,
+526,Tecnologia,2023-03-07,2023-05-25,Involuntário,Reestruturação
+745,Oficina,2025-11-14,,,
+127,Oficina,2016-06-27,2021-05-06,Voluntário,Motivo pessoal
+736,Oficina,2025-09-21,2025-12-06,Involuntário,Reestruturação
+354,Oficina,2021-01-14,2024-08-17,Voluntário,Remuneração
+101,Vendas,2017-03-03,2022-12-10,Involuntário,Desempenho
+130,Oficina,2019-07-02,2021-11-26,Involuntário,Reestruturação
+353,Vendas,2021-01-15,,,
+614,Vendas,2024-06-07,,,
+4,Vendas,2016-11-04,2024-12-07,Voluntário,Remuneração
+488,Vendas,2022-10-09,2025-08-22,Voluntário,Motivo pessoal
+506,Vendas,2023-01-03,2024-10-08,Involuntário,Reestruturação
+580,Oficina,2024-02-14,2025-11-27,Involuntário,Reestruturação
+188,Oficina,2016-10-16,2024-05-02,Voluntário,Remuneração
+456,Atendimento,2022-05-13,2022-10-23,Involuntário,Desempenho
+572,Tecnologia,2024-01-25,,,
+585,Tecnologia,2024-02-12,2024-03-14,Voluntário,Nova proposta
+340,Tecnologia,2018-06-27,,,
+151,Oficina,2016-10-24,2022-02-12,Voluntário,Nova proposta
+37, vendas ,2016-02-16,2022-07-03,Voluntário,Nova proposta
+240,Administrativo,2020-07-09,2024-02-11,Involuntário,Reestruturação
+592,Atendimento,2024-03-25,2025-03-16,Involuntário,Desempenho
+165,Oficina,2020-05-21,2021-01-18,Involuntário,Desempenho
+60,Vendas,2020-10-04,2021-02-09,Voluntário,Nova proposta
+161,Oficina,2020-06-28,,,
+404,Tecnologia,2021-09-20,,,
+530,Atendimento,2023-04-23,2024-04-06,Involuntário,Reestruturação
+306,Atendimento,2017-10-08,,,
+90,Vendas,2018-06-17,2024-02-19,Voluntário,Remuneração
+640,Administrativo,2024-09-26,,,
+576,Oficina,2024-01-28,2024-08-11,Voluntário,Liderança
+726, oficina ,2025-07-24,2025-11-06,Involuntário,Desempenho
+115,Vendas,2017-02-21,2022-03-01,Voluntário,Nova proposta
+134,Oficina,2016-02-02,2023-07-13,Involuntário,Desempenho
+47,Vendas,2019-10-18,2023-06-22,Voluntário,Motivo pessoal
+478,Atendimento,2022-09-28,2022-11-17,Involuntário,Desempenho
+545,Vendas,2023-07-16,2024-05-16,Voluntário,Liderança
+153,Oficina,2018-08-07,,,
+609,Vendas,2024-05-05,,,
+68,Vendas,2019-05-11,2023-03-09,Involuntário,Desempenho
+256,Administrativo,2016-02-10,,,
+155,Oficina,2018-10-06,,,
+396,Tecnologia,2021-08-25,,,
+680,Vendas,2025-02-17,2025-04-06,Voluntário,Liderança
+12,Vendas,2016-11-06,,,
+638,Oficina,2024-09-23,2025-06-03,Voluntário,Motivo pessoal
+425,Administrativo,2021-12-18,2022-10-10,Voluntário,Liderança
+452,Vendas,2022-04-10,2022-11-12,Involuntário,Desempenho
+224,Administrativo,2017-08-23,,,
+628,Vendas,2024-08-21,2025-05-10,Voluntário,Liderança
+11,Vendas,2017-03-17,2021-09-21,Involuntário,Desempenho
+693,Vendas,2025-04-26,2025-08-24,Involuntário,Desempenho
+623,Vendas,2024-08-28,,,
+79,Vendas,2017-04-17,2025-02-10,Involuntário,Desempenho
+476,Vendas,2022-09-20,,,
+473,Vendas,2022-08-02,2023-03-01,Voluntário,Remuneração
+375,Atendimento,2021-05-12,2025-01-14,Involuntário,Desempenho
+21,Vendas,2019-09-12,2024-06-15,Voluntário,Nova proposta
+381,Vendas,2021-06-06,2024-08-26,Voluntário,Liderança
+382,Oficina,2021-06-19,,,
+137,Oficina,2019-10-23,2025-04-24,Involuntário,Reestruturação
+48,Vendas,2016-09-20,2021-06-12,Voluntário,Nova proposta
+180,Oficina,2017-11-24,,,
+648,Vendas,2024-10-23,,,
+181,Oficina,2016-03-05,2025-02-17,Voluntário,Liderança
+355,Oficina,2021-01-17,2023-01-23,Voluntário,Motivo pessoal
+516,Vendas,2023-02-04,2025-05-15,Voluntário,Remuneração
+519,Vendas,2023-03-11,2024-05-08,Involuntário,Reestruturação
+248,ADMINISTRATIVO,2020-04-18,2022-09-23,Voluntário,Motivo pessoal
+700,Vendas,2025-05-17,,,
+649,Vendas,2024-10-05,2025-03-07,Voluntário,Motivo pessoal
+56,Vendas,2019-01-27,2022-11-28,Voluntário,Remuneração
+560,Vendas,2023-10-09,2024-02-12,Voluntário,Liderança
+482,Vendas,2022-10-16,2023-09-16,Voluntário,Motivo pessoal
+464,Oficina,2022-07-07,,,
+696,Vendas,2025-04-27,2025-05-15,Voluntário,Motivo pessoal
+16,Vendas,2018-08-20,,,
+680,Vendas,2025-02-17,2025-04-06,Voluntário,Liderança
+277,Atendimento,2020-08-22,2025-12-20,Voluntário,Remuneração
+728,Oficina,2025-08-17,2025-09-19,Involuntário,Desempenho
+190,Oficina,2016-09-09,2021-03-19,Involuntário,Reestruturação
+639,Oficina,2024-09-09,,,
+414,Vendas,2021-11-26,2022-01-28,Involuntário,Desempenho
+152,Oficina,2017-09-21,,,
+207,Oficina,2020-05-28,2023-11-11,Voluntário,Motivo pessoal
+338,Tecnologia,2019-12-08,,,
+288,Atendimento,2017-06-18,2022-03-13,Voluntário,Liderança
+313,Atendimento,2019-12-08,2023-09-02,Involuntário,Reestruturação
+598,Vendas,2024-04-22,,,
+239,Administrativo,2020-07-23,,,
+581,Oficina,2024-02-02,,,
+692,Oficina,2025-04-11,,,
+175,Oficina,2018-11-11,,,
+610,Vendas,2024-05-10,2025-01-24,Involuntário,Desempenho
+70, vendas ,2017-06-23,2021-10-20,Voluntário,Motivo pessoal
+55,Vendas,2016-04-01,2021-06-01,Voluntário,Nova proposta
+730,Vendas,2025-08-21,,,
+747,Oficina,2025-11-18,,,
+163,Oficina,2020-09-26,2025-09-27,Voluntário,Remuneração
+636,Vendas,2024-09-28,,,
+719,Administrativo,2025-07-09,,,
+238,Administrativo,2017-10-27,,,
+1,Vendas,2017-06-01,,,
+276,Atendimento,2019-09-28,2025-07-19,Voluntário,Remuneração
+282,ATENDIMENTO,2019-09-17,,,
+96,Vendas,2019-01-04,,,
+87,Vendas,2020-06-08,2021-04-26,Voluntário,Motivo pessoal
+167,Oficina,2017-06-25,,,
+203,Oficina,2018-03-12,2023-01-02,Involuntário,Reestruturação
+44,Vendas,2019-02-04,,,
+323,Tecnologia,2016-11-29,2022-07-22,Voluntário,Nova proposta
+469,Vendas,2022-07-19,,,
+100,Vendas,2017-01-24,2024-06-28,Involuntário,Reestruturação
+591,ADMINISTRATIVO,2024-03-05,,,
+6,Vendas,2019-08-18,2025-09-09,Involuntário,Reestruturação
+352,Vendas,2021-01-21,2024-04-15,Voluntário,Nova proposta
+264,Administrativo,2019-11-16,,,
+548,Vendas,2023-08-23,,,
+223,Administrativo,2020-12-30,,,
+488,Vendas,2022-10-09,2025-08-22,Voluntário,Motivo pessoal
+568,Vendas,2023-12-28,,,
+95,Vendas,2018-12-04,,,
+82,Vendas,2019-05-19,2023-03-22,Voluntário,Liderança
+622,Vendas,2024-08-04,2025-08-12,Voluntário,Liderança
+694,Vendas,2025-04-02,,,
+590,Vendas,2024-03-26,2024-04-17,Voluntário,Liderança
+236,Administrativo,2019-08-26,2021-08-27,Voluntário,Motivo pessoal
+83,Vendas,2020-07-21,2021-04-05,Voluntário,Motivo pessoal
+715,Atendimento,2025-06-23,,,
+503,Vendas,2022-12-15,2023-01-12,Voluntário,Liderança
+402,Oficina,2021-09-10,,,
+714,Vendas,2025-06-01,2025-12-21,Voluntário,Remuneração
+729,Vendas,2025-08-11,,,
+428,Administrativo,2022-01-01,,,
+369,Vendas,2021-04-27,2021-11-25,Voluntário,Nova proposta
+547,Vendas,2023-08-13,2025-04-26,Voluntário,Remuneração
+717,Vendas,2025-07-19,,,
+164,Oficina,2016-03-04,2021-11-17,Voluntário,Nova proposta
+278,Atendimento,2019-02-08,2021-05-10,Voluntário,Motivo pessoal
+272,Atendimento,2018-02-06,2023-03-09,Voluntário,Motivo pessoal
+65,Vendas,2018-11-17,2023-02-28,Involuntário,Reestruturação
+662, vendas ,2024-12-16,2025-05-21,Voluntário,Motivo pessoal
+424,Vendas,2021-12-16,2022-08-15,Voluntário,Liderança
+665,Administrativo,2025-01-13,,,
+261,Administrativo,2016-10-07,2024-03-07,Involuntário,Desempenho
+512,Atendimento,2023-01-21,2023-09-25,Voluntário,Nova proposta
+538,Tecnologia,2023-05-01,2025-03-08,Involuntário,Reestruturação
+219, administrativo ,2020-02-05,,,
+543,Vendas,2023-07-14,,,
+722,Vendas,2025-07-23,,,
+644,Vendas,2024-09-21,2025-02-24,Voluntário,Remuneração
+15,Vendas,2017-09-09,,,
+332,Tecnologia,2019-02-06,,,
+183,Oficina,2017-03-09,2024-09-18,Involuntário,Reestruturação
+561,Vendas,2023-10-19,2024-03-05,Voluntário,Motivo pessoal
+243,Administrativo,2016-06-04,,,
+120,Vendas,2016-04-10,2023-10-22,Involuntário,Desempenho
+311,Atendimento,2016-06-22,,,
+217,Administrativo,2018-11-27,,,
+509,Tecnologia,2023-01-10,,,
+361,Tecnologia,2021-02-03,,,
+158,Oficina,2020-03-23,2022-09-24,Involuntário,Reestruturação
+64,Vendas,2020-04-20,,,
+669,Vendas,2025-01-19,,,
+651,Vendas,2024-10-10,,,
+49,Vendas,2019-02-11,,,
+399,Vendas,2021-09-20,2022-05-23,Voluntário,Motivo pessoal
+149,Oficina,2017-12-24,2021-09-08,Involuntário,Reestruturação
+258,Administrativo,2018-08-18,,,
+317,Atendimento,2018-08-02,,,
+679,Vendas,2025-02-01,,,
+310,Atendimento,2018-05-08,2022-01-21,Voluntário,Nova proposta
+633,Atendimento,2024-08-07,,,
+255,Administrativo,2018-01-16,,,
+645,Vendas,2024-09-07,,,
+314,Atendimento,2020-06-21,2021-12-13,Involuntário,Desempenho
+691,Tecnologia,2025-04-24,,,
+126,Oficina,2020-10-27,,,
+540,Vendas,2023-06-17,2024-02-01,Voluntário,Nova proposta
+109,Vendas,2019-08-18,,,
+281,Atendimento,2017-11-23,,,
+349,TECNOLOGIA,2018-07-08,,,
+392,Oficina,2021-08-27,,,
+19,Vendas,2020-06-23,2024-08-01,Voluntário,Nova proposta
+744,Atendimento,2025-11-11,,,
+38,Vendas,2020-12-18,2021-05-21,Voluntário,Remuneração
+443,Oficina,2022-03-25,2025-06-22,Involuntário,Desempenho
+368,Vendas,2021-04-25,2021-10-15,Involuntário,Desempenho
+178,Oficina,2018-01-13,,,
+444,Oficina,2022-03-05,,,
+426,Atendimento,2021-12-07,2022-02-13,Voluntário,Liderança
+557,Vendas,2023-10-24,,,
+588,Vendas,2024-02-04,,,
+235,Administrativo,2020-09-04,,,
+510,Vendas,2023-01-16,,,
+293, atendimento ,2016-03-07,2021-05-04,Voluntário,Nova proposta
+390,Vendas,2021-07-04,,,
+179,Oficina,2019-08-05,2021-08-23,Voluntário,Nova proposta
+35,Vendas,2019-06-11,,,
+447,Vendas,2022-03-24,,,
+220,Administrativo,2017-12-23,2025-01-05,Voluntário,Remuneração
+326,Tecnologia,2017-05-03,2021-02-25,Involuntário,Desempenho
+346,Tecnologia,2019-08-08,2022-10-22,Involuntário,Desempenho
+577,Vendas,2024-02-17,2024-06-14,Voluntário,Liderança
+704,VENDAS,2025-05-10,,,
+43,Vendas,2018-08-19,,,
+263,Administrativo,2017-02-18,,,
+646,Oficina,2024-09-08,,,
+435,Administrativo,2022-01-20,2022-10-07,Voluntário,Nova proposta
+274,Atendimento,2020-04-28,2021-10-08,Voluntário,Motivo pessoal
+88,Vendas,2018-11-14,2022-04-21,Voluntário,Motivo pessoal
+202,Oficina,2019-07-11,2021-09-04,Voluntário,Liderança
+412,Atendimento,2021-10-22,2023-04-04,Voluntário,Liderança
+395, atendimento ,2021-08-13,2022-05-23,Voluntário,Motivo pessoal
+125,Oficina,2016-05-23,2024-02-04,Voluntário,Nova proposta
+462,Vendas,2022-06-05,2022-10-16,Involuntário,Reestruturação
+218,Administrativo,2016-09-22,,,
+566,Administrativo,2023-11-21,,,
+448,Vendas,2022-04-14,,,
+705,Vendas,2025-05-25,,,
+113,Vendas,2019-06-28,2021-06-05,Voluntário,Motivo pessoal
+362,Oficina,2021-02-28,,,
+135,Oficina,2016-12-22,2024-09-13,Voluntário,Remuneração
+440,Atendimento,2022-02-10,,,
+583,Administrativo,2024-02-08,,,
+757,Oficina,2025-12-12,,,
+319,Atendimento,2018-08-17,2022-02-15,Involuntário,Reestruturação
+26,Vendas,2019-11-20,2023-07-01,Involuntário,Desempenho
+739,Vendas,2025-10-07,,,
+320,Atendimento,2018-09-12,2021-10-26,Voluntário,Remuneração
+93,Vendas,2018-12-15,2021-01-21,Involuntário,Reestruturação
+388,Atendimento,2021-07-18,2021-08-20,Voluntário,Motivo pessoal
+695,Oficina,2025-04-13,2025-07-26,Voluntário,Nova proposta
+279,ATENDIMENTO,2020-11-18,,,
+475,Atendimento,2022-08-25,2023-05-06,Voluntário,Liderança
+492,Oficina,2022-11-02,2023-03-18,Voluntário,Remuneração
+532,Tecnologia,2023-04-11,,,
+567,Oficina,2023-12-19,,,
+172,Oficina,2017-08-28,,,
+751,Oficina,2025-11-17,,,
+330,Tecnologia,2018-09-29,2024-01-03,Voluntário,Liderança
+455,Atendimento,2022-05-18,,,
+89,Vendas,2019-06-11,2021-06-16,Voluntário,Motivo pessoal
+23,Vendas,2017-08-17,,,
+615,Oficina,2024-06-25,,,
+495,Oficina,2022-11-03,,,
+637,Oficina,2024-09-24,,,
+159,Oficina,2018-02-22,,,
+415,Oficina,2021-11-12,,,
+661,Oficina,2024-12-26,,,
+373,Oficina,2021-05-25,2022-03-22,Voluntário,Remuneração
+713,Oficina,2025-06-23,,,
+267,Administrativo,2018-10-06,,,
+707,Vendas,2025-05-08,,,
+284,Atendimento,2019-10-07,,,
+570,Oficina,2023-12-28,,,
+689,Oficina,2025-04-12,2025-12-20,Voluntário,Remuneração
+457,Vendas,2022-05-09,2022-12-25,Voluntário,Remuneração
+305,Atendimento,2017-10-19,,,
+421,Vendas,2021-11-21,2023-01-23,Voluntário,Liderança
+270,Administrativo,2018-11-28,2023-04-07,Involuntário,Desempenho
+27,Vendas,2016-12-26,2024-09-02,Voluntário,Remuneração
+502,Vendas,2022-12-11,,,
+20,Vendas,2019-10-11,2024-09-22,Voluntário,Remuneração
+370,Vendas,2021-05-08,2021-06-27,Voluntário,Motivo pessoal
+477,Oficina,2022-09-17,,,
+485,Vendas,2022-10-05,2025-05-01,Voluntário,Remuneração
+46,Vendas,2020-02-17,2024-02-23,Voluntário,Remuneração
+721,Oficina,2025-07-22,2025-12-02,Involuntário,Reestruturação
+416,OFICINA,2021-11-18,2022-11-01,Involuntário,Reestruturação
+103,Vendas,2020-08-07,2025-12-12,Voluntário,Motivo pessoal
+460,Atendimento,2022-06-16,2022-11-03,Voluntário,Remuneração
+427,Oficina,2021-12-15,2025-04-22,Involuntário,Desempenho
+391,Vendas,2021-08-12,2022-01-03,Voluntário,Motivo pessoal
+365,Administrativo,2021-03-06,,,
+307,Atendimento,2018-05-08,2021-02-10,Involuntário,Desempenho
+688,Vendas,2025-04-21,2025-08-26,Voluntário,Liderança
+112,Vendas,2018-11-15,2023-04-20,Involuntário,Desempenho
+466,Atendimento,2022-07-16,2025-03-04,Voluntário,Liderança
+762,Administrativo,2025-12-16,,,
+763,Tecnologia,2025-12-23,,,
+216,Administrativo,2020-02-22,,,
+461,Oficina,2022-06-14,2024-09-02,Involuntário,Reestruturação
+731,Vendas,2025-08-19,,,
+121,Oficina,2016-09-10,,,
+102,Vendas,2017-05-14,,,
+372,Oficina,2021-05-08,,,
+395, atendimento ,2021-08-13,2022-05-23,Voluntário,Motivo pessoal
+331,Tecnologia,2016-12-01,,,
+761,Oficina,2025-12-10,,,
+30,Vendas,2017-12-11,2022-12-10,Voluntário,Motivo pessoal
+529,Atendimento,2023-04-10,,,
+104,Vendas,2017-08-02,2023-01-15,Voluntário,Liderança
+334,Tecnologia,2016-03-03,2025-08-27,Involuntário,Desempenho
+489,Vendas,2022-10-27,,,
+450,Vendas,2022-04-26,2023-10-20,Voluntário,Liderança
+59,Vendas,2016-06-23,2021-06-22,Involuntário,Reestruturação
+450,Vendas,2022-04-26,2023-10-20,Voluntário,Liderança
+753, vendas ,2025-12-07,,,
+74,Vendas,2017-10-06,,,
+422,Vendas,2021-11-25,2022-10-20,Voluntário,Motivo pessoal
+107,Vendas,2018-01-03,2024-06-13,Voluntário,Motivo pessoal
+668,Vendas,2025-01-24,2025-04-04,Involuntário,Desempenho
+174,Oficina,2018-11-04,,,
+393,Oficina,2021-08-24,2024-08-15,Voluntário,Nova proposta
+287,Atendimento,2017-01-12,,,
+13,Vendas,2017-12-11,2021-09-26,Voluntário,Liderança
+302,Atendimento,2017-12-23,2025-04-15,Voluntário,Liderança
+521,Atendimento,2023-03-23,,,
+746, oficina ,2025-11-08,,,
+658, vendas ,2024-12-01,,,
+405,Administrativo,2021-09-24,,,
+194,Oficina,2019-05-10,2022-07-27,Voluntário,Liderança
+383,Vendas,2021-06-25,2021-11-11,Voluntário,Motivo pessoal
+524,Oficina,2023-03-14,,,
+575,Vendas,2024-01-18,2025-07-27,Voluntário,Motivo pessoal
+685,Atendimento,2025-03-01,2025-06-10,Involuntário,Reestruturação
+51,Vendas,2020-06-25,2023-10-03,Involuntário,Reestruturação
+401,Oficina,2021-09-13,2022-06-18,Involuntário,Reestruturação
+752,OFICINA,2025-11-16,,,
+650, oficina ,2024-10-18,,,
+36,Vendas,2016-06-18,2022-04-10,Voluntário,Motivo pessoal
+41,Vendas,2020-02-09,2023-09-02,Involuntário,Reestruturação
+3,Vendas,2020-11-10,2023-01-19,Voluntário,Nova proposta
+647,Tecnologia,2024-09-16,,,
+666,Administrativo,2025-01-15,,,
+511,Vendas,2023-01-08,2023-07-09,Involuntário,Desempenho
+677,Oficina,2025-02-13,,,
+271,Atendimento,2018-07-18,,,
+342,Tecnologia,2018-08-20,,,
+403,Atendimento,2021-09-05,2024-09-21,Voluntário,Nova proposta
+318,Atendimento,2019-01-06,,,
+742,Administrativo,2025-10-21,2025-12-22,Voluntário,Liderança
+681,Vendas,2025-03-16,2025-09-07,Voluntário,Liderança
+606,Vendas,2024-05-21,2024-06-09,Voluntário,Motivo pessoal
+434,Vendas,2022-01-08,2022-03-25,Involuntário,Desempenho
+418,Administrativo,2021-11-24,,,
+143,Oficina,2020-03-14,2021-09-24,Voluntário,Liderança
+507,Oficina,2023-01-05,2023-04-12,Voluntário,Nova proposta
+546,Atendimento,2023-07-27,2025-11-02,Voluntário,Nova proposta
+204,Oficina,2016-09-23,2023-05-13,Voluntário,Nova proposta
+24,Vendas,2020-11-07,2024-09-19,Involuntário,Desempenho
+160,Oficina,2018-03-27,2022-10-11,Voluntário,Nova proposta
+754,Atendimento,2025-12-20,,,
+686,Vendas,2025-03-10,2025-06-23,Involuntário,Reestruturação
+397,Vendas,2021-09-11,2022-12-02,Involuntário,Desempenho
+424,Vendas,2021-12-16,2022-08-15,Voluntário,Liderança
+518,Vendas,2023-03-06,2024-12-18,Involuntário,Desempenho
+249,Administrativo,2020-04-13,2024-08-19,Involuntário,Reestruturação
+712,Oficina,2025-06-26,,,
+259,Administrativo,2019-10-25,2021-12-10,Voluntário,Nova proposta
+94,Vendas,2020-02-02,2021-12-26,Voluntário,Motivo pessoal
+684,Tecnologia,2025-03-04,,,
+629,Oficina,2024-08-11,,,
+291,Atendimento,2020-08-15,,,
+632,Oficina,2024-08-25,,,
+192,Oficina,2019-02-04,2021-05-23,Involuntário,Desempenho
+92,Vendas,2016-04-28,2021-03-05,Voluntário,Motivo pessoal
+504,Vendas,2023-01-17,2025-06-26,Involuntário,Desempenho
+367,Vendas,2021-04-13,2023-08-01,Involuntário,Desempenho
+212,Administrativo,2017-06-02,2025-01-05,Involuntário,Reestruturação
+513,Vendas,2023-01-13,2024-01-19,Voluntário,Liderança
+520,Vendas,2023-03-12,2023-12-05,Voluntário,Remuneração
+296,Atendimento,2018-02-13,,,
+667,Atendimento,2025-01-23,,,
+226,Administrativo,2018-04-06,2024-06-22,Voluntário,Remuneração
+209,Oficina,2017-06-30,2025-06-27,Voluntário,Liderança
+624,Administrativo,2024-08-06,,,
+345,Tecnologia,2018-05-29,,,
+740,Administrativo,2025-10-10,,,
+268,Administrativo,2017-03-27,2025-02-04,Voluntário,Liderança
+724,Tecnologia,2025-07-11,,,
+643,Oficina,2024-09-09,2025-08-17,Voluntário,Motivo pessoal
+411,Atendimento,2021-10-25,2023-04-17,Voluntário,Remuneração
+138,Oficina,2017-04-29,2024-09-12,Voluntário,Nova proposta
+34,Vendas,2017-09-12,2024-10-27,Voluntário,Liderança
+664,Vendas,2025-01-07,2025-04-12,Involuntário,Reestruturação
+32,Vendas,2019-10-07,2023-09-13,Involuntário,Reestruturação
+10,Vendas,2020-06-05,2023-01-09,Voluntário,Nova proposta
+430,Atendimento,2022-01-07,2022-02-25,Involuntário,Reestruturação
+611,Vendas,2024-05-27,2025-05-18,Voluntário,Remuneração
+407,Vendas,2021-10-16,2021-11-25,Voluntário,Remuneração
+71,Vendas,2017-07-14,,,
+735,Vendas,2025-09-14,,,
+99,Vendas,2019-07-04,2024-08-01,Involuntário,Reestruturação
+39,Vendas,2016-09-29,,,
+337,Tecnologia,2019-12-05,,,
+656,Oficina,2024-11-21,,,
+118,Vendas,2017-02-28,,,
+505,Vendas,2023-01-25,2023-10-27,Voluntário,Remuneração
+343,Tecnologia,2019-12-22,2024-02-12,Involuntário,Reestruturação
+117,Vendas,2019-10-09,,,
+52,Vendas,2018-11-14,2024-04-17,Involuntário,Reestruturação
+432,Vendas,2022-01-05,2025-08-23,Voluntário,Remuneração
+596,Vendas,2024-04-07,,,
+490,Tecnologia,2022-10-16,2023-04-14,Involuntário,Desempenho
+292,Atendimento,2020-10-28,,,
+371,Vendas,2021-05-23,2022-04-04,Voluntário,Motivo pessoal
+22,Vendas,2018-03-03,,,
+604,Oficina,2024-05-10,2024-08-12,Involuntário,Desempenho
+14,Vendas,2020-07-06,2023-11-22,Involuntário,Desempenho
+250,Administrativo,2017-04-20,2022-04-07,Involuntário,Reestruturação
+265,Administrativo,2017-01-01,,,
+78, vendas ,2020-09-29,2021-04-16,Involuntário,Desempenho
+635,Vendas,2024-09-24,2025-01-04,Involuntário,Desempenho
+91,Vendas,2017-06-09,2023-03-02,Voluntário,Liderança
+131,Oficina,2020-08-18,,,
+187,Oficina,2017-12-28,2021-05-15,Voluntário,Liderança
+206,Oficina,2018-02-26,,,
+470,Vendas,2022-08-15,2023-02-27,Involuntário,Desempenho
+201,Oficina,2016-12-19,,,
+630,Tecnologia,2024-08-10,,,
+389,Tecnologia,2021-07-08,2023-01-16,Voluntário,Nova proposta
+142,Oficina,2018-06-06,,,
+289,ATENDIMENTO,2020-09-02,2022-07-21,Involuntário,Reestruturação
+166,Oficina,2020-02-22,2021-10-22,Voluntário,Remuneração
+720,Atendimento,2025-07-12,2025-12-05,Voluntário,Remuneração
+376,Atendimento,2021-05-12,2022-04-22,Voluntário,Liderança
+18,Vendas,2020-10-31,,,
+17,Vendas,2020-10-27,2024-06-23,Involuntário,Reestruturação
+273,Atendimento,2018-06-21,,,
+295,Atendimento,2020-08-08,2021-09-17,Involuntário,Desempenho
+200,Oficina,2016-02-03,2021-06-27,Voluntário,Motivo pessoal
+241,Administrativo,2016-11-24,2022-01-09,Involuntário,Desempenho
+537,ATENDIMENTO,2023-05-24,2024-05-19,Voluntário,Remuneração
+387,Atendimento,2021-07-13,,,
+42,Vendas,2017-02-01,,,
+304,Atendimento,2016-12-11,,,
+417,Administrativo,2021-11-08,2022-05-06,Involuntário,Reestruturação
+673,Oficina,2025-02-01,,,
+413,Vendas,2021-10-06,2022-06-04,Involuntário,Reestruturação
+409,Oficina,2021-10-14,2025-03-14,Voluntário,Motivo pessoal
+359,Vendas,2021-02-28,2022-11-05,Involuntário,Desempenho
+445,Vendas,2022-03-24,2022-07-19,Voluntário,Motivo pessoal
+625,Tecnologia,2024-08-12,2025-12-05,Voluntário,Motivo pessoal
+755,Tecnologia,2025-12-28,,,
+386,Oficina,2021-07-06,2021-09-18,Involuntário,Reestruturação
+111,Vendas,2018-05-30,2022-10-04,Voluntário,Motivo pessoal
+675,Administrativo,2025-02-13,,,
+597,Tecnologia,2024-04-20,,,
+594,Tecnologia,2024-03-22,2024-04-16,Voluntário,Liderança
+671, tecnologia ,2025-01-02,,,
+438,Tecnologia,2022-02-04,2024-08-23,Voluntário,Nova proposta
+634,Vendas,2024-09-13,2024-10-24,Voluntário,Liderança
+741,Vendas,2025-10-15,,,
+674,Oficina,2025-02-01,2025-11-20,Voluntário,Liderança
+458,Administrativo,2022-05-25,,,
+743,Vendas,2025-11-02,,,
+358,Vendas,2021-02-26,2021-11-22,Involuntário,Reestruturação
+54,Vendas,2018-12-27,2025-06-17,Voluntário,Motivo pessoal
+222,ADMINISTRATIVO,2018-01-10,2024-12-04,Involuntário,Reestruturação
+501,Vendas,2022-12-22,2023-06-03,Involuntário,Reestruturação
+298,Atendimento,2019-06-10,,,
+303,Atendimento,2020-04-05,2025-02-03,Involuntário,Desempenho
+199,Oficina,2016-12-14,,,
+652,Tecnologia,2024-10-22,,,
+286,Atendimento,2020-08-08,2021-07-23,Involuntário,Reestruturação
+145,Oficina,2020-03-21,2025-02-14,Voluntário,Remuneração
+50, vendas ,2020-06-05,2021-05-05,Voluntário,Motivo pessoal
+75,Vendas,2019-12-04,2021-01-10,Involuntário,Desempenho
+150,Oficina,2019-07-12,,,
+85,Vendas,2019-09-12,,,
+454,Oficina,2022-04-20,2022-09-18,Voluntário,Remuneração
+682,Oficina,2025-03-08,2025-07-14,Involuntário,Desempenho
+701,Vendas,2025-05-02,2025-11-17,Voluntário,Remuneração
+618,Vendas,2024-06-06,,,
+2,Vendas,2020-05-17,2021-08-08,Involuntário,Desempenho
+204,Oficina,2016-09-23,2023-05-13,Voluntário,Nova proposta
+400,Oficina,2021-09-25,,,
+517,Vendas,2023-02-09,,,
+493,Oficina,2022-11-06,,,
+132,Oficina,2019-10-26,,,
+327,Tecnologia,2017-05-18,2021-07-25,Voluntário,Motivo pessoal
+144,Oficina,2019-07-08,2024-06-02,Voluntário,Nova proposta
+300,Atendimento,2018-04-12,2022-06-16,Involuntário,Reestruturação
+514,Vendas,2023-02-02,2024-01-12,Involuntário,Reestruturação
+124,Oficina,2019-09-19,,,
+119,Vendas,2019-03-08,2022-04-19,Voluntário,Nova proposta
+467,Tecnologia,2022-07-15,,,
+481,Oficina,2022-09-23,,,
+487,Administrativo,2022-10-25,,,
+496,Vendas,2022-11-15,,,
+171,Oficina,2018-08-20,2023-11-17,Involuntário,Desempenho
+569,Oficina,2023-12-27,2025-07-01,Voluntário,Remuneração
+230,Administrativo,2016-01-28,,,
+468,Oficina,2022-07-11,2024-12-05,Voluntário,Remuneração
+655, atendimento ,2024-10-10,,,
+9,Vendas,2016-11-14,2022-08-08,Voluntário,Motivo pessoal
+733,Vendas,2025-08-19,,,
+484,Tecnologia,2022-10-14,,,
+578,Vendas,2024-02-02,2025-07-17,Involuntário,Reestruturação
+549,Administrativo,2023-08-01,,,
+8,Vendas,2020-03-21,,,
+196,OFICINA,2020-02-12,,,
+479,Tecnologia,2022-09-16,2022-10-02,Involuntário,Reestruturação
+558,Vendas,2023-10-28,2024-05-05,Voluntário,Nova proposta
+760,Oficina,2025-12-04,,,
+245,Administrativo,2016-09-26,,,
+110,Vendas,2020-02-01,2021-07-06,Involuntário,Reestruturação
+437,Atendimento,2022-02-27,2024-05-15,Voluntário,Nova proposta
+308,Atendimento,2019-08-22,,,
+702,Vendas,2025-05-21,2025-11-12,Voluntário,Motivo pessoal
+531,Vendas,2023-04-09,,,
+129,Oficina,2018-10-02,,,
+328,Tecnologia,2020-06-13,2024-01-08,Voluntário,Motivo pessoal
+169,Oficina,2016-07-23,,,
+63, vendas ,2017-12-29,2024-10-09,Involuntário,Desempenho
+380,Vendas,2021-06-08,2021-07-11,Involuntário,Desempenho
+654, vendas ,2024-10-19,,,
+72,Vendas,2016-03-03,,,
+325,Tecnologia,2017-03-23,2024-08-24,Voluntário,Nova proposta
+534,Oficina,2023-04-06,,,
+228,Administrativo,2020-05-16,,,
+663,Atendimento,2024-12-27,,,
+574,Vendas,2024-01-03,,,
+607,Atendimento,2024-05-11,2024-12-26,Voluntário,Motivo pessoal
+441,Vendas,2022-02-12,2023-01-28,Involuntário,Desempenho
+394,Administrativo,2021-08-03,,,
+491,Vendas,2022-11-07,,,
+184,Oficina,2016-12-16,2023-02-17,Voluntário,Remuneração
+474,Vendas,2022-08-07,2023-02-21,Voluntário,Remuneração
+162,Oficina,2016-10-06,2024-02-02,Voluntário,Nova proposta
+210,Oficina,2019-04-30,2024-10-02,Voluntário,Nova proposta
+350,Tecnologia,2016-06-21,2022-02-04,Voluntário,Motivo pessoal
+528,ADMINISTRATIVO,2023-04-25,,,
+156,Oficina,2018-12-21,2023-05-04,Voluntário,Motivo pessoal
+7,Vendas,2019-10-01,,,
+208,Oficina,2016-02-14,,,
+5,Vendas,2019-06-17,,,
+214,Administrativo,2017-08-02,,,
+620,Tecnologia,2024-07-13,,,
+497,Atendimento,2022-11-21,,,
+562,Oficina,2023-10-24,,,
+439,Atendimento,2022-02-12,2022-08-25,Involuntário,Desempenho
+436,Oficina,2022-02-13,2022-07-19,Involuntário,Desempenho
+275,Atendimento,2019-08-12,,,
+594,Tecnologia,2024-03-22,2024-04-16,Voluntário,Liderança
+339,TECNOLOGIA,2017-12-29,2021-09-20,Voluntário,Liderança
+698,Vendas,2025-04-26,,,
+365,Administrativo,2021-03-06,,,
+45,Vendas,2019-06-11,,,
+573,Tecnologia,2024-01-18,2024-07-25,Involuntário,Reestruturação
+344,Tecnologia,2019-06-10,2025-04-13,Involuntário,Desempenho
+494,Vendas,2022-11-18,2023-03-20,Involuntário,Reestruturação
+718,Vendas,2025-07-23,,,
+480,Tecnologia,2022-09-07,2022-11-22,Involuntário,Reestruturação
+97,Vendas,2019-10-29,,,
+146,Oficina,2019-08-14,,,
+676,Atendimento,2025-02-10,2025-12-16,Involuntário,Reestruturação
+410,Administrativo,2021-10-26,2021-11-25,Involuntário,Reestruturação
+398,Vendas,2021-09-13,,,
+164,Oficina,2016-03-04,2021-11-17,Voluntário,Nova proposta
+290,Atendimento,2019-09-20,2022-09-02,Voluntário,Nova proposta
+168,Oficina,2020-02-08,,,
+522,OFICINA,2023-03-16,,,
+608,Vendas,2024-05-19,,,
+672,Vendas,2025-02-07,,,
+593,Vendas,2024-03-22,,,
+254,Administrativo,2019-07-08,2024-09-03,Voluntário,Liderança
+246,Administrativo,2018-01-06,,,
+374,Oficina,2021-05-15,,,
+253,Administrativo,2020-01-28,,,
+379,Vendas,2021-06-10,2024-12-23,Voluntário,Remuneração
+559,Administrativo,2023-10-23,,,
+154,Oficina,2017-09-23,,,
+723,Vendas,2025-07-15,,,
+451,Administrativo,2022-04-28,,,
+336,Tecnologia,2019-08-10,2022-09-27,Voluntário,Liderança
+433,Vendas,2022-01-26,2022-08-17,Voluntário,Nova proposta
+357, vendas ,2021-02-27,2022-01-11,Voluntário,Liderança
+603,Tecnologia,2024-04-27,,,
+69,Vendas,2016-05-08,,,
+553,Atendimento,2023-09-28,,,
+660,Vendas,2024-12-07,2025-07-23,Voluntário,Motivo pessoal
+366,Vendas,2021-04-18,2025-03-24,Voluntário,Remuneração
+262,ADMINISTRATIVO,2016-11-28,,,
+195,Oficina,2018-07-25,2022-08-27,Voluntário,Liderança
+384,Tecnologia,2021-06-04,,,
+213,Administrativo,2018-02-26,,,
+550,Vendas,2023-09-16,2025-02-07,Voluntário,Liderança
+341,Tecnologia,2020-03-19,2024-04-03,Voluntário,Remuneração
+29,Vendas,2017-01-25,,,
+329,Tecnologia,2020-08-29,,,
+737,Vendas,2025-09-24,,,
