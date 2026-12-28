@@ -1,0 +1,52 @@
+nm_tema,ds_pergunta,no_figura_relatorio,st_invertida,pc_concordancia,pc_positivo,pc_neutro,pc_negativo
+Engajamento,Estou entusiasmado com meu trabalho,9,False,57,57,24,20
+Engajamento,Sinto-me cheio de energia no trabalho,9,False,52,52,26,22
+Engajamento,Sinto-me com força e vigor,9,False,56,56,24,20
+Engajamento,"Pela manhã, tenho vontade de ir trabalhar",9,False,58,58,22,21
+Engajamento,Sinto-me feliz quando trabalho intensamente,9,False,60,60,22,18
+Engajamento,Tenho orgulho do trabalho que realizo,9,False,76,76,15,9
+Engajamento,Sinto-me envolvido com o trabalho,9,False,76,76,14,10
+Engajamento,Deixo-me levar pelo meu trabalho,9,False,51,51,29,21
+Autonomia,Tenho autonomia sobre como faço o trabalho,6,False,66,66,21,13
+Autonomia,Sou encorajado a encontrar novos métodos,6,False,60,60,21,19
+Autonomia,Regras excessivas impedem meu trabalho,6,True,32,42,26,32
+Autonomia,Tenho as habilidades necessárias,6,False,85,85,11,4
+Autonomia,Recebo treinamento suficiente,6,False,42,42,27,32
+Autonomia,Os colegas colaboram,6,False,67,67,20,13
+Autonomia,Estou satisfeito com meu trabalho,6,False,69,69,17,14
+Compromisso,Sinto apego à organização,7,False,60,60,21,19
+Compromisso,Identifico-me com a missão da organização,7,False,77,77,14,8
+Compromisso,É importante contribuir para o interesse público,7,False,92,92,6,2
+Compromisso,Recomendaria a unidade para trabalhar,7,False,69,69,16,14
+Compromisso,Recomendaria a organização para trabalhar,7,False,67,67,18,15
+Compromisso,Meu trabalho me inspira,7,False,67,67,19,15
+Intenção de ficar,Quero deixar o setor público,8,True,10,78,12,10
+Intenção de ficar,Penso em ir para outra organização pública,8,True,31,53,16,31
+Intenção de ficar,Planejo mudar de equipe,8,True,19,64,17,19
+Reconhecimento e feedback,Bom desempenho gera reconhecimento,4,False,52,52,23,25
+Reconhecimento e feedback,Recebo feedback da chefia,4,False,41,41,31,28
+Reconhecimento e feedback,O feedback me ajuda a melhorar,4,False,65,65,29,6
+Liderança,Deixa claro o propósito da equipe,11,False,67,67,19,15
+Liderança,Sugere novas formas de trabalhar,11,False,60,60,22,19
+Liderança,Valoriza a comunicação transparente,11,False,65,65,18,17
+Liderança,Ajuda equipes a se comunicarem,11,False,58,58,23,19
+Liderança,Equilibra unidade e usuários,11,False,63,63,21,15
+Liderança,Age como mentor,11,False,58,58,22,21
+Liderança,Busca o próprio desenvolvimento,11,False,55,55,24,20
+Liderança,Incentiva a equipe a se capacitar,11,False,61,61,21,19
+Liderança,Ajuda a resolver conflitos,11,False,58,58,22,19
+Liderança,Comunica o que espera da equipe,11,False,63,63,20,18
+Segurança psicológica,Erros são usados contra a pessoa,12,True,15,66,18,15
+Segurança psicológica,É fácil discutir problemas difíceis,12,False,49,49,28,23
+Segurança psicológica,Pessoas são rejeitadas por serem diferentes,12,True,13,73,14,13
+Segurança psicológica,Assumir riscos é seguro,12,False,31,31,37,32
+Segurança psicológica,É difícil pedir ajuda,12,True,20,61,20,20
+Segurança psicológica,A equipe valoriza as contribuições,12,False,64,64,23,13
+Carga de trabalho,A sobrecarga leva ao esgotamento,13,True,36,39,25,36
+Carga de trabalho,Há pressão excessiva por metas,13,True,20,55,24,20
+Carga de trabalho,Quem rende mais fica mais sobrecarregado,13,True,46,30,25,46
+Remuneração justa,Salário justo pela minha responsabilidade,14,False,32,32,22,46
+Remuneração justa,Salário justo pela qualidade do trabalho,14,False,30,30,21,49
+Remuneração justa,Salário justo perto dos colegas de equipe,14,False,38,38,25,37
+Remuneração justa,Salário justo perto do restante do órgão,14,False,33,33,25,41
+Remuneração justa,Salário justo perto de cargos semelhantes,14,False,24,24,21,55

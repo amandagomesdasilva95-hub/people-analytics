@@ -1,0 +1,145 @@
+dt_mes,tp_vinculo,qt_pessoa
+2024-12-01,Servidor permanente,404177
+2024-12-01,Empregado público,87141
+2024-12-01,Cedidos e outros,40134
+2024-12-01,Residência e Mais Médicos,37196
+2024-12-01,Contrato temporário,33196
+2024-12-01,Cargo em comissão,6597
+2025-01-01,Servidor permanente,404193
+2025-01-01,Empregado público,87439
+2025-01-01,Cedidos e outros,39985
+2025-01-01,Residência e Mais Médicos,36831
+2025-01-01,Contrato temporário,31610
+2025-01-01,Cargo em comissão,6640
+2025-02-01,Servidor permanente,404210
+2025-02-01,Empregado público,87853
+2025-02-01,Cedidos e outros,39825
+2025-02-01,Residência e Mais Médicos,36522
+2025-02-01,Contrato temporário,30750
+2025-02-01,Cargo em comissão,6651
+2025-03-01,Servidor permanente,403854
+2025-03-01,Empregado público,97414
+2025-03-01,Cedidos e outros,39644
+2025-03-01,Residência e Mais Médicos,35577
+2025-03-01,Contrato temporário,30859
+2025-03-01,Cargo em comissão,6622
+2025-04-01,Servidor permanente,403510
+2025-04-01,Empregado público,97500
+2025-04-01,Cedidos e outros,39506
+2025-04-01,Residência e Mais Médicos,36685
+2025-04-01,Contrato temporário,31619
+2025-04-01,Cargo em comissão,6691
+2025-05-01,Servidor permanente,403323
+2025-05-01,Empregado público,97560
+2025-05-01,Cedidos e outros,39374
+2025-05-01,Residência e Mais Médicos,36837
+2025-05-01,Contrato temporário,32451
+2025-05-01,Cargo em comissão,6681
+2025-06-01,Servidor permanente,403817
+2025-06-01,Empregado público,97956
+2025-06-01,Cedidos e outros,39130
+2025-06-01,Residência e Mais Médicos,36592
+2025-06-01,Contrato temporário,33527
+2025-06-01,Cargo em comissão,6639
+2025-07-01,Servidor permanente,404624
+2025-07-01,Empregado público,99436
+2025-07-01,Cedidos e outros,38964
+2025-07-01,Residência e Mais Médicos,38284
+2025-07-01,Contrato temporário,35374
+2025-07-01,Cargo em comissão,6681
+2025-08-01,Servidor permanente,405345
+2025-08-01,Empregado público,100260
+2025-08-01,Cedidos e outros,39039
+2025-08-01,Residência e Mais Médicos,38200
+2025-08-01,Contrato temporário,35697
+2025-08-01,Cargo em comissão,6669
+2025-09-01,Servidor permanente,405657
+2025-09-01,Empregado público,101555
+2025-09-01,Residência e Mais Médicos,38777
+2025-09-01,Cedidos e outros,38674
+2025-09-01,Contrato temporário,35998
+2025-09-01,Cargo em comissão,6789
+2025-10-01,Servidor permanente,407103
+2025-10-01,Empregado público,102214
+2025-10-01,Residência e Mais Médicos,38756
+2025-10-01,Cedidos e outros,38664
+2025-10-01,Contrato temporário,36824
+2025-10-01,Cargo em comissão,6808
+2025-11-01,Servidor permanente,406404
+2025-11-01,Empregado público,102969
+2025-11-01,Residência e Mais Médicos,38803
+2025-11-01,Cedidos e outros,38788
+2025-11-01,Contrato temporário,36658
+2025-11-01,Cargo em comissão,6785
+2025-12-01,Servidor permanente,406639
+2025-12-01,Empregado público,103776
+2025-12-01,Residência e Mais Médicos,39125
+2025-12-01,Cedidos e outros,38972
+2025-12-01,Contrato temporário,36586
+2025-12-01,Cargo em comissão,6834
+2026-01-01,Servidor permanente,406670
+2026-01-01,Empregado público,103724
+2026-01-01,Cedidos e outros,39336
+2026-01-01,Contrato temporário,34168
+2026-01-01,Residência e Mais Médicos,26379
+2026-01-01,Cargo em comissão,6869
+2026-02-01,Servidor permanente,407552
+2026-02-01,Empregado público,104449
+2026-02-01,Cedidos e outros,39255
+2026-02-01,Contrato temporário,32711
+2026-02-01,Residência e Mais Médicos,26418
+2026-02-01,Cargo em comissão,6871
+2026-03-01,Servidor permanente,407407
+2026-03-01,Empregado público,105062
+2026-03-01,Cedidos e outros,39220
+2026-03-01,Contrato temporário,32971
+2026-03-01,Residência e Mais Médicos,25519
+2026-03-01,Cargo em comissão,6911
+2026-04-01,Servidor permanente,407384
+2026-04-01,Empregado público,105881
+2026-04-01,Cedidos e outros,38981
+2026-04-01,Contrato temporário,33135
+2026-04-01,Residência e Mais Médicos,25250
+2026-04-01,Cargo em comissão,6886
+2026-05-01,Servidor permanente,407487
+2026-05-01,Empregado público,106533
+2026-05-01,Cedidos e outros,38906
+2026-05-01,Contrato temporário,33480
+2026-05-01,Residência e Mais Médicos,25094
+2026-05-01,Cargo em comissão,6918
+2026-06-01,Servidor permanente,408193
+2026-06-01,Empregado público,107221
+2026-06-01,Cedidos e outros,38773
+2026-06-01,Contrato temporário,36495
+2026-06-01,Residência e Mais Médicos,25640
+2026-06-01,Cargo em comissão,6874
+2026-07-01,Servidor permanente,409620
+2026-07-01,Empregado público,107659
+2026-07-01,Cedidos e outros,38748
+2026-07-01,Contrato temporário,38517
+2026-07-01,Residência e Mais Médicos,25940
+2026-07-01,Cargo em comissão,6895
+2026-08-01,Servidor permanente,410823
+2026-08-01,Empregado público,108183
+2026-08-01,Cedidos e outros,38866
+2026-08-01,Contrato temporário,38721
+2026-08-01,Residência e Mais Médicos,25862
+2026-08-01,Cargo em comissão,6849
+2026-09-01,Servidor permanente,410877
+2026-09-01,Empregado público,108649
+2026-09-01,Cedidos e outros,38918
+2026-09-01,Contrato temporário,38667
+2026-09-01,Residência e Mais Médicos,25790
+2026-09-01,Cargo em comissão,6836
+2026-10-01,Servidor permanente,411111
+2026-10-01,Empregado público,108998
+2026-10-01,Cedidos e outros,38895
+2026-10-01,Contrato temporário,38339
+2026-10-01,Residência e Mais Médicos,25981
+2026-10-01,Cargo em comissão,6842
+2026-11-01,Servidor permanente,410863
+2026-11-01,Empregado público,109195
+2026-11-01,Cedidos e outros,38805
+2026-11-01,Contrato temporário,37978
+2026-11-01,Residência e Mais Médicos,25865
+2026-11-01,Cargo em comissão,6831
