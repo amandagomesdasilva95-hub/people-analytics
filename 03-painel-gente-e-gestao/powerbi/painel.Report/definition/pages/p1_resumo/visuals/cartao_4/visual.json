@@ -3,11 +3,11 @@
   "name": "cartao_4",
   "position": {
     "x": 771.2,
-    "y": 92,
-    "z": 6000,
-    "height": 96,
+    "y": 102,
+    "z": 8000,
+    "height": 92,
     "width": 230.4,
-    "tabOrder": 6000
+    "tabOrder": 8000
   },
   "visual": {
     "visualType": "card",
@@ -50,7 +50,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#191919'"
+                      "Value": "'#1C1830'"
                     }
                   }
                 }
@@ -88,7 +88,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#666666'"
+                      "Value": "'#5E5A70'"
                     }
                   }
                 }
@@ -145,7 +145,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#E1E4E8'"
+                      "Value": "'#E4E1EF'"
                     }
                   }
                 }

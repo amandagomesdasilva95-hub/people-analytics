@@ -3,11 +3,11 @@
   "name": "grafico_1",
   "position": {
     "x": 32,
-    "y": 204,
-    "z": 8000,
-    "height": 456,
+    "y": 208,
+    "z": 10000,
+    "height": 454,
     "width": 600,
-    "tabOrder": 8000
+    "tabOrder": 10000
   },
   "visual": {
     "visualType": "lineChart",
@@ -81,7 +81,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#257DE0'"
+                      "Value": "'#5B2FD0'"
                     }
                   }
                 }
@@ -121,7 +121,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#E1E4E8'"
+                      "Value": "'#E4E1EF'"
                     }
                   }
                 }
@@ -218,7 +218,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#E1E4E8'"
+                      "Value": "'#E4E1EF'"
                     }
                   }
                 }
@@ -263,7 +263,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#191919'"
+                      "Value": "'#1C1830'"
                     }
                   }
                 }

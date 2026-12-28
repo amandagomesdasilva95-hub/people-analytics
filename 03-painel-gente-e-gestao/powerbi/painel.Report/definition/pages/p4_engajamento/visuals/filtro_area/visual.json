@@ -3,11 +3,11 @@
   "name": "filtro_area",
   "position": {
     "x": 1088,
-    "y": 16,
-    "z": 2000,
+    "y": 13,
+    "z": 4000,
     "height": 62,
     "width": 160,
-    "tabOrder": 2000
+    "tabOrder": 4000
   },
   "visual": {
     "visualType": "slicer",
@@ -137,7 +137,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#E1E4E8'"
+                      "Value": "'#E4E1EF'"
                     }
                   }
                 }

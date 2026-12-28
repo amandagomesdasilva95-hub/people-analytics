@@ -16,6 +16,11 @@
           "name": "tema.json",
           "path": "tema.json",
           "type": "CustomTheme"
+        },
+        {
+          "name": "logo.png",
+          "path": "logo.png",
+          "type": "Image"
         }
       ]
     }

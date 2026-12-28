@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "titulo",
   "position": {
-    "x": 32,
-    "y": 14,
-    "z": 0,
-    "height": 66,
-    "width": 860,
-    "tabOrder": 0
+    "x": 96,
+    "y": 12,
+    "z": 2000,
+    "height": 68,
+    "width": 800,
+    "tabOrder": 2000
   },
   "visual": {
     "visualType": "textbox",
@@ -22,7 +22,7 @@
                     "value": "Engajamento e desempenho",
                     "textStyle": {
                       "fontSize": "18pt",
-                      "color": "#005967",
+                      "color": "#FFFFFF",
                       "fontWeight": "bold"
                     }
                   }
@@ -34,7 +34,7 @@
                     "value": "A favorabilidade em Operações caiu junto com o aumento das horas extras no fim de 2025.",
                     "textStyle": {
                       "fontSize": "11pt",
-                      "color": "#191919"
+                      "color": "#CFC8EE"
                     }
                   }
                 ]

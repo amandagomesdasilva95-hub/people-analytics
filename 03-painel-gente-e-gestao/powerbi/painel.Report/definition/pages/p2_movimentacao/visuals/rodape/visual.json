@@ -4,10 +4,10 @@
   "position": {
     "x": 32,
     "y": 670,
-    "z": 9000,
+    "z": 11000,
     "height": 36,
     "width": 700,
-    "tabOrder": 9000
+    "tabOrder": 11000
   },
   "visual": {
     "visualType": "textbox",
@@ -22,7 +22,7 @@
                     "value": "Dados simulados. Custo inclui salários, horas extras e encargos.",
                     "textStyle": {
                       "fontSize": "9pt",
-                      "color": "#666666"
+                      "color": "#5E5A70"
                     }
                   }
                 ]

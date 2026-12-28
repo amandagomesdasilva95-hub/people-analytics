@@ -3,11 +3,11 @@
   "name": "filtro_ano",
   "position": {
     "x": 912,
-    "y": 16,
-    "z": 1000,
+    "y": 13,
+    "z": 3000,
     "height": 62,
     "width": 160,
-    "tabOrder": 1000
+    "tabOrder": 3000
   },
   "visual": {
     "visualType": "slicer",
@@ -184,7 +184,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#E1E4E8'"
+                      "Value": "'#E4E1EF'"
                     }
                   }
                 }
