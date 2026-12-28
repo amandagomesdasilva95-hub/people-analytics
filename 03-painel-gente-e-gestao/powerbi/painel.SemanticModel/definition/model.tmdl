@@ -1,0 +1,15 @@
+model Model
+	culture: pt-BR
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: pt-BR
+
+	annotation __PBI_TimeIntelligenceEnabled = 0
+
+ref table _Medidas
+ref table tb_gold_dim_calendarios
+ref table tb_gold_dim_areas
+ref table tb_gold_dim_colaboradores
+ref table tb_gold_fato_movimentacoes
+ref table tb_gold_fato_orcamentos
+ref table tb_gold_fato_pesquisas_clima
+ref table tb_gold_fato_avaliacoes

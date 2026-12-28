@@ -1,0 +1,40 @@
+/// Avaliação anual de desempenho: 1 linha por ano e colaborador
+table tb_gold_fato_avaliacoes
+
+	column id_calendario_fk
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: id_calendario_fk
+
+	column id_colaborador_fk
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: id_colaborador_fk
+
+	column id_area_fk
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: id_area_fk
+
+	column no_nota_desempenho
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: no_nota_desempenho
+
+	partition tb_gold_fato_avaliacoes = m
+		mode: import
+		source =
+				let
+				    Aba = Fonte{[Item="tb_gold_fato_avaliacoes", Kind="Sheet"]}[Data],
+				    Cabecalho = Table.PromoteHeaders(Aba, [PromoteAllScalars=true]),
+				    Tipos = Table.TransformColumnTypes(Cabecalho, {{"id_calendario_fk", Int64.Type}, {"id_colaborador_fk", Int64.Type}, {"id_area_fk", Int64.Type}, {"no_nota_desempenho", Int64.Type}})
+				in
+				    Tipos

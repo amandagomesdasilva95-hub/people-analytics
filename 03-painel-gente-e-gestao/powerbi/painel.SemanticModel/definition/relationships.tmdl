@@ -1,0 +1,43 @@
+relationship fato_movimentacoes_calendario
+	fromColumn: tb_gold_fato_movimentacoes.id_calendario_fk
+	toColumn: tb_gold_dim_calendarios.id_calendario_pk
+
+relationship fato_movimentacoes_colaborador
+	fromColumn: tb_gold_fato_movimentacoes.id_colaborador_fk
+	toColumn: tb_gold_dim_colaboradores.id_colaborador_pk
+
+relationship fato_movimentacoes_area
+	fromColumn: tb_gold_fato_movimentacoes.id_area_fk
+	toColumn: tb_gold_dim_areas.id_area_pk
+
+relationship fato_orcamentos_calendario
+	fromColumn: tb_gold_fato_orcamentos.id_calendario_fk
+	toColumn: tb_gold_dim_calendarios.id_calendario_pk
+
+relationship fato_orcamentos_area
+	fromColumn: tb_gold_fato_orcamentos.id_area_fk
+	toColumn: tb_gold_dim_areas.id_area_pk
+
+relationship fato_pesquisas_clima_calendario
+	fromColumn: tb_gold_fato_pesquisas_clima.id_calendario_fk
+	toColumn: tb_gold_dim_calendarios.id_calendario_pk
+
+relationship fato_pesquisas_clima_colaborador
+	fromColumn: tb_gold_fato_pesquisas_clima.id_colaborador_fk
+	toColumn: tb_gold_dim_colaboradores.id_colaborador_pk
+
+relationship fato_pesquisas_clima_area
+	fromColumn: tb_gold_fato_pesquisas_clima.id_area_fk
+	toColumn: tb_gold_dim_areas.id_area_pk
+
+relationship fato_avaliacoes_calendario
+	fromColumn: tb_gold_fato_avaliacoes.id_calendario_fk
+	toColumn: tb_gold_dim_calendarios.id_calendario_pk
+
+relationship fato_avaliacoes_colaborador
+	fromColumn: tb_gold_fato_avaliacoes.id_colaborador_fk
+	toColumn: tb_gold_dim_colaboradores.id_colaborador_pk
+
+relationship fato_avaliacoes_area
+	fromColumn: tb_gold_fato_avaliacoes.id_area_fk
+	toColumn: tb_gold_dim_areas.id_area_pk

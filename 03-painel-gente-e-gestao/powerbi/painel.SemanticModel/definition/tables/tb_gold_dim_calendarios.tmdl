@@ -1,0 +1,46 @@
+/// Calendário: 1 linha por dia
+table tb_gold_dim_calendarios
+	dataCategory: Time
+
+	column id_calendario_pk
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: id_calendario_pk
+
+	column no_ano
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: no_ano
+
+	column no_ano_mes
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: no_ano_mes
+
+	column dt_calendario
+		dataType: dateTime
+		isKey
+		formatString: Short Date
+		summarizeBy: none
+		sourceColumn: dt_calendario
+
+	column ds_mes_ano
+		dataType: string
+		summarizeBy: none
+		sourceColumn: ds_mes_ano
+		sortByColumn: no_ano_mes
+
+	partition tb_gold_dim_calendarios = m
+		mode: import
+		source =
+				let
+				    Aba = Fonte{[Item="tb_gold_dim_calendarios", Kind="Sheet"]}[Data],
+				    Cabecalho = Table.PromoteHeaders(Aba, [PromoteAllScalars=true]),
+				    Tipos = Table.TransformColumnTypes(Cabecalho, {{"id_calendario_pk", Int64.Type}, {"no_ano", Int64.Type}, {"no_ano_mes", Int64.Type}, {"dt_calendario", type date}, {"ds_mes_ano", type text}})
+				in
+				    Tipos

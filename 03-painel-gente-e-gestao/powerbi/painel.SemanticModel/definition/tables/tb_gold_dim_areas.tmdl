@@ -1,0 +1,24 @@
+/// Áreas da empresa: 1 linha por área
+table tb_gold_dim_areas
+
+	column id_area_pk
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: id_area_pk
+
+	column nm_area
+		dataType: string
+		summarizeBy: none
+		sourceColumn: nm_area
+
+	partition tb_gold_dim_areas = m
+		mode: import
+		source =
+				let
+				    Aba = Fonte{[Item="tb_gold_dim_areas", Kind="Sheet"]}[Data],
+				    Cabecalho = Table.PromoteHeaders(Aba, [PromoteAllScalars=true]),
+				    Tipos = Table.TransformColumnTypes(Cabecalho, {{"id_area_pk", Int64.Type}, {"nm_area", type text}})
+				in
+				    Tipos

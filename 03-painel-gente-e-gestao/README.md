@@ -41,15 +41,22 @@ O prefixo indica o tipo da informação: `id_` chave, `nm_` nome, `tp_` tipo, `d
 | Desvio do orçamento | (Custo total − orçado) ÷ orçado |
 | Favorabilidade | Respostas com nota 4 ou 5 ÷ total de respostas |
 
-As 18 medidas DAX estão em [`powerbi/medidas.dax`](powerbi/medidas.dax). Os números do painel são conferidos com um cálculo independente em Python ([`src/conferencia.py`](src/conferencia.py)).
+As 20 medidas DAX estão em [`powerbi/medidas.dax`](powerbi/medidas.dax). Os números do painel são conferidos com um cálculo independente em Python ([`src/conferencia.py`](src/conferencia.py)).
 
 ## Estrutura
 
 | Arquivo | Conteúdo |
 |---|---|
 | `dados/base_painel.xlsx` | Base do painel, uma aba por tabela |
-| `powerbi/medidas.dax`, `powerbi/tema.json` | Medidas e tema de cores |
+| `powerbi/painel.pbip` | Projeto do Power BI: modelo, medidas e as 4 páginas |
+| `powerbi/medidas.dax`, `powerbi/tema.json` | Medidas para consulta e tema de cores |
 | `src/` | Geração da base, conferência e protótipo das páginas |
+
+## Como abrir
+
+1. Baixe o repositório (**Code → Download ZIP**) e extraia em uma pasta de caminho curto.
+2. Abra `03-painel-gente-e-gestao/powerbi/painel.pbip` no Power BI Desktop.
+3. Clique em **Atualizar agora**. Se pedir credencial, escolha **Anônimo**: a base é lida direto deste repositório.
 
 ## Tecnologias
 

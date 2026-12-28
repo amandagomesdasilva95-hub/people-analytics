@@ -54,6 +54,9 @@ DEFINE
     MEASURE '_Medidas'[Hora extra % do salário] =
         DIVIDE ( [Custo de hora extra], SUM ( tb_gold_fato_movimentacoes[vl_salario_brl] ) )
 
+    MEASURE '_Medidas'[Hora extra Operações %] =
+        CALCULATE ( [Hora extra % do salário], tb_gold_dim_areas[nm_area] = "Operações" )
+
     // ---------- Engajamento e desempenho ----------
     MEASURE '_Medidas'[Engajamento médio] = AVERAGE ( tb_gold_fato_pesquisas_clima[no_nota_engajamento] )
 
@@ -63,6 +66,9 @@ DEFINE
             CALCULATE ( COUNTROWS ( tb_gold_fato_pesquisas_clima ), tb_gold_fato_pesquisas_clima[no_nota_engajamento] >= 4 ),
             COUNTROWS ( tb_gold_fato_pesquisas_clima )
         )
+
+    MEASURE '_Medidas'[Favorabilidade Operações %] =
+        CALCULATE ( [Favorabilidade %], tb_gold_dim_areas[nm_area] = "Operações" )
 
     MEASURE '_Medidas'[Desempenho médio] = AVERAGE ( tb_gold_fato_avaliacoes[no_nota_desempenho] )
 

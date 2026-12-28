@@ -1,0 +1,145 @@
+/// Medidas do painel
+table _Medidas
+
+	/// Ativos no último mês do período
+	measure 'Headcount' =
+			VAR ultimo_mes = MAX ( tb_gold_fato_movimentacoes[id_calendario_fk] )
+			RETURN
+			    CALCULATE ( SUM ( tb_gold_fato_movimentacoes[qt_ativo_final] ), tb_gold_fato_movimentacoes[id_calendario_fk] = ultimo_mes )
+		formatString: #,0
+		displayFolder: Quadro
+
+	/// Média entre o quadro inicial e o final de cada mês
+	measure 'Headcount médio' =
+			AVERAGEX (
+			    VALUES ( tb_gold_fato_movimentacoes[id_calendario_fk] ),
+			    CALCULATE ( DIVIDE ( SUM ( tb_gold_fato_movimentacoes[qt_ativo_inicial] ) + SUM ( tb_gold_fato_movimentacoes[qt_ativo_final] ), 2 ) )
+			)
+		formatString: #,0.0
+		displayFolder: Quadro
+
+	/// Admissões no período
+	measure 'Admissões' =
+			SUM ( tb_gold_fato_movimentacoes[qt_admissao] )
+		formatString: #,0
+		displayFolder: Movimentação
+
+	/// Desligamentos no período
+	measure 'Desligamentos' =
+			SUM ( tb_gold_fato_movimentacoes[qt_desligamento] )
+		formatString: #,0
+		displayFolder: Movimentação
+
+	/// Desligamentos a pedido do colaborador
+	measure 'Desligamentos voluntários' =
+			SUM ( tb_gold_fato_movimentacoes[qt_desligamento_voluntario] )
+		formatString: #,0
+		displayFolder: Movimentação
+
+	/// Desligamentos ÷ headcount médio
+	measure 'Turnover %' =
+			DIVIDE ( [Desligamentos], [Headcount médio] )
+		formatString: 0.0%
+		displayFolder: Movimentação
+
+	/// Desligamentos voluntários ÷ headcount médio
+	measure 'Turnover voluntário %' =
+			DIVIDE ( [Desligamentos voluntários], [Headcount médio] )
+		formatString: 0.0%
+		displayFolder: Movimentação
+
+	/// Turnover dos últimos 12 meses; aparece a partir de dez/24
+	measure 'Turnover 12 meses %' =
+			VAR ultimo_dia = MAX ( tb_gold_dim_calendarios[dt_calendario] )
+			RETURN
+			    IF (
+			        ultimo_dia >= DATE ( 2024, 12, 31 ),
+			        CALCULATE ( [Turnover %], DATESINPERIOD ( tb_gold_dim_calendarios[dt_calendario], ultimo_dia, -12, MONTH ) )
+			    )
+		formatString: 0.0%
+		displayFolder: Movimentação
+
+	/// Turnover do mesmo período no ano anterior
+	measure 'Turnover ano anterior %' =
+			CALCULATE ( [Turnover %], SAMEPERIODLASTYEAR ( tb_gold_dim_calendarios[dt_calendario] ) )
+		formatString: 0.0%
+		displayFolder: Movimentação
+
+	/// Horas extras pagas, em reais
+	measure 'Custo de hora extra' =
+			SUM ( tb_gold_fato_movimentacoes[vl_hora_extra_brl] )
+		formatString: "R$" #,0
+		displayFolder: Custos
+
+	/// Salários + horas extras + encargos
+	measure 'Custo total' =
+			SUM ( tb_gold_fato_movimentacoes[vl_salario_brl] ) + [Custo de hora extra] + SUM ( tb_gold_fato_movimentacoes[vl_encargo_brl] )
+		formatString: "R$" #,0
+		displayFolder: Custos
+
+	/// Custo planejado para o período
+	measure 'Custo orçado' =
+			SUM ( tb_gold_fato_orcamentos[vl_orcado_brl] )
+		formatString: "R$" #,0
+		displayFolder: Custos
+
+	/// Custo total − custo orçado
+	measure 'Desvio do orçamento' =
+			[Custo total] - [Custo orçado]
+		formatString: "R$" #,0
+		displayFolder: Custos
+
+	/// Desvio ÷ custo orçado
+	measure 'Desvio do orçamento %' =
+			DIVIDE ( [Desvio do orçamento], [Custo orçado] )
+		formatString: 0.0%
+		displayFolder: Custos
+
+	/// Horas extras ÷ salários
+	measure 'Hora extra % do salário' =
+			DIVIDE ( [Custo de hora extra], SUM ( tb_gold_fato_movimentacoes[vl_salario_brl] ) )
+		formatString: 0.0%
+		displayFolder: Custos
+
+	/// Horas extras ÷ salários na área de Operações
+	measure 'Hora extra Operações %' =
+			CALCULATE ( [Hora extra % do salário], tb_gold_dim_areas[nm_area] = "Operações" )
+		formatString: 0.0%
+		displayFolder: Custos
+
+	/// Média das notas da pesquisa, de 1 a 5
+	measure 'Engajamento médio' =
+			AVERAGE ( tb_gold_fato_pesquisas_clima[no_nota_engajamento] )
+		formatString: 0.00
+		displayFolder: Engajamento e desempenho
+
+	/// Respostas com nota 4 ou 5 ÷ total de respostas
+	measure 'Favorabilidade %' =
+			DIVIDE (
+			    CALCULATE ( COUNTROWS ( tb_gold_fato_pesquisas_clima ), tb_gold_fato_pesquisas_clima[no_nota_engajamento] >= 4 ),
+			    COUNTROWS ( tb_gold_fato_pesquisas_clima )
+			)
+		formatString: 0.0%
+		displayFolder: Engajamento e desempenho
+
+	/// Favorabilidade da área de Operações
+	measure 'Favorabilidade Operações %' =
+			CALCULATE ( [Favorabilidade %], tb_gold_dim_areas[nm_area] = "Operações" )
+		formatString: 0.0%
+		displayFolder: Engajamento e desempenho
+
+	/// Média da avaliação do gestor, de 1 a 5
+	measure 'Desempenho médio' =
+			AVERAGE ( tb_gold_fato_avaliacoes[no_nota_desempenho] )
+		formatString: 0.00
+		displayFolder: Engajamento e desempenho
+
+	column ds_vazia
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: ds_vazia
+
+	partition _Medidas = m
+		mode: import
+		source = #table(type table [ds_vazia = text], {})

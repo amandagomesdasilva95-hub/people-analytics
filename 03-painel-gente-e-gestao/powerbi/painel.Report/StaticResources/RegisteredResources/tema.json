@@ -1,0 +1,15 @@
+{
+  "name": "Gente e Gestão",
+  "dataColors": ["#257DE0", "#F47230", "#00B894", "#F2A600", "#EE7FAC", "#008A17", "#6A4CE2"],
+  "background": "#FFFFFF",
+  "foreground": "#191919",
+  "tableAccent": "#005967",
+  "good": "#008A17",
+  "neutral": "#C4C7CC",
+  "bad": "#D03B3B",
+  "textClasses": {
+    "title": { "fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#191919" },
+    "label": { "fontFace": "Segoe UI", "fontSize": 10, "color": "#666666" },
+    "callout": { "fontFace": "Segoe UI Semibold", "fontSize": 24, "color": "#191919" }
+  }
+}
