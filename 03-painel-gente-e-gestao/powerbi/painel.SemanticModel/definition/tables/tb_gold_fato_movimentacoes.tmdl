@@ -1,0 +1,86 @@
+/// Quadro, movimentações e custos: 1 linha por mês e colaborador
+table tb_gold_fato_movimentacoes
+
+	column id_calendario_fk
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: id_calendario_fk
+
+	column id_colaborador_fk
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: id_colaborador_fk
+
+	column id_area_fk
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: id_area_fk
+
+	column qt_ativo_inicial
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: sum
+		sourceColumn: qt_ativo_inicial
+
+	column qt_ativo_final
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: sum
+		sourceColumn: qt_ativo_final
+
+	column qt_admissao
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: sum
+		sourceColumn: qt_admissao
+
+	column qt_desligamento
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: sum
+		sourceColumn: qt_desligamento
+
+	column qt_desligamento_voluntario
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: sum
+		sourceColumn: qt_desligamento_voluntario
+
+	column vl_salario_brl
+		dataType: double
+		isHidden
+		summarizeBy: sum
+		sourceColumn: vl_salario_brl
+
+	column vl_hora_extra_brl
+		dataType: double
+		isHidden
+		summarizeBy: sum
+		sourceColumn: vl_hora_extra_brl
+
+	column vl_encargo_brl
+		dataType: double
+		isHidden
+		summarizeBy: sum
+		sourceColumn: vl_encargo_brl
+
+	partition tb_gold_fato_movimentacoes = m
+		mode: import
+		source =
+				let
+				    Aba = Fonte{[Item="tb_gold_fato_movimentacoes", Kind="Sheet"]}[Data],
+				    Cabecalho = Table.PromoteHeaders(Aba, [PromoteAllScalars=true]),
+				    Tipos = Table.TransformColumnTypes(Cabecalho, {{"id_calendario_fk", Int64.Type}, {"id_colaborador_fk", Int64.Type}, {"id_area_fk", Int64.Type}, {"qt_ativo_inicial", Int64.Type}, {"qt_ativo_final", Int64.Type}, {"qt_admissao", Int64.Type}, {"qt_desligamento", Int64.Type}, {"qt_desligamento_voluntario", Int64.Type}, {"vl_salario_brl", type number}, {"vl_hora_extra_brl", type number}, {"vl_encargo_brl", type number}})
+				in
+				    Tipos

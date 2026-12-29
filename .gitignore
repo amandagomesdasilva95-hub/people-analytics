@@ -1,6 +1,5 @@
 __pycache__/
 .venv/
 .ipynb_checkpoints/
-
-# coleta local do projeto 04
-04-ciclo-do-servidor-federal/coleta/
+.pbi/
+cache.abf

@@ -1,12 +1,20 @@
 # Painel de Gente e Gestão
 
-Painel interativo que responde ao que a liderança pergunta sobre pessoas: quantas são, quem sai, quanto custa e como está o engajamento.
+Painel em duas versões, web e **Power BI**, que responde ao que a liderança pergunta sobre pessoas: quantas são, quem sai, quanto custa e como está o engajamento.
 
 ### [Abrir o painel interativo](https://amandagomesdasilva95-hub.github.io/people-analytics/gestao/)
 
 [![Página de custos do painel](imagens/painel-custos.png)](https://amandagomesdasilva95-hub.github.io/people-analytics/gestao/)
 
 > **Todos os dados são simulados.** A empresa é fictícia, e os padrões foram definidos no gerador de dados.
+
+### Versão em Power BI
+
+| Capa | Custos de pessoal |
+|---|---|
+| ![Capa do painel em Power BI](imagens/prototipo-0-capa.png) | ![Página de custos em Power BI](imagens/prototipo-3-custos.png) |
+
+Projeto completo em [`powerbi/`](powerbi/): modelo estrela com 11 relacionamentos, 20 medidas DAX, capa com navegação e quatro páginas. As imagens são prévias do layout geradas em Python com os mesmos dados. A conferência visual no Power BI Desktop está pendente.
 
 ## O que o painel mostra
 
@@ -47,6 +55,8 @@ O prefixo indica o tipo da informação: `id_` chave, `nm_` nome, `tp_` tipo, `d
 
 Os números do painel foram conferidos com um cálculo independente em Python ([`src/conferencia.py`](src/conferencia.py)).
 
+As 20 medidas DAX estão em [`powerbi/medidas.dax`](powerbi/medidas.dax).
+
 ## Estrutura
 
 | Arquivo | Conteúdo |
@@ -54,9 +64,17 @@ Os números do painel foram conferidos com um cálculo independente em Python ([
 | `dados/base_painel.xlsx` | Base em modelo estrela, uma aba por tabela |
 | [`src/gerar_dados.py`](src/gerar_dados.py) | Geração da base simulada, com verificações |
 | [`src/exportar_web.py`](src/exportar_web.py) | Resumo por mês e área usado pelo painel |
+| [`powerbi/people-analytics.pbip`](powerbi/people-analytics.pbip) | Projeto do Power BI: modelo, medidas, capa e 4 páginas |
+| [`src/prototipo.py`](src/prototipo.py) | Prévia das páginas do Power BI |
 | [`docs/gestao/index.html`](../docs/gestao/index.html) | Painel web: regras de cálculo, filtros e gráficos |
 
-## Como atualizar
+## Como abrir no Power BI
+
+1. Baixe o repositório (**Code → Download ZIP**) e extraia em uma pasta de caminho curto, como `C:\painel`.
+2. Abra `03-painel-gente-e-gestao/powerbi/people-analytics.pbip` no Power BI Desktop.
+3. Clique em **Atualizar agora**. Se pedir credencial, escolha **Anônimo**: a base é lida direto deste repositório.
+
+## Como atualizar o painel web
 
 ```bash
 cd 03-painel-gente-e-gestao
@@ -69,4 +87,4 @@ O painel mostra os novos números depois que os arquivos são publicados.
 
 ## Tecnologias
 
-Python (pandas), JavaScript, HTML e GitHub Pages.
+Power BI (DAX e Power Query), Python (pandas), JavaScript, HTML e GitHub Pages.

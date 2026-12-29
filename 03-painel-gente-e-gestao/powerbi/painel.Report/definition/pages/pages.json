@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/pagesMetadata/1.0.0/schema.json",
+  "pageOrder": [
+    "p0_capa",
+    "p1_resumo",
+    "p2_movimentacao",
+    "p3_custos",
+    "p4_engajamento"
+  ],
+  "activePageName": "p0_capa"
+}

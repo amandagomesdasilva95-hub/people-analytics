@@ -1,0 +1,102 @@
+// Medidas do painel. Cole na "Exibição de consulta DAX" e clique em Executar:
+// o resultado deve bater com a tabela de conferência do guia.
+// Depois, clique em "Atualizar modelo com alterações" para gravar todas de uma vez.
+// Antes, é preciso existir a tabela _Medidas (passo 4 do guia).
+DEFINE
+    // ---------- Quadro ----------
+    // Foto do último mês do período: somar os meses contaria a mesma pessoa várias vezes
+    MEASURE '_Medidas'[Headcount] =
+        VAR ultimo_mes = MAX ( tb_gold_fato_movimentacoes[id_calendario_fk] )
+        RETURN
+            CALCULATE ( SUM ( tb_gold_fato_movimentacoes[qt_ativo_final] ), tb_gold_fato_movimentacoes[id_calendario_fk] = ultimo_mes )
+
+    MEASURE '_Medidas'[Headcount médio] =
+        AVERAGEX (
+            VALUES ( tb_gold_fato_movimentacoes[id_calendario_fk] ),
+            CALCULATE ( DIVIDE ( SUM ( tb_gold_fato_movimentacoes[qt_ativo_inicial] ) + SUM ( tb_gold_fato_movimentacoes[qt_ativo_final] ), 2 ) )
+        )
+
+    // ---------- Movimentação ----------
+    MEASURE '_Medidas'[Admissões] = SUM ( tb_gold_fato_movimentacoes[qt_admissao] )
+
+    MEASURE '_Medidas'[Desligamentos] = SUM ( tb_gold_fato_movimentacoes[qt_desligamento] )
+
+    MEASURE '_Medidas'[Desligamentos voluntários] = SUM ( tb_gold_fato_movimentacoes[qt_desligamento_voluntario] )
+
+    MEASURE '_Medidas'[Turnover %] = DIVIDE ( [Desligamentos], [Headcount médio] )
+
+    MEASURE '_Medidas'[Turnover voluntário %] = DIVIDE ( [Desligamentos voluntários], [Headcount médio] )
+
+    // Só aparece quando há 12 meses completos de história (a partir de dez/24)
+    MEASURE '_Medidas'[Turnover 12 meses %] =
+        VAR ultimo_dia = MAX ( tb_gold_dim_calendarios[dt_calendario] )
+        RETURN
+            IF (
+                ultimo_dia >= DATE ( 2024, 12, 31 ),
+                CALCULATE ( [Turnover %], DATESINPERIOD ( tb_gold_dim_calendarios[dt_calendario], ultimo_dia, -12, MONTH ) )
+            )
+
+    MEASURE '_Medidas'[Turnover ano anterior %] =
+        CALCULATE ( [Turnover %], SAMEPERIODLASTYEAR ( tb_gold_dim_calendarios[dt_calendario] ) )
+
+    // ---------- Custos ----------
+    MEASURE '_Medidas'[Custo de hora extra] = SUM ( tb_gold_fato_movimentacoes[vl_hora_extra_brl] )
+
+    MEASURE '_Medidas'[Custo total] =
+        SUM ( tb_gold_fato_movimentacoes[vl_salario_brl] ) + [Custo de hora extra] + SUM ( tb_gold_fato_movimentacoes[vl_encargo_brl] )
+
+    MEASURE '_Medidas'[Custo orçado] = SUM ( tb_gold_fato_orcamentos[vl_orcado_brl] )
+
+    MEASURE '_Medidas'[Desvio do orçamento] = [Custo total] - [Custo orçado]
+
+    MEASURE '_Medidas'[Desvio do orçamento %] = DIVIDE ( [Desvio do orçamento], [Custo orçado] )
+
+    MEASURE '_Medidas'[Hora extra % do salário] =
+        DIVIDE ( [Custo de hora extra], SUM ( tb_gold_fato_movimentacoes[vl_salario_brl] ) )
+
+    MEASURE '_Medidas'[Hora extra Operações %] =
+        CALCULATE ( [Hora extra % do salário], tb_gold_dim_areas[nm_area] = "Operações" )
+
+    // ---------- Engajamento e desempenho ----------
+    MEASURE '_Medidas'[Engajamento médio] = AVERAGE ( tb_gold_fato_pesquisas_clima[no_nota_engajamento] )
+
+    // Favorável = nota 4 ou 5
+    MEASURE '_Medidas'[Favorabilidade %] =
+        DIVIDE (
+            CALCULATE ( COUNTROWS ( tb_gold_fato_pesquisas_clima ), tb_gold_fato_pesquisas_clima[no_nota_engajamento] >= 4 ),
+            COUNTROWS ( tb_gold_fato_pesquisas_clima )
+        )
+
+    MEASURE '_Medidas'[Favorabilidade Operações %] =
+        CALCULATE ( [Favorabilidade %], tb_gold_dim_areas[nm_area] = "Operações" )
+
+    MEASURE '_Medidas'[Desempenho médio] = AVERAGE ( tb_gold_fato_avaliacoes[no_nota_desempenho] )
+
+// Conferência: 2025 por área, com o total da empresa
+EVALUATE
+CALCULATETABLE (
+    ADDCOLUMNS (
+        VALUES ( tb_gold_dim_areas[nm_area] ),
+        "Headcount", [Headcount],
+        "Desligamentos", [Desligamentos],
+        "Turnover %", ROUND ( 100 * [Turnover %], 1 ),
+        "Custo total R$ mi", ROUND ( [Custo total] / 1000000, 2 ),
+        "Desvio %", ROUND ( 100 * [Desvio do orçamento %], 1 ),
+        "Favorabilidade %", ROUND ( 100 * [Favorabilidade %], 1 )
+    ),
+    tb_gold_dim_calendarios[no_ano] = 2025
+)
+
+EVALUATE
+CALCULATETABLE (
+    ROW (
+        "Headcount", [Headcount],
+        "Desligamentos", [Desligamentos],
+        "Turnover %", ROUND ( 100 * [Turnover %], 1 ),
+        "Turnover ano anterior %", ROUND ( 100 * [Turnover ano anterior %], 1 ),
+        "Custo total R$ mi", ROUND ( [Custo total] / 1000000, 2 ),
+        "Desvio %", ROUND ( 100 * [Desvio do orçamento %], 1 ),
+        "Favorabilidade %", ROUND ( 100 * [Favorabilidade %], 1 )
+    ),
+    tb_gold_dim_calendarios[no_ano] = 2025
+)

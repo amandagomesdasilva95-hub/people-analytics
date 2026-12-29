@@ -1,0 +1,4 @@
+/// Base simulada do painel, lida direto do GitHub. Para usar uma cópia local, troque Web.Contents(...) por File.Contents("C:\\caminho\\base_painel.xlsx")
+expression Fonte = Excel.Workbook(Web.Contents("https://raw.githubusercontent.com/amandagomesdasilva95-hub/people-analytics/main/03-painel-gente-e-gestao/dados/base_painel.xlsx"), null, true)
+
+	annotation PBI_ResultType = Table

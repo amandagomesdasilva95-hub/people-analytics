@@ -1,0 +1,51 @@
+/// Colaboradores: 1 linha por colaborador
+table tb_gold_dim_colaboradores
+
+	column id_colaborador_pk
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: id_colaborador_pk
+
+	column nm_nivel
+		dataType: string
+		summarizeBy: none
+		sourceColumn: nm_nivel
+
+	column tp_genero
+		dataType: string
+		summarizeBy: none
+		sourceColumn: tp_genero
+
+	column tp_desligamento
+		dataType: string
+		summarizeBy: none
+		sourceColumn: tp_desligamento
+
+	column dt_admissao
+		dataType: dateTime
+		formatString: Short Date
+		summarizeBy: none
+		sourceColumn: dt_admissao
+
+	column dt_desligamento
+		dataType: dateTime
+		formatString: Short Date
+		summarizeBy: none
+		sourceColumn: dt_desligamento
+
+	column ds_faixa_etaria
+		dataType: string
+		summarizeBy: none
+		sourceColumn: ds_faixa_etaria
+
+	partition tb_gold_dim_colaboradores = m
+		mode: import
+		source =
+				let
+				    Aba = Fonte{[Item="tb_gold_dim_colaboradores", Kind="Sheet"]}[Data],
+				    Cabecalho = Table.PromoteHeaders(Aba, [PromoteAllScalars=true]),
+				    Tipos = Table.TransformColumnTypes(Cabecalho, {{"id_colaborador_pk", Int64.Type}, {"nm_nivel", type text}, {"tp_genero", type text}, {"tp_desligamento", type text}, {"dt_admissao", type date}, {"dt_desligamento", type date}, {"ds_faixa_etaria", type text}})
+				in
+				    Tipos

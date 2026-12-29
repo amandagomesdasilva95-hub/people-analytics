@@ -1,0 +1,32 @@
+/// Custo orçado: 1 linha por mês e área
+table tb_gold_fato_orcamentos
+
+	column id_calendario_fk
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: id_calendario_fk
+
+	column id_area_fk
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: id_area_fk
+
+	column vl_orcado_brl
+		dataType: double
+		isHidden
+		summarizeBy: sum
+		sourceColumn: vl_orcado_brl
+
+	partition tb_gold_fato_orcamentos = m
+		mode: import
+		source =
+				let
+				    Aba = Fonte{[Item="tb_gold_fato_orcamentos", Kind="Sheet"]}[Data],
+				    Cabecalho = Table.PromoteHeaders(Aba, [PromoteAllScalars=true]),
+				    Tipos = Table.TransformColumnTypes(Cabecalho, {{"id_calendario_fk", Int64.Type}, {"id_area_fk", Int64.Type}, {"vl_orcado_brl", type number}})
+				in
+				    Tipos
